@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<MotionTypesData>
+  <MotionTypes>
+    <Item key="JACKING"> 
+      <FallbackMotionType>NORMAL</FallbackMotionType>
+      <EnterMotions>
+      </EnterMotions>
+	  <InSeatMotions>
+	    <Item key="SHUFFLETOSEAT">
+          <Motions>
+		     <Item key="FRONT_LEFT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_COACH@STANDARD@EXTERIOR@FL@ENTER@FROM@LAND@JACK@GET_IN@DEAD@MALE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+				  <ClipName>jack_success</ClipName>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <TriggerConditionFlags>TF_PedInSeatDead</TriggerConditionFlags>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+				<Item>
+                  <PedClipSet>CLIPSET@VEH_COACH@STANDARD@EXTERIOR@FL@ENTER@FROM@LAND@JACK@GET_IN@ALIVE@MALE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+				  <ClipName>jack_success</ClipName>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+              </ClipSetData>
+            </Item>
+          </Motions>
+        </Item>
+	  </InSeatMotions>
+      <ExitMotions>
+      </ExitMotions>
+    </Item>
+  </MotionTypes>
+</MotionTypesData>

@@ -1,0 +1,73 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<MotionTypesData>
+  <MotionTypes>
+    <Item key="NORMAL">
+      <FallbackMotionType />
+      <EnterMotions>
+        <Item key="ALIGN">
+          <Motions>
+            <Item key="ENTRY_CLIPSETS_UTILITY_WAGON_REAR_DETACHED">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@UTILITY@REAR@DETACHED@ENTER@FROM@LAND@NORMAL@ALIGN@MALE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Idle</PreferredGait>
+				  <PreferredAngleType>AT_Invalid</PreferredAngleType>
+				  <ForcedGaitForNextMotion>LG_Idle</ForcedGaitForNextMotion>
+                </Item>		
+              </ClipSetData>
+            </Item>				
+          </Motions>
+        </Item>
+        <Item key="GETIN">
+          <Motions>
+            <Item key="ENTRY_CLIPSETS_UTILITY_WAGON_REAR_DETACHED">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@UTILITY@REAR@DETACHED@ENTER@FROM@LAND@NORMAL@GET_IN@MALE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Idle</PreferredGait>
+				  <PreferredAngleType>AT_Invalid</PreferredAngleType>
+				  <ForcedGaitForNextMotion>LG_Idle</ForcedGaitForNextMotion>
+                </Item>				
+              </ClipSetData>
+            </Item>				
+          </Motions>
+        </Item>
+      </EnterMotions>
+      <ExitMotions>
+       <Item key="INSEATTOGETOUT">
+          <Motions>
+            <Item key="EXIT_CLIPSETS_COACH_EXTERIOR_REAR_RIGHT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_COACH@STANDARD@EXTERIOR@RR@EXIT@TO@LAND@NORMAL@GET_OUT_START@MALE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <ClipName />
+                </Item>
+              </ClipSetData>
+            </Item>
+          </Motions>
+        </Item>	  
+        <Item key="EXITSEAT">
+          <Motions>
+            <Item key="EXIT_CLIPSETS_COACH_EXTERIOR_REAR_RIGHT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_COACH@STANDARD@EXTERIOR@RR@EXIT@TO@LAND@NORMAL@GET_OUT@MALE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+                </Item>
+              </ClipSetData>
+            </Item>
+          </Motions>
+        </Item>
+      </ExitMotions>
+    </Item>
+  </MotionTypes>
+</MotionTypesData>

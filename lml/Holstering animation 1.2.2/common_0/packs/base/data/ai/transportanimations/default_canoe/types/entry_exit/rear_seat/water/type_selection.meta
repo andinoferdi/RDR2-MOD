@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<TypeSelectionData>
+	<Item key="SEAT_REAR_WATER">
+		<!-- These are evaluated top down, if the flags are a subset of the current flags we choose that motion type -->
+		<MotionTypesByPriority>		
+			<Item>
+				<MotionTypeHash>JACKING</MotionTypeHash>
+				<TriggerConditionFlags>TF_Jacking</TriggerConditionFlags>
+				<PreStreamConditionFlags>PSF_UnfriendlyPedUsingSeat</PreStreamConditionFlags>
+				<PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+			</Item>		
+			<Item>
+				<MotionTypeHash>NORMAL</MotionTypeHash>
+				<TriggerConditionFlags></TriggerConditionFlags>
+				<PreStreamConditionFlags></PreStreamConditionFlags>
+			</Item>
+		</MotionTypesByPriority>
+	</Item>		
+</TypeSelectionData>

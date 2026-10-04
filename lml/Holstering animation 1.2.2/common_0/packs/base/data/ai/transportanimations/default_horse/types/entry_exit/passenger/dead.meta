@@ -1,0 +1,70 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<MotionTypesData>
+  <MotionTypes>
+    <Item key="DEAD">
+      <FallbackMotionType>NORMAL</FallbackMotionType>
+	  <InSeatMotions>
+	  	<Item key="DYING">
+          <Motions>
+		     <Item key="PASSENGER">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_HORSEBACK@SEAT_SADDLE@MALE@DEAD@IDLE</PedClipSet>
+				  <ClipName>dying</ClipName>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+ <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+              </ClipSetData>
+            </Item>
+          </Motions>
+        </Item>	
+		<Item key="DEAD">
+          <Motions>
+		     <Item key="PASSENGER">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_HORSEBACK@SEAT_SADDLE@MALE@DEAD@IDLE</PedClipSet>
+				  <ClipName>idle</ClipName>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+ <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+              </ClipSetData>
+            </Item>
+          </Motions>
+        </Item>	
+	  </InSeatMotions>
+      <ExitMotions>
+        <Item key="EXITSEAT">
+          <Motions>
+            <Item key="EXIT_CLIPSETS_HORSE_STANDARD_REAR_LEFT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@LEFT@EXIT@LAND@PED@SADDLE@MALE@FROM_DEAD</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+				  <ClipName>get_off_to_dead</ClipName>
+                  <PreferredGait>LG_Idle</PreferredGait>
+ <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>				
+                </ClipSetData>
+            </Item>
+            <Item key="EXIT_CLIPSETS_HORSE_STANDARD_REAR_RIGHT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@RIGHT@EXIT@LAND@PED@SADDLE@MALE@FROM_DEAD</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+				  <ClipName>get_off_to_dead</ClipName>
+                  <PreferredGait>LG_Idle</PreferredGait>
+ <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+              </ClipSetData>
+            </Item>     
+          </Motions>
+        </Item>
+      </ExitMotions>
+    </Item>
+  </MotionTypes>
+</MotionTypesData>

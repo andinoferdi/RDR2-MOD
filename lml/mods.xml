@@ -1,0 +1,49 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ModsManager>
+  <Mods>
+    <Mod folder="Animation Fixes/Maize_Sack_Fix">
+      <Name>Maize Sack Fix</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="Challenges">
+      <Name>Challenges</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="crime_law">
+      <Name>Crime and Law Rebalance</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="Gold Medals">
+      <Name>Gold Medals</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="Holstering animation 1.2.2">
+      <Name>Holstering animation</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+    <Mod folder="Kaptain's GameConfig">
+      <Name>Kaptain's GameConfig</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
+  </Mods>
+  <LoadOrder>
+    <Mod>Animation Fixes/Maize_Sack_Fix</Mod>
+    <Mod>Challenges</Mod>
+    <Mod>crime_law</Mod>
+    <Mod>Gold Medals</Mod>
+    <Mod>Holstering animation 1.2.2</Mod>
+    <Mod>Kaptain's GameConfig</Mod>
+  </LoadOrder>
+</ModsManager>

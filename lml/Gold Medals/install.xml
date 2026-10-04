@@ -1,0 +1,15 @@
+<EasyInstall>
+  <Name>Gold Medals</Name>
+  <Author>Maverick</Author>
+  <Version>2.0</Version>
+  <Link>https://www.nexusmods.com/reddeadredemption2/mods/1044/</Link>
+  <Metadata></Metadata>
+  <Resources>
+    <Resource>
+      <FileReplacement>
+        <GamePath>update:/common/data/stats_and_challenges/goals_sp_missions.meta</GamePath>
+        <FilePath>goals_sp_missions.meta</FilePath>
+      </FileReplacement>
+    </Resource>
+  </Resources>
+</EasyInstall>

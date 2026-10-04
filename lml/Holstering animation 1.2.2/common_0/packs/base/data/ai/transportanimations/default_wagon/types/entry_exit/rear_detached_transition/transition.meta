@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<MotionTypesData>
+  <MotionTypes>
+    <Item key="TRANSITION">
+      <FallbackMotionType></FallbackMotionType>
+      <EnterMotions>
+		<Item key="GETIN">
+          <Motions>
+            <Item key="ENTRY_CLIPSETS_WAGON_REAR_DETACHED_LEFT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@STANDARD@REAR@R_DETACHED@ENTER@FROM@TRANSITION@HORSE@RIGHT@NORMAL@GET_IN@MALE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+                </Item>	
+              </ClipSetData>
+            </Item>
+			 <Item key="ENTRY_CLIPSETS_WAGON_REAR_DETACHED_RIGHT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@STANDARD@REAR@R_DETACHED@ENTER@FROM@TRANSITION@HORSE@LEFT@NORMAL@GET_IN@MALE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <PreferredAngleType>AT_Invalid</PreferredAngleType>
+				  <ForcedGaitForNextMotion>LG_Idle</ForcedGaitForNextMotion>
+                </Item>
+              </ClipSetData>
+            </Item>
+          </Motions>
+        </Item>
+      </EnterMotions>
+      <ExitMotions> 
+      </ExitMotions>
+    </Item>
+  </MotionTypes>
+</MotionTypesData>

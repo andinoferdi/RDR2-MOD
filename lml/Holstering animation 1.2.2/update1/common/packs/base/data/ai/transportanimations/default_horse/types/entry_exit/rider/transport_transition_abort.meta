@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<MotionTypesData>
+  <MotionTypes>
+    <Item key="TRANSITION_ABORT">
+      <FallbackMotionType />
+      <EnterMotions>
+        <Item key="GETIN">
+          <Motions>
+            <Item key="ENTRY_CLIPSETS_HORSE_STANDARD_FRONT_LEFT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@LEFT@EXIT@TRANSITION@PED@SADDLE@MALE@ABORT</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+                </Item>
+              </ClipSetData>
+            </Item>
+            <Item key="ENTRY_CLIPSETS_HORSE_STANDARD_FRONT_RIGHT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@RIGHT@EXIT@TRANSITION@PED@SADDLE@MALE@ABORT</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+                </Item>
+              </ClipSetData>
+            </Item>
+			      <Item key="SEAT_ENTRY_CLIPSETS_HORSE_STANDARD_FRONT_LEFT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@LEFT@EXIT@TRANSITION@PED@SADDLE@MALE@ABORT</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+                </Item>
+              </ClipSetData>
+            </Item>
+            <Item key="SEAT_ENTRY_CLIPSETS_HORSE_STANDARD_FRONT_RIGHT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@RIGHT@EXIT@TRANSITION@PED@SADDLE@MALE@ABORT</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+                </Item>
+              </ClipSetData>
+            </Item>
+
+            <Item key="ENTRY_CLIPSETS_HORSE_STANDARD_REAR_LEFT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@LEFT@EXIT@TRANSITION@PED@SADDLE@MALE@ABORT</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+                </Item>
+              </ClipSetData>
+            </Item>
+            <Item key="ENTRY_CLIPSETS_HORSE_STANDARD_REAR_RIGHT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@RIGHT@EXIT@TRANSITION@PED@SADDLE@MALE@ABORT</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+                </Item>
+              </ClipSetData>
+            </Item>
+			      <Item key="SEAT_ENTRY_CLIPSETS_HORSE_STANDARD_REAR_LEFT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@LEFT@EXIT@TRANSITION@PED@SADDLE@MALE@ABORT</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+                </Item>
+              </ClipSetData>
+            </Item>
+            <Item key="SEAT_ENTRY_CLIPSETS_HORSE_STANDARD_REAR_RIGHT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@RIGHT@EXIT@TRANSITION@PED@SADDLE@MALE@ABORT</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+                </Item>
+              </ClipSetData>
+            </Item>
+          </Motions>
+        </Item>
+      </EnterMotions>
+    </Item>
+  </MotionTypes>
+</MotionTypesData>

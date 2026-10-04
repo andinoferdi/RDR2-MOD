@@ -1,0 +1,42 @@
+// RDR 2 ASI LOADER (build Jul 18 2021)
+//     (C) Alexander Blade 2019-2021
+LIB: "C:\Windows\system32\dinput8.dll" => 00007FF908040000
+API: "DirectInput8Create" => 00007FF9080511E0
+API: "DllCanUnloadNow" => 00007FF9080631B0
+API: "DllGetClassObject" => 00007FF90805A540
+API: "DllRegisterServer" => 00007FF90806A850
+API: "DllUnregisterServer" => 00007FF90806AAD0
+LOADER: Loading *.asi plugins
+ASI: Loading "D:\SteamLibrary\steamapps\common\Red Dead Redemption 2\AutoCraft.asi"
+     "AutoCraft.asi" => 00007FF83BA00000
+ASI: Loading "D:\SteamLibrary\steamapps\common\Red Dead Redemption 2\AutoGreet1.1.asi"
+     "AutoGreet1.1.asi" => 00007FF900890000
+ASI: Loading "D:\SteamLibrary\steamapps\common\Red Dead Redemption 2\BankRobbery.asi"
+     "BankRobbery.asi" => 00007FF8A2BD0000
+ASI: Loading "D:\SteamLibrary\steamapps\common\Red Dead Redemption 2\CampAnywhere.asi"
+     "CampAnywhere.asi" => 00007FF895540000
+ASI: Loading "D:\SteamLibrary\steamapps\common\Red Dead Redemption 2\Duels.asi"
+     "Duels.asi" => 00007FF83B980000
+ASI: Loading "D:\SteamLibrary\steamapps\common\Red Dead Redemption 2\GunTricks.asi"
+     "GunTricks.asi" => 00007FF83B910000
+ASI: Loading "D:\SteamLibrary\steamapps\common\Red Dead Redemption 2\HatBlip2.0.asi"
+     "HatBlip2.0.asi" => 00007FF8FF700000
+ASI: Loading "D:\SteamLibrary\steamapps\common\Red Dead Redemption 2\HorseSprint-v2.asi"
+     "HorseSprint-v2.asi" => 00007FF8DCF90000
+ASI: Loading "D:\SteamLibrary\steamapps\common\Red Dead Redemption 2\NoHolstering.asi"
+     "NoHolstering.asi" => 00007FF8C0630000
+ASI: Loading "D:\SteamLibrary\steamapps\common\Red Dead Redemption 2\QuickDraw.asi"
+     "QuickDraw.asi" => 00007FF8AE270000
+ASI: Loading "D:\SteamLibrary\steamapps\common\Red Dead Redemption 2\Rampage.asi"
+     "Rampage.asi" => 00007FF83B4B0000
+ASI: Loading "D:\SteamLibrary\steamapps\common\Red Dead Redemption 2\rdr2-translator.asi"
+     "rdr2-translator.asi" => 00007FF972C00000
+ASI: Loading "D:\SteamLibrary\steamapps\common\Red Dead Redemption 2\RemoveSpeedLimits.asi"
+     "RemoveSpeedLimits.asi" => 00007FF8AE0F0000
+ASI: Loading "D:\SteamLibrary\steamapps\common\Red Dead Redemption 2\StashThatLantern2.8.asi"
+     "StashThatLantern2.8.asi" => 00007FF8B3CA0000
+ASI: Loading "D:\SteamLibrary\steamapps\common\Red Dead Redemption 2\UnlimitedHorseWhistlingDistance.asi"
+     "UnlimitedHorseWhistlingDistance.asi" => 00007FF8AD400000
+ASI: Loading "D:\SteamLibrary\steamapps\common\Red Dead Redemption 2\vfs.asi"
+     "vfs.asi" => 00007FF839AE0000
+LOADER: Finished loading *.asi plugins

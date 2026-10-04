@@ -1,0 +1,286 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<MotionTypesData>
+  <MotionTypes>
+    <Item key="IS_DOG">
+      <FallbackMotionType />
+      <EnterMotions>
+        <Item key="ALIGN">
+          <Motions>
+            <Item key="ENTRY_CLIPSETS_WAGON_REAR_LEFT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@AMB_CREATURE_MAMMAL@WORLD_DOG_WAGON@ALIGN</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <PreferredAngleType>AT_Invalid</PreferredAngleType>
+				  <ForcedGaitForNextMotion>LG_Idle</ForcedGaitForNextMotion>
+                </Item>
+              </ClipSetData>
+			</Item>		
+          </Motions>
+        </Item>
+		<Item key="ABORTINGENTRY">
+          <Motions>
+            <Item key="ENTRY_CLIPSETS_WAGON_REAR_LEFT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@AMB_CREATURE_MAMMAL@WORLD_DOG_WAGON@STAND_ENTER</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+                </Item>				
+              </ClipSetData>
+            </Item>			
+          </Motions>
+        </Item>
+        <Item key="GETIN">
+          <Motions>
+            <Item key="ENTRY_CLIPSETS_WAGON_REAR_LEFT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@AMB_CREATURE_MAMMAL@WORLD_DOG_WAGON@STAND_ENTER</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+                </Item>
+				<!-- Adding it here for preloading-->
+				<Item>
+				  <PedClipSet>CLIPSET@AMB_CREATURE_MAMMAL@WORLD_DOG_WAGON@BASE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				</Item>
+				<Item>
+				  <PedClipSet>CLIPSET@AMB_CREATURE_MAMMAL@WORLD_DOG_WAGON@IDLE1</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				</Item>
+              </ClipSetData>
+            </Item>
+          </Motions>
+        </Item>
+      </EnterMotions>
+	  <InSeatMotions>
+		<Item key="IN_TRANSPORT">
+			<Motions>
+				<Item key="REAR_LEFT">
+					<SpecificFallbackMotionType />
+					<ClipSetData />
+					<MotionData>
+						<Item type="CTransportAnimData">
+							<Name>CoachInteriorPassengerAnimalBase</Name>
+							<BlendIn value="0.25" />
+							<BlendOut value="0.25" />
+							<Condition type="CAIConditionAnd">
+							  <Conditions>
+								<Item type="CAIConditionIsAnimal">
+									<Ped>PrimaryEntity</Ped>
+								</Item>
+								<Item type="CAIConditionIsInAVehicle">
+									<Ped>PrimaryEntity</Ped>
+								</Item>
+								<Item type="CAIConditionBlackboardString">
+									<Name>EmotionalState</Name>
+									<Compare>Idle</Compare>
+								</Item>
+							  </Conditions>
+							</Condition>
+							<MinCurrentGait>LG_Invalid</MinCurrentGait>
+							<MaxCurrentGait>LG_Invalid</MaxCurrentGait>
+							<AnimType>LOOP</AnimType>
+							<NetworkDefId>TaskMotionRider_Layered_OneShot</NetworkDefId>
+							<ClipSetId>CLIPSET@AMB_CREATURE_MAMMAL@WORLD_DOG_WAGON@BASE</ClipSetId>
+							<ClipSetVarIds />
+							<RandomClips>
+								<Item>
+									<VariableClipID>OneShot</VariableClipID>
+									<ClipSet>CLIPSET@AMB_CREATURE_MAMMAL@WORLD_DOG_WAGON@IDLE0</ClipSet>
+								</Item>
+							</RandomClips>
+							<Clips>
+								<Item>
+									<ClipID>base</ClipID>
+									<VariableClipID>OneShot</VariableClipID>
+								</Item>
+							</Clips>
+							<FlagValues>
+								<Item>PreStreamClipset</Item>
+								<Item>BlockLayer0</Item>
+								<Item>BlockLayer1</Item>
+								<Item>BlockLayer2</Item>
+								<Item>BlockLayer3</Item>
+							</FlagValues> 
+							<FilterId />
+							<Priority>PRIORITY_MEDIUM</Priority>
+						</Item>
+						<Item type="CTransportAnimData">
+							<Name>CoachInteriorPassengerAnimalSleep</Name>
+							<BlendIn value="0.25" />
+							<BlendOut value="0.25" />
+							<Condition type="CAIConditionAnd">
+							  <Conditions>
+								<Item type="CAIConditionIsAnimal">
+									<Ped>PrimaryEntity</Ped>
+								</Item>
+								<Item type="CAIConditionIsInAVehicle">
+									<Ped>PrimaryEntity</Ped>
+								</Item>
+								<Item type="CAIConditionBlackboardString">
+									<Name>EmotionalState</Name>
+									<Compare>Sleep</Compare>
+								</Item>
+							  </Conditions>
+							</Condition>
+							<MinCurrentGait>LG_Invalid</MinCurrentGait>
+							<MaxCurrentGait>LG_Invalid</MaxCurrentGait>
+							<AnimType>LOOP</AnimType>
+							<NetworkDefId>TaskMotionRider_Layered_OneShot</NetworkDefId>
+							<ClipSetId>CLIPSET@AMB_CREATURE_MAMMAL@WORLD_DOG_WAGON@IDLE1</ClipSetId>
+							<ClipSetVarIds />
+							<RandomClips>
+								<Item>
+									<VariableClipID>OneShot</VariableClipID>
+									<ClipSet>CLIPSET@AMB_CREATURE_MAMMAL@WORLD_DOG_WAGON@IDLE1</ClipSet>
+								</Item>
+							</RandomClips>
+							<Clips>
+								<Item>
+									<ClipID>idle_d</ClipID>
+									<VariableClipID>OneShot</VariableClipID>
+								</Item>
+							</Clips>
+							<FlagValues>
+								<Item>PreStreamClipset</Item>
+							</FlagValues> 
+							<FilterId />
+							<Priority>PRIORITY_MEDIUM</Priority>
+						</Item>
+						<Item type="CTransportAnimData">
+							<Name>CoachInteriorPassengerAnimalSleepToIdle</Name>
+							<BlendIn value="0.25" />
+							<BlendOut value="0.25" />
+							<Condition type="CAIConditionAnd">
+							  <Conditions>
+								<Item type="CAIConditionIsAnimal">
+									<Ped>PrimaryEntity</Ped>
+								</Item>
+								<Item type="CAIConditionIsInAVehicle">
+									<Ped>PrimaryEntity</Ped>
+								</Item>
+								<Item type="CAIConditionBlackboardString">
+									<Name>EmotionalState</Name>
+									<Compare>SleepToIdle</Compare>
+								</Item>
+							  </Conditions>
+							</Condition>
+							<MinCurrentGait>LG_Invalid</MinCurrentGait>
+							<MaxCurrentGait>LG_Invalid</MaxCurrentGait>
+							<AnimType>ONESHOT</AnimType>
+							<NetworkDefId>TaskMotionRider_Layered_OneShot</NetworkDefId>
+							<ClipSetId>CLIPSET@AMB_CREATURE_MAMMAL@WORLD_DOG_WAGON@TRANS_RESTING</ClipSetId>
+							<ClipSetVarIds />
+							<Clips>
+								<Item>
+									<ClipID>trans</ClipID>
+									<VariableClipID>OneShot</VariableClipID>
+								</Item>
+							</Clips>
+							<FlagValues>
+								<Item>PreStreamClipset</Item>
+								<Item>BlockLayer0</Item>
+								<Item>BlockLayer1</Item>
+								<Item>BlockLayer2</Item>
+								<Item>BlockLayer3</Item>
+							</FlagValues> 
+							<FilterId />
+							<Priority>PRIORITY_HIGH</Priority>
+						</Item>
+						<Item type="CTransportAnimData">
+							<Name>CoachInteriorPassengerAnimalIdleToSleep</Name>
+							<BlendIn value="0.25" />
+							<BlendOut value="0.25" />
+							<Condition type="CAIConditionAnd">
+							  <Conditions>
+								<Item type="CAIConditionIsAnimal">
+									<Ped>PrimaryEntity</Ped>
+								</Item>
+								<Item type="CAIConditionIsInAVehicle">
+									<Ped>PrimaryEntity</Ped>
+								</Item>
+								<Item type="CAIConditionBlackboardString">
+									<Name>EmotionalState</Name>
+									<Compare>IdleToSleep</Compare>
+								</Item>
+							  </Conditions>
+							</Condition>
+							<MinCurrentGait>LG_Invalid</MinCurrentGait>
+							<MaxCurrentGait>LG_Invalid</MaxCurrentGait>
+							<AnimType>ONESHOT</AnimType>
+							<NetworkDefId>TaskMotionRider_Layered_OneShot</NetworkDefId>
+							<ClipSetId>CLIPSET@AMB_CREATURE_MAMMAL@WORLD_DOG_WAGON@TRANS_SLEEPING</ClipSetId>
+							<ClipSetVarIds />
+							<Clips>
+								<Item>
+									<ClipID>trans</ClipID>
+									<VariableClipID>OneShot</VariableClipID>
+								</Item>
+							</Clips>
+							<FlagValues>
+								<Item>PreStreamClipset</Item>
+								<Item>BlockLayer0</Item>
+								<Item>BlockLayer1</Item>
+								<Item>BlockLayer2</Item>
+								<Item>BlockLayer3</Item>
+							</FlagValues> 
+							<FilterId />
+							<Priority>PRIORITY_HIGH</Priority>
+						</Item>
+					</MotionData>
+					<NetworkControllers>
+						<Item type="CTransportNetworkController_PassengerAnimal">
+							<MinDelayToSleepTime value="12.0"/>
+							<MaxDelayToSleepTime value="20.0"/>
+							<IdleEmotionState>Idle</IdleEmotionState>
+							<SleepEmotionState>Sleep</SleepEmotionState>
+							<SleepToIdleEmotionState>SleepToIdle</SleepToIdleEmotionState>
+							<IdleToSleepEmotionState>IdleToSleep</IdleToSleepEmotionState>
+						</Item>
+					</NetworkControllers>
+				</Item>
+			</Motions>
+        </Item>
+      </InSeatMotions>
+      <ExitMotions>
+        <Item key="INSEATTOGETOUT">
+          <Motions>
+            <Item key="EXIT_CLIPSETS_WAGON_REAR_LEFT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+				<Item>
+				  <PedClipSet>CLIPSET@AMB_CREATURE_MAMMAL@WORLD_DOG_WAGON@WALK_EXIT</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				</Item>
+              </ClipSetData>
+            </Item>		
+          </Motions>
+        </Item>
+        <Item key="EXITSEAT">
+          <Motions>
+            <Item key="EXIT_CLIPSETS_WAGON_REAR_LEFT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+				<Item>
+				  <PedClipSet>CLIPSET@AMB_CREATURE_MAMMAL@WORLD_DOG_WAGON@WALK_EXIT</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <InformationFlags />
+				</Item>				
+              </ClipSetData>
+            </Item>			
+          </Motions>
+        </Item>
+      </ExitMotions>
+    </Item>
+  </MotionTypes>
+</MotionTypesData>

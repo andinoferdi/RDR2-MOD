@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<TypeSelectionData>
+	<Item key="RIDER">
+		<!-- These are evaluated top down, if the flags are a subset of the current flags we choose that motion type -->
+		<MotionTypesByPriority>
+			<Item>
+				<MotionTypeHash>DEAD</MotionTypeHash>
+				<TriggerConditionFlags>TF_DeadExit</TriggerConditionFlags>
+				<PreStreamConditionFlags>PSF_CanUseDeadExit</PreStreamConditionFlags>
+				<PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+			</Item>		
+			<Item>
+				<MotionTypeHash>CARRYING_PROP_HITCHING</MotionTypeHash>
+ 				<TriggerConditionFlags>TF_Hitching TF_CarryingProp</TriggerConditionFlags>
+				<PreStreamConditionFlags>PSF_CanUseHitching PSF_CarryingProp</PreStreamConditionFlags>
+				<PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+			</Item>		
+			<Item>
+				<MotionTypeHash>CARRYING_PROP_AGITATED</MotionTypeHash>
+ 				<TriggerConditionFlags>TF_CarryingProp TF_Agitated</TriggerConditionFlags>
+				<PreStreamConditionFlags>PSF_CarryingProp</PreStreamConditionFlags>
+				<PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+			</Item>	
+			<Item>
+				<MotionTypeHash>CARRYING_PROP_NORMAL</MotionTypeHash>
+ 				<TriggerConditionFlags>TF_CarryingProp</TriggerConditionFlags>
+				<PreStreamConditionFlags>PSF_CarryingProp</PreStreamConditionFlags>
+				<PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+			</Item>			
+			<Item>
+				<MotionTypeHash>HITCHING_OCCLUDED</MotionTypeHash>
+				<TriggerConditionFlags>TF_Hitching TF_Occluded</TriggerConditionFlags>
+				<ExcludedTriggerConditionFlags></ExcludedTriggerConditionFlags>
+				<PreStreamConditionFlags>PSF_CanUseHitching PSF_SeatOccluded</PreStreamConditionFlags>
+				<PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+			</Item>
+			<Item>
+				<MotionTypeHash>HITCHING</MotionTypeHash>
+				<TriggerConditionFlags>TF_Hitching</TriggerConditionFlags>
+				<ExcludedTriggerConditionFlags>TF_Jacking TF_FromAir</ExcludedTriggerConditionFlags>
+				<PreStreamConditionFlags>PSF_CanUseHitching</PreStreamConditionFlags>
+				<PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+			</Item>
+			<Item>
+				<MotionTypeHash>EXIT_TO_AIM_2H</MotionTypeHash>
+				<TriggerConditionFlags>TF_ExitToAimTwoHand</TriggerConditionFlags>
+				<PreStreamConditionFlags>PSF_IsAIPed</PreStreamConditionFlags>
+				<PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+			</Item>
+			<Item>
+				<MotionTypeHash>EXIT_TO_AIM_1H</MotionTypeHash>
+				<TriggerConditionFlags>TF_ExitToAimOneHand</TriggerConditionFlags>
+				<PreStreamConditionFlags>PSF_IsAIPed</PreStreamConditionFlags>
+				<PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+			</Item>
+			<Item>
+				<MotionTypeHash>TRANSITION_ABORT</MotionTypeHash>
+				<TriggerConditionFlags>TF_TransportTransition TF_TransportTransitionAbort</TriggerConditionFlags>
+				<PreStreamConditionFlags></PreStreamConditionFlags>
+				<PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+			</Item>
+			<Item>
+				<MotionTypeHash>JACKING_TRANSITION</MotionTypeHash>
+				<TriggerConditionFlags>TF_TransportTransition TF_Jacking</TriggerConditionFlags>
+				<PreStreamConditionFlags>PSF_UnfriendlyPedUsingSeat</PreStreamConditionFlags>
+				<PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+			</Item>
+			<Item>
+				<MotionTypeHash>JACKING_FROM_MELEE</MotionTypeHash>
+				<TriggerConditionFlags>TF_Jacking TF_MeleeJackingPed</TriggerConditionFlags>
+				<PreStreamConditionFlags>PSF_UnfriendlyPedUsingSeat</PreStreamConditionFlags>
+				<PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+			</Item>
+			<Item>
+				<MotionTypeHash>TRANSITION</MotionTypeHash>
+				<TriggerConditionFlags>TF_TransportTransition</TriggerConditionFlags>
+				<PreStreamConditionFlags></PreStreamConditionFlags>
+				<PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+			</Item>
+			<Item>
+				<MotionTypeHash>FROM_AIR</MotionTypeHash>
+				<TriggerConditionFlags>TF_FromAir</TriggerConditionFlags>
+				<ExcludedTriggerConditionFlags>TF_Jacking</ExcludedTriggerConditionFlags>
+				<PreStreamConditionFlags></PreStreamConditionFlags>
+				<PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+			</Item>
+			<Item>
+				<MotionTypeHash>FROM_ABOVE</MotionTypeHash>
+				<TriggerConditionFlags>TF_FromAbove</TriggerConditionFlags>
+				<ExcludedTriggerConditionFlags>TF_Jacking</ExcludedTriggerConditionFlags>
+				<PreStreamConditionFlags></PreStreamConditionFlags>
+				<PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+			</Item>
+			<Item>
+				<MotionTypeHash>FROM_BELOW</MotionTypeHash>
+				<TriggerConditionFlags>TF_FromBelow</TriggerConditionFlags>
+				<ExcludedTriggerConditionFlags>TF_Jacking TF_FromWater</ExcludedTriggerConditionFlags>
+				<PreStreamConditionFlags></PreStreamConditionFlags>
+				<PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+			</Item>
+			<Item>
+				<MotionTypeHash>BAREBACK_OCCLUDED_JACKING</MotionTypeHash>
+				<TriggerConditionFlags>TF_BarebackEntry TF_Occluded TF_Jacking</TriggerConditionFlags>
+				<PreStreamConditionFlags>PSF_MountBareback PSF_SeatOccluded PSF_UnfriendlyPedUsingSeat</PreStreamConditionFlags>
+				<PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+			</Item>
+			<Item>
+				<MotionTypeHash>OCCLUDED_JACKING</MotionTypeHash>
+				<TriggerConditionFlags>TF_Occluded TF_Jacking</TriggerConditionFlags>
+				<PreStreamConditionFlags>PSF_SeatOccluded PSF_UnfriendlyPedUsingSeat</PreStreamConditionFlags>
+				<PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+			</Item>
+			<Item>
+				<MotionTypeHash>BAREBACK_OCCLUDED</MotionTypeHash>
+				<TriggerConditionFlags>TF_BarebackEntry TF_Occluded</TriggerConditionFlags>
+				<PreStreamConditionFlags>PSF_MountBareback PSF_SeatOccluded</PreStreamConditionFlags>
+				<PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+			</Item>
+			<Item>
+				<MotionTypeHash>OCCLUDED</MotionTypeHash>
+				<TriggerConditionFlags>TF_Occluded</TriggerConditionFlags>
+				<PreStreamConditionFlags>PSF_SeatOccluded</PreStreamConditionFlags>
+				<PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+			</Item>
+			<Item>
+				<MotionTypeHash>JACKING_FROM_CROUCH</MotionTypeHash>
+				<TriggerConditionFlags>TF_Jacking TF_JackingPedCrouched</TriggerConditionFlags>
+				<PreStreamConditionFlags>PSF_UnfriendlyPedUsingSeat PSF_IsCrouched</PreStreamConditionFlags>
+				<PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+			</Item>
+			<Item>
+				<MotionTypeHash>JACKING_FROM_BAREBACK</MotionTypeHash>
+				<TriggerConditionFlags>TF_Jacking TF_BarebackEntry</TriggerConditionFlags>
+				<PreStreamConditionFlags>PSF_UnfriendlyPedUsingSeat PSF_MountBareback</PreStreamConditionFlags>
+				<PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+			</Item>
+			<Item>
+				<MotionTypeHash>JACKING</MotionTypeHash>
+				<TriggerConditionFlags>TF_Jacking</TriggerConditionFlags>
+				<PreStreamConditionFlags>PSF_UnfriendlyPedUsingSeat</PreStreamConditionFlags>
+				<PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+			</Item>
+			<Item>
+				<MotionTypeHash>FROM_WATER</MotionTypeHash>
+				<TriggerConditionFlags>TF_FromWater</TriggerConditionFlags>
+				<ExcludedTriggerConditionFlags></ExcludedTriggerConditionFlags> 
+				<PreStreamConditionFlags>PSF_CanUseWaterEntryExit</PreStreamConditionFlags>
+				<PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+			</Item>
+			<Item>
+				<MotionTypeHash>MOVING</MotionTypeHash>
+				<TriggerConditionFlags>TF_MovingEntryExit</TriggerConditionFlags>
+				<ExcludedTriggerConditionFlags>TF_FromWater TF_FromRear TF_Injured</ExcludedTriggerConditionFlags>
+				<PreStreamConditionFlags>PSF_CanUseMovingEntryExit PSF_IsLocalPlayer</PreStreamConditionFlags>
+				<PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+			</Item>			
+			<Item>
+				<MotionTypeHash>BAREBACK</MotionTypeHash>
+ 				<TriggerConditionFlags>TF_BarebackEntry</TriggerConditionFlags>
+				<ExcludedTriggerConditionFlags>TF_MovingEntryExit</ExcludedTriggerConditionFlags>
+				<PreStreamConditionFlags>PSF_MountBareback</PreStreamConditionFlags>
+				<PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+			</Item>
+			<Item>
+				<MotionTypeHash>AGITATED</MotionTypeHash>
+				<TriggerConditionFlags>TF_Agitated</TriggerConditionFlags>
+				<ExcludedTriggerConditionFlags>TF_Bonded TF_DisableMotionExit</ExcludedTriggerConditionFlags>
+				<PreStreamConditionFlags>PSF_MountAgitated</PreStreamConditionFlags>
+				<PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+			</Item>
+			<Item>
+				<MotionTypeHash>INJURED</MotionTypeHash>
+				<TriggerConditionFlags>TF_Injured</TriggerConditionFlags>
+				<PreStreamConditionFlags>PSF_IsInjured PSF_IsAIPed</PreStreamConditionFlags>
+				<PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+			</Item>
+			<Item>
+				<MotionTypeHash>DRUNK</MotionTypeHash>
+				<TriggerConditionFlags>TF_Drunk</TriggerConditionFlags>
+				<PreStreamConditionFlags>PSF_IsDrunk</PreStreamConditionFlags>
+				<PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+			</Item>
+			<Item>
+				<MotionTypeHash>ACTION</MotionTypeHash>
+				<TriggerConditionFlags>TF_Action</TriggerConditionFlags>
+				<ExcludedTriggerConditionFlags>TF_Bonded TF_DisableMotionEntry TF_DisableMotionExit</ExcludedTriggerConditionFlags>
+				<PreStreamConditionFlags>PSF_CanUseActionMode</PreStreamConditionFlags>
+				<PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+			</Item>
+			<Item>
+				<MotionTypeHash>BONDED</MotionTypeHash>
+				<TriggerConditionFlags>TF_Bonded</TriggerConditionFlags>
+				<PreStreamConditionFlags>PSF_CanUseBondedEntry</PreStreamConditionFlags>
+				<PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+			</Item>
+			<Item>
+				<MotionTypeHash>FROM_CROUCH</MotionTypeHash>
+				<TriggerConditionFlags>TF_FromCrouch</TriggerConditionFlags>
+				<PreStreamConditionFlags>PSF_IsCrouched</PreStreamConditionFlags>
+				<PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+			</Item>
+			<Item>
+				<MotionTypeHash>NORMAL_FEMALE</MotionTypeHash>
+				<TriggerConditionFlags>TF_IsPedFemale</TriggerConditionFlags>
+				<PreStreamConditionFlags>PSF_IsPedFemale</PreStreamConditionFlags>
+			</Item>
+			<Item>
+				<MotionTypeHash>NORMAL</MotionTypeHash>
+				<TriggerConditionFlags></TriggerConditionFlags>
+				<PreStreamConditionFlags></PreStreamConditionFlags>
+			</Item>
+		</MotionTypesByPriority>
+	</Item>		
+</TypeSelectionData>

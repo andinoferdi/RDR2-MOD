@@ -1,0 +1,112 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<MotionTypesData>
+  <MotionTypes>
+    <Item key="NORMAL">
+      <FallbackMotionType />
+      <EnterMotions>
+        <Item key="ALIGN">
+          <Motions>
+            <Item key="ONBOARD_ENTRY_CLIPSETS_WAGON_TO_FRONT_LEFT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@STANDARD@FRONT@FL@ENTER@FROM@ONBOARD@NORMAL@ALIGN@MALE_STAND</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Idle</PreferredGait>
+				  <PreferredAngleType>AT_Invalid</PreferredAngleType>
+				  <ForcedGaitForNextMotion>LG_Idle</ForcedGaitForNextMotion>
+                </Item>			
+              </ClipSetData>
+            </Item>
+            <Item key="ONBOARD_ENTRY_CLIPSETS_CHUCKWAGON_TO_FRONT_LEFT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@CHUCKWAGON@FRONT@FL@ENTER@FROM@ONBOARD@NORMAL@ALIGN@MALE_STAND</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Idle</PreferredGait>
+				  <PreferredAngleType>AT_Invalid</PreferredAngleType>
+				  <ForcedGaitForNextMotion>LG_Idle</ForcedGaitForNextMotion>
+                </Item>			
+              </ClipSetData>
+            </Item>			
+          </Motions>
+        </Item>
+        <Item key="GETIN">
+          <Motions>
+            <Item key="ONBOARD_ENTRY_CLIPSETS_WAGON_TO_FRONT_LEFT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@STANDARD@FRONT@FL@ENTER@FROM@ONBOARD@NORMAL@GET_IN@MALE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+                </Item>			
+              </ClipSetData>
+            </Item>
+            <Item key="ONBOARD_ENTRY_CLIPSETS_CHUCKWAGON_TO_FRONT_LEFT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@CHUCKWAGON@FRONT@FL@ENTER@FROM@ONBOARD@NORMAL@GET_IN@MALE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+                </Item>			
+              </ClipSetData>
+            </Item>			
+          </Motions>
+        </Item>
+      </EnterMotions>
+      <ExitMotions>
+        <Item key="INSEATTOGETOUT">
+          <Motions>
+            <Item key="ONBOARD_EXIT_CLIPSETS_WAGON_TO_FRONT_LEFT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@STANDARD@FRONT@FL@EXIT@TO@LAND@NORMAL@GET_OUT_START@MALE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+                </Item>			
+              </ClipSetData>
+            </Item>			
+          </Motions>
+        </Item>
+         <Item key="ONBOARD_EXIT_CLIPSETS_CHUCKWAGON_TO_FRONT_LEFT">
+           <SpecificFallbackMotionType />
+           <ClipSetData>
+             <Item>
+               <PedClipSet>CLIPSET@VEH_WAGON@STANDARD@FRONT@FL@EXIT@TO@LAND@NORMAL@GET_OUT_START@MALE</PedClipSet>
+               <TransportClipSet></TransportClipSet>
+               <PreferredGait>LG_Invalid</PreferredGait>
+             </Item>			
+           </ClipSetData>
+         </Item>				
+        <Item key="EXITSEAT">
+          <Motions>
+            <Item key="ONBOARD_EXIT_CLIPSETS_WAGON_TO_FRONT_LEFT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@STANDARD@FRONT@FL@EXIT@TO@LAND@NORMAL@GET_OUT@MALE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+                </Item>				
+              </ClipSetData>
+            </Item>
+            <Item key="ONBOARD_EXIT_CLIPSETS_CHUCKWAGON_TO_FRONT_LEFT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@STANDARD@FRONT@FL@EXIT@TO@LAND@NORMAL@GET_OUT@MALE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+                </Item>			
+              </ClipSetData>
+            </Item>			
+          </Motions>
+        </Item>
+      </ExitMotions>
+    </Item>
+  </MotionTypes>
+</MotionTypesData>

@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<MotionTypesData>
+  <MotionTypes>
+	<Item key="EXIT_TO_AIM_2H">
+      <FallbackMotionType>OPEN_DOOR</FallbackMotionType>
+      <ExitMotions>
+        <Item key="INSEATTOGETOUT">
+          <Motions>
+            <Item key="SEAT_COACH_INTERIOR_FRONT_LEFT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_COACH@STANDARD@REAR@FL@EXIT@TO@LAND@AIM@2H@GET_OUT_START@MALE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Idle</PreferredGait>
+                  <ClipName>sit_to_get_out</ClipName>
+                </Item>
+              </ClipSetData>
+            </Item>
+            <Item key="SEAT_COACH_INTERIOR_REAR_LEFT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_COACH@STANDARD@REAR@RL@EXIT@TO@LAND@AIM@2H@GET_OUT_START@MALE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Idle</PreferredGait>
+                  <ClipName>sit_to_get_out</ClipName>
+                </Item>
+              </ClipSetData>
+            </Item>
+			<Item key="SEAT_COACH_INTERIOR_UNSHELTERED_FRONT_LEFT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_COACH@STANDARD@REAR@FL@EXIT@TO@LAND@AIM@2H@GET_OUT_START@MALE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Idle</PreferredGait>
+                  <ClipName>sit_to_get_out</ClipName>
+                </Item>
+              </ClipSetData>
+            </Item>
+            <Item key="SEAT_COACH_INTERIOR_UNSHELTERED_REAR_LEFT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_COACH@STANDARD@REAR@RL@EXIT@TO@LAND@AIM@2H@GET_OUT_START@MALE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Idle</PreferredGait>
+                  <ClipName>sit_to_get_out</ClipName>
+                </Item>
+              </ClipSetData>
+            </Item>
+          </Motions>
+        </Item>
+        <Item key="EXITSEAT">
+          <Motions>
+            <Item key="EXIT_CLIPSETS_COACH_INTERIOR_LEFT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                <PedClipSet>CLIPSET@VEH_COACH@STANDARD@REAR@COMMON@EXIT@TO@LAND@AIM@2H@GET_OUT@MALE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Idle</PreferredGait>
+                </Item>
+              </ClipSetData>
+            </Item>
+          </Motions>
+        </Item>
+      </ExitMotions>
+    </Item>
+  </MotionTypes>
+</MotionTypesData>

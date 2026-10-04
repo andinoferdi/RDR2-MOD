@@ -1,0 +1,257 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<MotionTypesData>
+  <MotionTypes>
+    <Item key="NORMAL">
+      <FallbackMotionType />
+      <EnterMotions>
+        <Item key="ALIGN">
+          <Motions>
+            <Item key="ENTRY_CLIPSETS_CART_LARGE_SINGLE_SEATER_FRONT_RIGHT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_CART_LARGE@STANDARD@FRONT@FR@ENTER@FROM@LAND@NORMAL@ALIGN@STAND@MALE_STAND</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Idle</PreferredGait>
+                  <PreferredAngleType>AT_Invalid</PreferredAngleType>
+                  <ForcedGaitForNextMotion>LG_Idle</ForcedGaitForNextMotion>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_CART_LARGE@STANDARD@FRONT@FR@ENTER@FROM@LAND@NORMAL@ALIGN@WALK@MALE_WALK_90</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Walk</PreferredGait>
+                  <PreferredAngleType>AT_90</PreferredAngleType>
+                  <ForcedGaitForNextMotion>LG_Walk</ForcedGaitForNextMotion>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_CART_LARGE@STANDARD@FRONT@FR@ENTER@FROM@LAND@NORMAL@ALIGN@WALK@MALE_WALK_45</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Walk</PreferredGait>
+                  <PreferredAngleType>AT_45</PreferredAngleType>
+                  <ForcedGaitForNextMotion>LG_Walk</ForcedGaitForNextMotion>
+                  <PreStreamConditionFlags>PSF_DoNotPreStream</PreStreamConditionFlags>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_CART_LARGE@STANDARD@FRONT@FR@ENTER@FROM@LAND@NORMAL@ALIGN@WALK@MALE_WALK_0</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Walk</PreferredGait>
+                  <PreferredAngleType>AT_0</PreferredAngleType>
+                  <ForcedGaitForNextMotion>LG_Walk</ForcedGaitForNextMotion>
+                  <PreStreamConditionFlags>PSF_DoNotPreStream</PreStreamConditionFlags>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_CART_LARGE@STANDARD@FRONT@FR@ENTER@FROM@LAND@NORMAL@ALIGN@WALK@MALE_WALK_-45</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Walk</PreferredGait>
+                  <PreferredAngleType>AT_N45</PreferredAngleType>
+                  <ForcedGaitForNextMotion>LG_Walk</ForcedGaitForNextMotion>
+                  <PreStreamConditionFlags>PSF_DoNotPreStream</PreStreamConditionFlags>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_CART_LARGE@STANDARD@FRONT@FR@ENTER@FROM@LAND@NORMAL@ALIGN@WALK@MALE_WALK_-90</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Walk</PreferredGait>
+                  <PreferredAngleType>AT_N90</PreferredAngleType>
+                  <ForcedGaitForNextMotion>LG_Walk</ForcedGaitForNextMotion>
+                  <PreStreamConditionFlags>PSF_DoNotPreStream</PreStreamConditionFlags>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_CART_LARGE@STANDARD@FRONT@FR@ENTER@FROM@LAND@NORMAL@ALIGN@RUN@MALE_RUN_90</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Run</PreferredGait>
+                  <PreferredAngleType>AT_90</PreferredAngleType>
+                  <ForcedGaitForNextMotion>LG_Run</ForcedGaitForNextMotion>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_CART_LARGE@STANDARD@FRONT@FR@ENTER@FROM@LAND@NORMAL@ALIGN@RUN@MALE_RUN_45</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Run</PreferredGait>
+                  <PreferredAngleType>AT_45</PreferredAngleType>
+                  <ForcedGaitForNextMotion>LG_Run</ForcedGaitForNextMotion>
+				  
+                  <PreStreamConditionFlags>PSF_DoNotPreStream</PreStreamConditionFlags>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_CART_LARGE@STANDARD@FRONT@FR@ENTER@FROM@LAND@NORMAL@ALIGN@RUN@MALE_RUN_0</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Run</PreferredGait>
+                  <PreferredAngleType>AT_0</PreferredAngleType>
+                  <ForcedGaitForNextMotion>LG_Run</ForcedGaitForNextMotion>
+                  <PreStreamConditionFlags>PSF_DoNotPreStream</PreStreamConditionFlags>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_CART_LARGE@STANDARD@FRONT@FR@ENTER@FROM@LAND@NORMAL@ALIGN@RUN@MALE_RUN_-45</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Run</PreferredGait>
+                  <PreferredAngleType>AT_N45</PreferredAngleType>
+                  <ForcedGaitForNextMotion>LG_Run</ForcedGaitForNextMotion>
+                  <PreStreamConditionFlags>PSF_DoNotPreStream</PreStreamConditionFlags>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_CART_LARGE@STANDARD@FRONT@FR@ENTER@FROM@LAND@NORMAL@ALIGN@RUN@MALE_RUN_-90</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Run</PreferredGait>
+                  <PreferredAngleType>AT_N90</PreferredAngleType>
+                  <ForcedGaitForNextMotion>LG_Run</ForcedGaitForNextMotion>
+                  <PreStreamConditionFlags>PSF_DoNotPreStream</PreStreamConditionFlags>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>             
+              </ClipSetData>
+            </Item>       
+          </Motions>
+        </Item>
+        <Item key="ABORTINGENTRY">
+          <Motions>
+            <Item key="ENTRY_CLIPSETS_CART_LARGE_SINGLE_SEATER_FRONT_RIGHT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_CART_LARGE@STANDARD@FRONT@FR@ENTER@FROM@LAND@NORMAL@ABORT@MALE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+              </ClipSetData>
+            </Item>       
+          </Motions>
+        </Item>
+        <Item key="GETIN">
+          <Motions>
+            <Item key="ENTRY_CLIPSETS_CART_LARGE_SINGLE_SEATER_FRONT_RIGHT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_CART_LARGE@CART07@FRONT@FR@ENTER@FROM@LAND@NORMAL@GET_IN@MALE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <ClipName>get_in_to_seat_wagon06x</ClipName>	
+<Flags>CF_AllowWeaponHolding</Flags>				  
+                </Item>
+              </ClipSetData>
+            </Item>       
+          </Motions>
+        </Item>
+        <Item key="GETINASSISTED">
+          <Motions>
+            <Item key="ENTRY_CLIPSETS_CART_LARGE_STANDARD_FRONT_RIGHT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_CART_LARGE@STANDARD@FRONT@FR@ENTER@FROM@LAND@ASSIST@GET_IN@MALE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+              </ClipSetData>
+            </Item>
+          </Motions>
+        </Item>     
+      </EnterMotions>
+      <InSeatMotions>
+        <Item key="SHUNT">
+          <Motions>
+            <Item key="FRONT_RIGHT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_CART_LARGE@STANDARD@FRONT@FR@IN_SEAT@MALE@BASE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+              </ClipSetData>
+            </Item>       
+          </Motions>
+        </Item>
+        <Item key="BRAKE">
+          <Motions>
+            <Item key="FRONT_RIGHT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_CART_LARGE@STANDARD@FRONT@FR@IN_SEAT@MALE@BASE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+              </ClipSetData>
+            </Item>       
+          </Motions>
+        </Item>     
+      </InSeatMotions>
+      <ExitMotions>
+        <Item key="INSEATTOGETOUT">
+          <Motions>
+            <Item key="EXIT_CLIPSETS_CART_LARGE_SINGLE_SEATER_FRONT_RIGHT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_CART_LARGE@STANDARD@FRONT@FR@EXIT@TO@LAND@NORMAL@GET_OUT_START@MALE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+              </ClipSetData>
+            </Item>
+          </Motions>
+        </Item>
+        <Item key="EXITSEAT">
+          <Motions>
+            <Item key="EXIT_CLIPSETS_CART_LARGE_SINGLE_SEATER_FRONT_RIGHT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+			  	<Item>
+                  <PedClipSet>CLIPSET@VEH_CART_LARGE@STANDARD@FRONT@FR@EXIT@TO@LAND@NORMAL@GET_OUT@MALE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+				  <ClipName>jump_out</ClipName>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+                  <TriggerConditionFlags>TF_JumpOut</TriggerConditionFlags>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+				<Item>
+                  <PedClipSet>CLIPSET@VEH_CART_LARGE@STANDARD@FRONT@FR@EXIT@TO@LAND@NORMAL@GET_OUT@MALE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <ClipName>dead_fall_out</ClipName>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+                  <TriggerConditionFlags>TF_DeadFallOut</TriggerConditionFlags>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_CART_LARGE@STANDARD@FRONT@FR@EXIT@TO@LAND@NORMAL@GET_OUT@MALE@GET_OUT_STAND</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Idle</PreferredGait>
+                  <PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_CART_LARGE@STANDARD@FRONT@FR@EXIT@TO@LAND@NORMAL@GET_OUT@MALE@GET_OUT_WALK</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Walk</PreferredGait>
+                  <PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_CART_LARGE@STANDARD@FRONT@FR@EXIT@TO@LAND@NORMAL@GET_OUT@MALE@GET_OUT_RUN</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Run</PreferredGait>
+                  <PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+              </ClipSetData>
+            </Item>       
+          </Motions>
+        </Item>
+      </ExitMotions>
+    </Item>
+  </MotionTypes>
+</MotionTypesData>

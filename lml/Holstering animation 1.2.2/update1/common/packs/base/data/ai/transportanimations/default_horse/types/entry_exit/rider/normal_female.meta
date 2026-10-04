@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<MotionTypesData>
+  <MotionTypes>
+    <Item key="NORMAL_FEMALE">
+      <FallbackMotionType>NORMAL</FallbackMotionType>
+	  <InSeatMotions>	  
+        <Item key="SHUFFLETOSEAT">
+          <Motions>
+            <Item key="PASSENGER">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_HORSEBACK@SEAT_SADDLE@MALE@NORMAL@IDLE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <ClipName>shuffle_seat</ClipName>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <TriggerConditionFlags>TF_FemaleShuffleSeatMP</TriggerConditionFlags>
+                </Item>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_HORSEBACK@SEAT_SADDLE@FEMALE@NORMAL@IDLE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <ClipName>shuffle_seat</ClipName>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+                </Item>
+              </ClipSetData>
+            </Item>
+          </Motions>
+        </Item>
+	  </InSeatMotions>
+    </Item>
+  </MotionTypes>
+</MotionTypesData>

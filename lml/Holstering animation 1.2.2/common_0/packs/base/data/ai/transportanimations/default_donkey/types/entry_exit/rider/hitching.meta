@@ -1,0 +1,167 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<MotionTypesData>
+  <MotionTypes>
+    <Item key="HITCHING">
+      <FallbackMotionType>NORMAL</FallbackMotionType>
+      <EnterMotions>
+	   <Item key="ALIGN">
+          <Motions>
+            <Item key="ENTRY_CLIPSETS_HORSE_STANDARD_FRONT_LEFT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@LEFT@ENTER@LAND@PED@SADDLE@MALE@ALIGN@UNHITCH@STAND</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Idle</PreferredGait>
+				  <PreferredAngleType>AT_Invalid</PreferredAngleType>
+				  <ForcedGaitForNextMotion>LG_Idle</ForcedGaitForNextMotion>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+              </ClipSetData>
+            </Item>
+			<Item key="ENTRY_CLIPSETS_HORSE_STANDARD_FRONT_RIGHT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@RIGHT@ENTER@LAND@PED@SADDLE@MALE@ALIGN@UNHITCH@STAND</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Idle</PreferredGait>
+				  <PreferredAngleType>AT_Invalid</PreferredAngleType>
+				  <ForcedGaitForNextMotion>LG_Idle</ForcedGaitForNextMotion>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+              </ClipSetData>
+            </Item>
+		   </Motions>
+        </Item>
+		<Item key="UNHITCH">
+          <Motions>
+            <Item key="ENTRY_CLIPSETS_HORSE_STANDARD_FRONT_LEFT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+<!-- 			  	<Item>
+                  <PedClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@LEFT@ENTER@LAND@PED@SADDLE@MALE@ALIGN@UNHITCH@GROUND</PedClipSet>
+                  <TransportClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@LEFT@ENTER@LAND@PED@SADDLE@MOUNT@ALIGN@UNHITCH@GROUND</TransportClipSet>
+				  <ClipName>unhitch_to_seat</ClipName>
+                  <PreferredGait>LG_Idle</PreferredGait>
+				  <PreferredAngleType>AT_Invalid</PreferredAngleType>
+				  <ForcedGaitForNextMotion>LG_Idle</ForcedGaitForNextMotion>
+				  <TriggerConditionFlags>TF_HitchToGround</TriggerConditionFlags>
+				  <PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item> -->
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@LEFT@ENTER@LAND@PED@SADDLE@MALE@ALIGN@UNHITCH</PedClipSet>
+                  <TransportClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@LEFT@ENTER@LAND@PED@SADDLE@MOUNT@ALIGN@UNHITCH</TransportClipSet>
+				  <ClipName>unhitch_to_seat</ClipName>
+                  <PreferredGait>LG_Idle</PreferredGait>
+				  <PreferredAngleType>AT_Invalid</PreferredAngleType>
+				  <ForcedGaitForNextMotion>LG_Idle</ForcedGaitForNextMotion>
+				  <PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+              </ClipSetData>
+            </Item>
+			<Item key="ENTRY_CLIPSETS_HORSE_STANDARD_FRONT_RIGHT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+<!-- 			  	<Item>
+                  <PedClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@RIGHT@ENTER@LAND@PED@SADDLE@MALE@ALIGN@UNHITCH@GROUND</PedClipSet>
+                  <TransportClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@RIGHT@ENTER@LAND@PED@SADDLE@MOUNT@ALIGN@UNHITCH@GROUND</TransportClipSet>
+				  <ClipName>unhitch_to_seat</ClipName>
+                  <PreferredGait>LG_Idle</PreferredGait>
+				  <PreferredAngleType>AT_Invalid</PreferredAngleType>
+				  <ForcedGaitForNextMotion>LG_Idle</ForcedGaitForNextMotion>
+				  <TriggerConditionFlags>TF_HitchToGround</TriggerConditionFlags>
+				  <PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item> -->
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@RIGHT@ENTER@LAND@PED@SADDLE@MALE@ALIGN@UNHITCH</PedClipSet>
+                  <TransportClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@RIGHT@ENTER@LAND@PED@SADDLE@MOUNT@ALIGN@UNHITCH</TransportClipSet>
+				  <ClipName>unhitch_to_seat</ClipName>
+                  <PreferredGait>LG_Idle</PreferredGait>
+				  <PreferredAngleType>AT_Invalid</PreferredAngleType>
+				  <ForcedGaitForNextMotion>LG_Idle</ForcedGaitForNextMotion>
+				  <PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+              </ClipSetData>
+            </Item>
+		   </Motions>
+        </Item>	
+      </EnterMotions>
+      <ExitMotions>
+        <Item key="EXITSEAT">
+          <Motions>
+            <Item key="EXIT_CLIPSETS_HORSE_STANDARD_FRONT_LEFT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+				<Item>
+                  <PedClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@LEFT@EXIT@LAND@PED@SADDLE@MALE@HITCHING@GROUND@GET_OFF</PedClipSet>
+				  <TransportClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@LEFT@EXIT@LAND@PED@SADDLE@MOUNT@HITCHING@GROUND@GET_OFF</TransportClipSet>
+				  <ClipName>get_out_to_hitch</ClipName>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <TriggerConditionFlags>TF_HitchToGround</TriggerConditionFlags>
+				  <PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>			
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@LEFT@EXIT@LAND@PED@SADDLE@MALE@HITCHING@VERTICAL@GET_OFF</PedClipSet>
+				  <TransportClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@LEFT@EXIT@LAND@PED@SADDLE@MOUNT@HITCHING@VERTICAL@GET_OFF</TransportClipSet>
+				  <ClipName>get_out_to_hitch</ClipName>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <TriggerConditionFlags>TF_HitchToVertical</TriggerConditionFlags>
+				  <PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+				<Item>
+                  <PedClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@LEFT@EXIT@LAND@PED@SADDLE@MALE@HITCHING@HORIZONTAL@GET_OFF</PedClipSet>
+                  <TransportClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@LEFT@EXIT@LAND@PED@SADDLE@MOUNT@HITCHING@HORIZONTAL@GET_OFF</TransportClipSet>
+				  <ClipName>get_out_to_hitch</ClipName>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <TriggerConditionFlags></TriggerConditionFlags>
+				  <PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+				  
+                </Item>
+              </ClipSetData>
+            </Item>
+            <Item key="EXIT_CLIPSETS_HORSE_STANDARD_FRONT_RIGHT">
+              <SpecificFallbackMotionType />
+               <ClipSetData>
+				<Item>
+                  <PedClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@RIGHT@EXIT@LAND@PED@SADDLE@MALE@HITCHING@GROUND@GET_OFF</PedClipSet>
+				  <TransportClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@RIGHT@EXIT@LAND@PED@SADDLE@MOUNT@HITCHING@GROUND@GET_OFF</TransportClipSet>
+				  <ClipName>get_out_to_hitch</ClipName>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <TriggerConditionFlags>TF_HitchToGround</TriggerConditionFlags>
+				  <PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>			
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@RIGHT@EXIT@LAND@PED@SADDLE@MALE@HITCHING@VERTICAL@GET_OFF</PedClipSet>
+				  <TransportClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@RIGHT@EXIT@LAND@PED@SADDLE@MOUNT@HITCHING@VERTICAL@GET_OFF</TransportClipSet>
+				  <ClipName>get_out_to_hitch</ClipName>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <TriggerConditionFlags>TF_HitchToVertical</TriggerConditionFlags>
+				  <PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+				<Item>
+                  <PedClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@RIGHT@EXIT@LAND@PED@SADDLE@MALE@HITCHING@HORIZONTAL@GET_OFF</PedClipSet>
+                  <TransportClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@RIGHT@EXIT@LAND@PED@SADDLE@MOUNT@HITCHING@HORIZONTAL@GET_OFF</TransportClipSet>
+				  <ClipName>get_out_to_hitch</ClipName>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <TriggerConditionFlags></TriggerConditionFlags>
+				  <PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+              </ClipSetData>
+            </Item>
+          </Motions>
+        </Item>
+      </ExitMotions>
+    </Item>
+  </MotionTypes>
+</MotionTypesData>

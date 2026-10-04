@@ -1,0 +1,52 @@
+// RDR 2 SCRIPT HOOK (build Feb  9 2023, v1.0.1491.17)
+//     (C) Alexander Blade 2019-2023
+[13:07:23] INIT: Started
+[13:07:24] INIT: Success, game version is VER_AUTO
+[13:07:24] INIT: Registering script 'AutoCraft.asi' (0x00007FF83BA0AEA0)
+[13:07:24] INIT: Registering script 'AutoGreet1.1.asi' (0x00007FF900891040)
+[13:07:24] INIT: Registering script 'BankRobbery.asi' (0x00007FF8A2BD95E0)
+[13:07:24] INIT: Registering script 'CampAnywhere.asi' (0x00007FF895555100)
+[13:07:24] INIT: Registering script 'Duels.asi' (0x00007FF83B98F540)
+[13:07:24] INIT: Registering script 'GunTricks.asi' (0x00007FF83B924B80)
+[13:07:24] INIT: Registering script 'HatBlip2.0.asi' (0x00007FF8FF701040)
+[13:07:24] INIT: Registering script 'HorseSprint-v2.asi' (0x00007FF8DCF91270)
+[13:07:24] INIT: Registering script 'NoHolstering.asi' (0x00007FF8C0631CE0)
+[13:07:24] INIT: Registering script 'QuickDraw.asi' (0x00007FF8AE271190)
+[13:07:25] INIT: Registering script 'Rampage.asi' (0x00007FF83B690870)
+[13:07:25] INIT: Registering script 'RemoveSpeedLimits.asi' (0x00007FF8AE0F1050)
+[13:07:25] INIT: Registering script 'StashThatLantern2.8.asi' (0x00007FF8B3CA1410)
+[13:07:25] INIT: Registering script 'UnlimitedHorseWhistlingDistance.asi' (0x00007FF8AD401C60)
+[13:08:18] INIT: Pool 1 extended
+[13:08:18] INIT: Pool 2 extended
+[13:08:18] INIT: Pool 3 extended
+[13:08:18] INIT: Pool 4 extended
+[13:09:16] CORE: Creating threads
+[13:09:17] CORE: Created 15 threads (including control)
+[13:09:17] CORE: Waiting to launch 'AutoCraft.asi' (0x00007FF83BA0AEA0), id 31
+[13:09:17] CORE: Waiting to launch 'AutoGreet1.1.asi' (0x00007FF900891040), id 32
+[13:09:17] CORE: Waiting to launch 'BankRobbery.asi' (0x00007FF8A2BD95E0), id 33
+[13:09:17] CORE: Waiting to launch 'CampAnywhere.asi' (0x00007FF895555100), id 34
+[13:09:17] CORE: Waiting to launch 'Duels.asi' (0x00007FF83B98F540), id 35
+[13:09:17] CORE: Waiting to launch 'GunTricks.asi' (0x00007FF83B924B80), id 36
+[13:09:17] CORE: Waiting to launch 'HatBlip2.0.asi' (0x00007FF8FF701040), id 37
+[13:09:17] CORE: Waiting to launch 'HorseSprint-v2.asi' (0x00007FF8DCF91270), id 38
+[13:09:17] CORE: Waiting to launch 'NoHolstering.asi' (0x00007FF8C0631CE0), id 39
+[13:09:17] CORE: Waiting to launch 'QuickDraw.asi' (0x00007FF8AE271190), id 40
+[13:09:17] CORE: Waiting to launch 'Rampage.asi' (0x00007FF83B690870), id 41
+[13:09:17] CORE: Waiting to launch 'RemoveSpeedLimits.asi' (0x00007FF8AE0F1050), id 42
+[13:09:17] CORE: Waiting to launch 'StashThatLantern2.8.asi' (0x00007FF8B3CA1410), id 43
+[13:09:17] CORE: Waiting to launch 'UnlimitedHorseWhistlingDistance.asi' (0x00007FF8AD401C60), id 44
+[13:09:34] CORE: Launching main() for 'AutoCraft.asi' (0x00007FF83BA0AEA0), id 31
+[13:09:34] CORE: Launching main() for 'AutoGreet1.1.asi' (0x00007FF900891040), id 32
+[13:09:34] CORE: Launching main() for 'BankRobbery.asi' (0x00007FF8A2BD95E0), id 33
+[13:09:34] CORE: Launching main() for 'CampAnywhere.asi' (0x00007FF895555100), id 34
+[13:09:34] CORE: Launching main() for 'Duels.asi' (0x00007FF83B98F540), id 35
+[13:09:34] CORE: Launching main() for 'GunTricks.asi' (0x00007FF83B924B80), id 36
+[13:09:34] CORE: Launching main() for 'HatBlip2.0.asi' (0x00007FF8FF701040), id 37
+[13:09:34] CORE: Launching main() for 'HorseSprint-v2.asi' (0x00007FF8DCF91270), id 38
+[13:09:34] CORE: Launching main() for 'NoHolstering.asi' (0x00007FF8C0631CE0), id 39
+[13:09:34] CORE: Launching main() for 'QuickDraw.asi' (0x00007FF8AE271190), id 40
+[13:09:34] CORE: Launching main() for 'Rampage.asi' (0x00007FF83B690870), id 41
+[13:09:35] CORE: Launching main() for 'RemoveSpeedLimits.asi' (0x00007FF8AE0F1050), id 42
+[13:09:35] CORE: Launching main() for 'StashThatLantern2.8.asi' (0x00007FF8B3CA1410), id 43
+[13:09:35] CORE: Launching main() for 'UnlimitedHorseWhistlingDistance.asi' (0x00007FF8AD401C60), id 44

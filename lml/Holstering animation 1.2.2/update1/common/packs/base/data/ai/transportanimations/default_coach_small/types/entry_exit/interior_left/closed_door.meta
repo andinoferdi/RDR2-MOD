@@ -1,0 +1,151 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<MotionTypesData>
+  <MotionTypes>
+    <Item key="CLOSED_DOOR">
+      <FallbackMotionType>OPEN_DOOR</FallbackMotionType>
+      <EnterMotions>
+        <Item key="ALIGN">
+          <Motions>
+            <Item key="ENTRY_CLIPSETS_COACH_SMALL_REAR_LEFT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_COACH@SMALL@REAR@LEFTSIDE@COMMON@ENTER@FROM@LAND@NORMAL@ALIGN@DOOR@STAND@MALE_STAND</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Idle</PreferredGait>
+				  <PreferredAngleType>AT_Invalid</PreferredAngleType>
+				  <ForcedGaitForNextMotion>LG_Idle</ForcedGaitForNextMotion>
+                </Item>
+				<Item>
+                  <PedClipSet>CLIPSET@VEH_COACH@SMALL@REAR@LEFTSIDE@COMMON@ENTER@FROM@LAND@NORMAL@ALIGN@DOOR@WALK@MALE_WALK_90</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Walk</PreferredGait>
+				  <PreferredAngleType>AT_90</PreferredAngleType>
+				  <ForcedGaitForNextMotion>LG_Walk</ForcedGaitForNextMotion>
+				  <PreStreamConditionFlags>PSF_DoNotPreStream</PreStreamConditionFlags>
+                </Item>
+				<Item>
+                  <PedClipSet>CLIPSET@VEH_COACH@SMALL@REAR@LEFTSIDE@COMMON@ENTER@FROM@LAND@NORMAL@ALIGN@DOOR@WALK@MALE_WALK_45</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Walk</PreferredGait>
+				  <PreferredAngleType>AT_45</PreferredAngleType>
+				  <ForcedGaitForNextMotion>LG_Walk</ForcedGaitForNextMotion>
+				  <PreStreamConditionFlags>PSF_DoNotPreStream</PreStreamConditionFlags>
+                </Item>
+				<Item>
+                  <PedClipSet>CLIPSET@VEH_COACH@SMALL@REAR@LEFTSIDE@COMMON@ENTER@FROM@LAND@NORMAL@ALIGN@DOOR@WALK@MALE_WALK_0</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Walk</PreferredGait>
+				  <PreferredAngleType>AT_0</PreferredAngleType>
+				  <ForcedGaitForNextMotion>LG_Walk</ForcedGaitForNextMotion>
+				  <PreStreamConditionFlags>PSF_DoNotPreStream</PreStreamConditionFlags>
+                </Item>
+				<Item>
+                  <PedClipSet>CLIPSET@VEH_COACH@SMALL@REAR@LEFTSIDE@COMMON@ENTER@FROM@LAND@NORMAL@ALIGN@DOOR@WALK@MALE_WALK_-45</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Walk</PreferredGait>
+				  <PreferredAngleType>AT_N45</PreferredAngleType>
+				  <ForcedGaitForNextMotion>LG_Walk</ForcedGaitForNextMotion>
+				  <PreStreamConditionFlags>PSF_DoNotPreStream</PreStreamConditionFlags>
+                </Item>
+				<Item>
+                  <PedClipSet>CLIPSET@VEH_COACH@SMALL@REAR@LEFTSIDE@COMMON@ENTER@FROM@LAND@NORMAL@ALIGN@DOOR@WALK@MALE_WALK_-90</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Walk</PreferredGait>
+				  <PreferredAngleType>AT_N90</PreferredAngleType>
+				  <ForcedGaitForNextMotion>LG_Walk</ForcedGaitForNextMotion>
+				  <PreStreamConditionFlags>PSF_DoNotPreStream</PreStreamConditionFlags>
+                </Item>
+				<Item>
+                  <PedClipSet>CLIPSET@VEH_COACH@SMALL@REAR@LEFTSIDE@COMMON@ENTER@FROM@LAND@NORMAL@ALIGN@DOOR@RUN@MALE_RUN_90</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Run</PreferredGait>
+				  <PreferredAngleType>AT_90</PreferredAngleType>
+				  <ForcedGaitForNextMotion>LG_Run</ForcedGaitForNextMotion>
+				  <PreStreamConditionFlags>PSF_DoNotPreStream</PreStreamConditionFlags>
+                </Item>
+				<Item>
+                  <PedClipSet>CLIPSET@VEH_COACH@SMALL@REAR@LEFTSIDE@COMMON@ENTER@FROM@LAND@NORMAL@ALIGN@DOOR@RUN@MALE_RUN_45</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Run</PreferredGait>
+				  <PreferredAngleType>AT_45</PreferredAngleType>
+				  <ForcedGaitForNextMotion>LG_Run</ForcedGaitForNextMotion>
+				  <PreStreamConditionFlags>PSF_DoNotPreStream</PreStreamConditionFlags>
+                </Item>
+				<Item>
+                  <PedClipSet>CLIPSET@VEH_COACH@SMALL@REAR@LEFTSIDE@COMMON@ENTER@FROM@LAND@NORMAL@ALIGN@DOOR@RUN@MALE_RUN_0</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Run</PreferredGait>
+				  <PreferredAngleType>AT_0</PreferredAngleType>
+				  <ForcedGaitForNextMotion>LG_Run</ForcedGaitForNextMotion>
+				  <PreStreamConditionFlags>PSF_DoNotPreStream</PreStreamConditionFlags>
+                </Item>
+				<Item>
+                  <PedClipSet>CLIPSET@VEH_COACH@SMALL@REAR@LEFTSIDE@COMMON@ENTER@FROM@LAND@NORMAL@ALIGN@DOOR@RUN@MALE_RUN_-45</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Run</PreferredGait>
+				  <PreferredAngleType>AT_N45</PreferredAngleType>
+				  <ForcedGaitForNextMotion>LG_Run</ForcedGaitForNextMotion>
+				  <PreStreamConditionFlags>PSF_DoNotPreStream</PreStreamConditionFlags>
+                </Item>
+				<Item>
+                  <PedClipSet>CLIPSET@VEH_COACH@SMALL@REAR@LEFTSIDE@COMMON@ENTER@FROM@LAND@NORMAL@ALIGN@DOOR@RUN@MALE_RUN_-90</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Run</PreferredGait>
+				  <PreferredAngleType>AT_N90</PreferredAngleType>
+				  <ForcedGaitForNextMotion>LG_Run</ForcedGaitForNextMotion>
+				  <PreStreamConditionFlags>PSF_DoNotPreStream</PreStreamConditionFlags>
+                </Item>
+              </ClipSetData>
+            </Item>
+          </Motions>
+        </Item>
+		<Item key="ABORTINGENTRY">
+          <Motions>
+            <Item key="ENTRY_CLIPSETS_COACH_SMALL_REAR_LEFT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_COACH@SMALL@REAR@LEFTSIDE@COMMON@ENTER@FROM@LAND@NORMAL@ABORT@DOOR@MALE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+                </Item>
+              </ClipSetData>
+            </Item>		
+          </Motions>
+        </Item>	
+      </EnterMotions>	  
+      <ExitMotions>
+        <Item key="INSEATTOGETOUT">
+          <Motions>
+            <Item key="EXIT_CLIPSETS_COACH_SMALL_REAR_LEFT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_COACH@SMALL@REAR@LEFTSIDE@RL@EXIT@TO@LAND@NORMAL@GET_OUT_START@DOOR@MALE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <ClipName>in_seat_to_get_out</ClipName>					  				  
+                </Item>
+              </ClipSetData>
+            </Item>		
+          </Motions>
+        </Item>
+        <Item key="EXITSEAT">
+          <Motions>
+            <Item key="EXIT_CLIPSETS_COACH_SMALL_REAR_LEFT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>				
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_COACH@SMALL@REAR@LEFTSIDE@COMMON@EXIT@TO@LAND@NORMAL@GET_OUT@DOOR@MALE@GET_OUT_STAND</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Idle</PreferredGait>
+                </Item>				
+              </ClipSetData>
+            </Item>		
+          </Motions>
+        </Item>	  
+      </ExitMotions>
+    </Item>
+  </MotionTypes>
+</MotionTypesData>

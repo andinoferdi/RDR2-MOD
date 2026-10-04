@@ -1,0 +1,142 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<MotionTypesData>
+  <MotionTypes>
+    <Item key="NORMAL">
+      <FallbackMotionType></FallbackMotionType>
+      <EnterMotions>
+        <Item key="ALIGN">
+          <Motions>
+            <Item key="WATER_ENTRY_CLIPSETS_BOAT_CANOE_FRONT_LEFT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_COMMON@ALIGNS@IN_WATER@ENTRY_L</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <PreferredAngleType>AT_Invalid</PreferredAngleType>
+				  <ForcedGaitForNextMotion>LG_Invalid</ForcedGaitForNextMotion>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+              </ClipSetData>
+            </Item>
+            <Item key="WATER_ENTRY_CLIPSETS_BOAT_CANOE_FRONT_RIGHT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_COMMON@ALIGNS@IN_WATER@ENTRY_R</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <PreferredAngleType>AT_Invalid</PreferredAngleType>
+				  <ForcedGaitForNextMotion>LG_Invalid</ForcedGaitForNextMotion>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+              </ClipSetData>
+            </Item>
+          </Motions>
+        </Item>
+		<Item key="BOARD">
+          <Motions>
+            <Item key="WATER_ENTRY_CLIPSETS_BOAT_CANOE_FRONT_LEFT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_BOAT_PADDLE@CANOE@CENTRE@ENTER@FROM@WATER@LEFT@NORMAL@BOARDING@MALE</PedClipSet>
+                  <TransportClipSet>CLIPSET@VEH_BOAT_PADDLE@CANOE@FRONT@ENTER@FROM@WATER@LEFT@NORMAL@BOARDING@BOAT</TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <PreferredAngleType>AT_Invalid</PreferredAngleType>
+				  <ForcedGaitForNextMotion>LG_Idle</ForcedGaitForNextMotion>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+              </ClipSetData>
+            </Item>
+            <Item key="WATER_ENTRY_CLIPSETS_BOAT_CANOE_FRONT_RIGHT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_BOAT_PADDLE@CANOE@CENTRE@ENTER@FROM@WATER@RIGHT@NORMAL@BOARDING@MALE</PedClipSet>
+                  <TransportClipSet>CLIPSET@VEH_BOAT_PADDLE@CANOE@FRONT@ENTER@FROM@WATER@RIGHT@NORMAL@BOARDING@BOAT</TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <PreferredAngleType>AT_Invalid</PreferredAngleType>
+				  <ForcedGaitForNextMotion>LG_Idle</ForcedGaitForNextMotion>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+              </ClipSetData>
+            </Item>
+          </Motions>
+        </Item>
+        <Item key="GETIN">
+          <Motions>
+            <Item key="WATER_ENTRY_CLIPSETS_BOAT_CANOE_FRONT_LEFT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_BOAT_PADDLE@CANOE@CENTRE@ENTER@FROM@WATER@LEFT@NORMAL@BOARDING@MALE</PedClipSet>
+                  <TransportClipSet>CLIPSET@VEH_BOAT_PADDLE@CANOE@CENTRE@ENTER@FROM@WATER@LEFT@NORMAL@BOARDING@BOAT</TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+               </ClipSetData>
+            </Item>
+            <Item key="WATER_ENTRY_CLIPSETS_BOAT_CANOE_FRONT_RIGHT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_BOAT_PADDLE@CANOE@CENTRE@ENTER@FROM@WATER@RIGHT@NORMAL@BOARDING@MALE</PedClipSet>
+                  <TransportClipSet>CLIPSET@VEH_BOAT_PADDLE@CANOE@CENTRE@ENTER@FROM@WATER@RIGHT@NORMAL@BOARDING@BOAT</TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+              </ClipSetData>
+            </Item>		
+          </Motions>
+        </Item>
+      </EnterMotions>
+      <ExitMotions>
+        <Item key="EXITSEAT">
+          <Motions>
+            <Item key="WATER_EXIT_CLIPSETS_BOAT_CANOE_FRONT_LEFT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_BOAT_PADDLE@CANOE@COMMON@PASSENGER@EXIT@TO@WATER@LEFT@NORMAL@GET_OUT_START@MALE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <ClipName>dead_fall_out</ClipName>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+                  <TriggerConditionFlags>TF_DeadFallOut</TriggerConditionFlags>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_BOAT_PADDLE@CANOE@CENTRE@EXIT@TO@WATER@LEFT@NORMAL@GET_OUT@MALE</PedClipSet>
+				  <TransportClipSet></TransportClipSet>
+				  <ClipName>get_out_to_water</ClipName>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+              </ClipSetData>
+            </Item>
+            <Item key="WATER_EXIT_CLIPSETS_BOAT_CANOE_FRONT_RIGHT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_BOAT_PADDLE@CANOE@COMMON@PASSENGER@EXIT@TO@WATER@LEFT@NORMAL@GET_OUT_START@MALE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <ClipName>dead_fall_out</ClipName>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+                  <TriggerConditionFlags>TF_DeadFallOut</TriggerConditionFlags>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_BOAT_PADDLE@CANOE@CENTRE@EXIT@TO@WATER@RIGHT@NORMAL@GET_OUT@MALE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+				  <ClipName>get_out_to_water</ClipName>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+              </ClipSetData>
+            </Item>
+          </Motions>
+        </Item>
+      </ExitMotions>
+    </Item>
+  </MotionTypes>
+</MotionTypesData>

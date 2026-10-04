@@ -1,0 +1,62 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<MotionTypesData>
+  <MotionTypes>
+    <Item key="NORMAL">
+      <FallbackMotionType />
+      <EnterMotions>
+        <Item key="ALIGN">
+          <Motions>
+            <Item key="ONBOARD_ENTRY_CLIPSETS_COACH_CONVERTIBLE_REAR_LEFT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_COACH@STANDARD@REAR@COMMON@LEFTSIDE@ENTER@FROM@ONBOARD_SIT_DOWN@NORMAL@ALIGN@MALE_STAND</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Idle</PreferredGait>
+				  <PreferredAngleType>AT_Invalid</PreferredAngleType>
+				  <ForcedGaitForNextMotion>LG_Idle</ForcedGaitForNextMotion>
+                </Item>	
+              </ClipSetData>
+            </Item>
+            <Item key="ONBOARD_ENTRY_CLIPSETS_COACH_CONVERTIBLE_REAR_RIGHT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_COACH@STANDARD@REAR@COMMON@RIGHTSIDE@ENTER@FROM@ONBOARD_SIT_DOWN@NORMAL@ALIGN@MALE_STAND</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Idle</PreferredGait>
+				  <PreferredAngleType>AT_Invalid</PreferredAngleType>
+				  <ForcedGaitForNextMotion>LG_Idle</ForcedGaitForNextMotion>
+                </Item>
+              </ClipSetData>
+            </Item>
+            <Item key="ONBOARD_SIT_DOWN_ENTRY_CLIPSETS_WAGON_TO_FRONT_LEFT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@STANDARD@FRONT@FL@ENTER@FROM@ONBOARD_SIT_DOWN@NORMAL@ALIGN@MALE_STAND</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Idle</PreferredGait>
+				  <PreferredAngleType>AT_Invalid</PreferredAngleType>
+				  <ForcedGaitForNextMotion>LG_Idle</ForcedGaitForNextMotion>
+                </Item>			
+              </ClipSetData>
+            </Item>
+            <Item key="ONBOARD_SIT_DOWN_ENTRY_CLIPSETS_WAGON_TO_FRONT_RIGHT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@STANDARD@FRONT@FL@ENTER@FROM@ONBOARD_SIT_DOWN@NORMAL@ALIGN@MALE_STAND</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Idle</PreferredGait>
+				  <PreferredAngleType>AT_Invalid</PreferredAngleType>
+				  <ForcedGaitForNextMotion>LG_Idle</ForcedGaitForNextMotion>
+                </Item>
+              </ClipSetData>
+            </Item>	
+          </Motions>
+        </Item>
+      </EnterMotions>
+    </Item>
+  </MotionTypes>
+</MotionTypesData>

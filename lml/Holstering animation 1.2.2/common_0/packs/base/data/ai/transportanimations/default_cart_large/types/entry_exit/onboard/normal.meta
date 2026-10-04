@@ -1,0 +1,79 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<MotionTypesData>
+  <MotionTypes>
+    <Item key="NORMAL">
+      <FallbackMotionType />
+      <EnterMotions>
+        <Item key="ALIGN">
+          <Motions>
+            <Item key="ONBOARD_ENTRY_CLIPSETS_CART_LARGE_FROM_DRIVER">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_CART@STANDARD@FRONT@FL@ENTER@FROM@ONBOARD_SIT_DOWN@NORMAL@ALIGN@MALE_STAND</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Idle</PreferredGait>
+				  <PreferredAngleType>AT_Invalid</PreferredAngleType>
+				  <ForcedGaitForNextMotion>LG_Idle</ForcedGaitForNextMotion>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+              </ClipSetData>
+            </Item>
+            <Item key="ONBOARD_ENTRY_CLIPSETS_CART_LARGE_FROM_PASSENGER">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_CART_LARGE@STANDARD@FRONT@FR@ENTER@FROM@ONBOARD_SIT_DOWN@NORMAL@ALIGN@MALE_STAND</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Idle</PreferredGait>
+				  <PreferredAngleType>AT_Invalid</PreferredAngleType>
+				  <ForcedGaitForNextMotion>LG_Idle</ForcedGaitForNextMotion>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>			
+              </ClipSetData>
+            </Item>
+            <Item key="ONBOARD_ENTRY_CLIPSETS_CART_LARGE_BUGGY_FROM_DRIVER">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_CART@BUGGY@FRONT@FL@ENTER@FROM@ONBOARD_SIT_DOWN@NORMAL@ALIGN@MALE_STAND</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Idle</PreferredGait>
+				  <PreferredAngleType>AT_Invalid</PreferredAngleType>
+				  <ForcedGaitForNextMotion>LG_Idle</ForcedGaitForNextMotion>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+              </ClipSetData>
+            </Item>			
+            <Item key="ONBOARD_ENTRY_CLIPSETS_WAGON_FROM_PASSENGER">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@STANDARD@FRONT@FR@ENTER@FROM@ONBOARD_FROM_SEAT@MALE_STAND</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Idle</PreferredGait>
+				  <PreferredAngleType>AT_Invalid</PreferredAngleType>
+				  <ForcedGaitForNextMotion>LG_Idle</ForcedGaitForNextMotion>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>			
+              </ClipSetData>
+            </Item>
+            <Item key="ONBOARD_ENTRY_CLIPSETS_CART05_FROM_DRIVER">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_CART_LARGE@CART05@FRONT@FL@ENTER@ONBOARD_SIT_DOWN@NORMAL_STAND</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Idle</PreferredGait>
+				  <PreferredAngleType>AT_Invalid</PreferredAngleType>
+				  <ForcedGaitForNextMotion>LG_Idle</ForcedGaitForNextMotion>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>			
+              </ClipSetData>
+            </Item>			
+          </Motions>
+        </Item>
+      </EnterMotions>
+    </Item>
+  </MotionTypes>
+</MotionTypesData>

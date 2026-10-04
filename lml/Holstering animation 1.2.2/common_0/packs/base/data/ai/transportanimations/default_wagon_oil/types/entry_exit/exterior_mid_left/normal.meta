@@ -1,0 +1,158 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<MotionTypesData>
+  <MotionTypes>
+    <Item key="NORMAL">
+      <FallbackMotionType />
+      <EnterMotions>
+        <Item key="ALIGN">
+          <Motions>
+            <Item key="ENTRY_CLIPSETS_OIL_WAGON_EXTERIOR_MID_LEFT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@OILWAGON@EXTERIOR@ML@ENTER@FROM@LAND@NORMAL@ALIGN@STAND@MALE_STAND</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Idle</PreferredGait>
+                  <PreferredAngleType>AT_Invalid</PreferredAngleType>
+                  <ForcedGaitForNextMotion>LG_Idle</ForcedGaitForNextMotion>
+                </Item>
+              </ClipSetData>
+            </Item>
+          </Motions>
+        </Item>
+        <Item key="ABORTINGENTRY">
+          <Motions>
+            <Item key="ENTRY_CLIPSETS_OIL_WAGON_EXTERIOR_MID_LEFT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@OILWAGON@EXTERIOR@ML@ENTER@FROM@LAND@NORMAL@ABORT@MALE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+                </Item>
+              </ClipSetData>
+            </Item>
+          </Motions>
+        </Item>
+        <Item key="GETIN">
+          <Motions>
+            <Item key="ENTRY_CLIPSETS_OIL_WAGON_EXTERIOR_MID_LEFT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@OILWAGON@EXTERIOR@ML@ENTER@FROM@LAND@NORMAL@GET_IN@MALE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+                </Item>
+              </ClipSetData>
+            </Item>
+          </Motions>
+        </Item>
+      </EnterMotions>	  
+	  <InSeatMotions>
+        <Item key="SHUFFLETOSEAT">
+          <Motions>
+            <Item key="FRONT_LEFT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@OILWAGON@EXTERIOR@ML@IN_SEAT@MALE@SHUFFLE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <ClipName>shuffle_to_d_seat</ClipName>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+                </Item>
+              </ClipSetData>
+            </Item>
+            <Item key="EXTERIOR_REAR_LEFT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@OILWAGON@EXTERIOR@ML@IN_SEAT@MALE@SHUFFLE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <ClipName>shuffle_to_rl</ClipName>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+                </Item>
+              </ClipSetData>
+            </Item>			
+          </Motions>
+        </Item>	  
+		<Item key="SHUNT">
+          <Motions>
+            <Item key="EXTERIOR_MID_LEFT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@OILWAGON@EXTERIOR@ML@IN_SEAT@MALE@BASE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+                </Item>
+              </ClipSetData>
+            </Item>			
+          </Motions>
+        </Item>
+		<Item key="BRAKE">
+          <Motions>
+            <Item key="EXTERIOR_MID_LEFT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@OILWAGON@EXTERIOR@ML@IN_SEAT@MALE@BASE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+                </Item>
+              </ClipSetData>
+            </Item>			
+          </Motions>
+        </Item>		
+	  </InSeatMotions>	  
+      <ExitMotions>   
+        <Item key="EXITSEAT">
+          <Motions>
+            <Item key="EXIT_CLIPSETS_OIL_WAGON_EXTERIOR_MID_LEFT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>			  
+			   <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@OILWAGON@EXTERIOR@ML@EXIT@TO@LAND@NORMAL@JUMP@MALE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+				  <ClipName>jump_out</ClipName>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+                  <TriggerConditionFlags>TF_JumpOut</TriggerConditionFlags>
+                </Item>			  
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@OILWAGON@EXTERIOR@ML@EXIT@TO@LAND@NORMAL@DEAD_FALLOUT@MALE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <ClipName>dead_fallout</ClipName>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+                  <TriggerConditionFlags>TF_DeadFallOut</TriggerConditionFlags>
+                </Item>				
+				<Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@OILWAGON@EXTERIOR@ML@EXIT@TO@LAND@NORMAL@GET_OUT@MALE_STAND</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Idle</PreferredGait>
+                  <PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+                </Item>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@OILWAGON@EXTERIOR@ML@EXIT@TO@LAND@NORMAL@GET_OUT@MALE_WALK</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Walk</PreferredGait>
+                  <PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+                </Item>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@OILWAGON@EXTERIOR@ML@EXIT@TO@LAND@NORMAL@GET_OUT@MALE_RUN</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Run</PreferredGait>
+                  <PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+                </Item>			  
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@OILWAGON@EXTERIOR@ML@EXIT@TO@LAND@NORMAL@GET_OUT@MALE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+                </Item>
+              </ClipSetData>
+            </Item>			
+          </Motions>
+        </Item>
+      </ExitMotions>
+    </Item>
+  </MotionTypes>
+</MotionTypesData>

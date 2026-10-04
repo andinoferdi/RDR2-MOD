@@ -1,0 +1,164 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<MotionTypesData>
+  <MotionTypes>
+    <Item key="NORMAL">
+      <FallbackMotionType />
+	    <EnterMotions>
+         <Item key="ALIGN">
+           <Motions>
+            <Item key="SEAT_CARRIER_EXTRA_LEFT_2">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@PRISON@REAR@COMMON@LEFTSIDE@ENTER@FROM@ONBOARD_SIT_DOWN@NORMAL@ALIGN@MALE_STAND</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Idle</PreferredGait>
+				  <PreferredAngleType>AT_Invalid</PreferredAngleType>
+				  <ForcedGaitForNextMotion>LG_Idle</ForcedGaitForNextMotion>
+                </Item>
+              </ClipSetData>
+            </Item>
+            <Item key="SEAT_CARRIER_EXTRA_RIGHT_2">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@PRISON@REAR@COMMON@RIGHTSIDE@ENTER@FROM@ONBOARD_SIT_DOWN@NORMAL@ALIGN@MALE_STAND</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Idle</PreferredGait>
+				  <PreferredAngleType>AT_Invalid</PreferredAngleType>
+				  <ForcedGaitForNextMotion>LG_Idle</ForcedGaitForNextMotion>
+                </Item>
+              </ClipSetData>
+            </Item>
+           </Motions>
+         </Item>
+		<Item key="GETIN">
+          <Motions>
+            <Item key="SEAT_CARRIER_EXTRA_LEFT_2">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@POLICE@REAR@COMMON@LEFTSIDE@ENTER@FROM@LAND@NORMAL@GET_IN@MALE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+				  <ClipName>get_in_to_seat_lf</ClipName>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <TriggerConditionFlags>TF_LeftFoot</TriggerConditionFlags>
+                </Item>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@POLICE@REAR@COMMON@LEFTSIDE@ENTER@FROM@LAND@NORMAL@GET_IN@MALE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+				  <ClipName>get_in_to_seat_rf</ClipName>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+                </Item>
+              </ClipSetData>
+            </Item>
+			<Item key="SEAT_CARRIER_EXTRA_RIGHT_2">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@POLICE@REAR@COMMON@RIGHTSIDE@ENTER@FROM@LAND@NORMAL@GET_IN@MALE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+				  <ClipName>get_in_to_seat_lf</ClipName>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <TriggerConditionFlags>TF_LeftFoot</TriggerConditionFlags>
+                </Item>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@POLICE@REAR@COMMON@RIGHTSIDE@ENTER@FROM@LAND@NORMAL@GET_IN@MALE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+				  <ClipName>get_in_to_seat_rf</ClipName>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+                </Item>
+              </ClipSetData>
+            </Item>
+          </Motions>
+        </Item>
+		<Item key="TRANSITIONTOONBOARDPOINT">
+          <Motions>
+            <Item key="ONBOARD_ENTRY_CLIPSETS_POLICE_WAGON_EXTRA_2">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@POLICE@REAR@COMMON@BACKSIDE@ENTER@FROM@LAND@NORMAL@WALK</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+				  <ClipName>walk_LF</ClipName>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <PreferredAngleType>AT_Invalid</PreferredAngleType>
+				  <ForcedGaitForNextMotion>LG_Idle</ForcedGaitForNextMotion>
+				  <TriggerConditionFlags>TF_LeftFoot</TriggerConditionFlags>
+                </Item>		
+				<Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@POLICE@REAR@COMMON@BACKSIDE@ENTER@FROM@LAND@NORMAL@WALK</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+				  <ClipName>walk_RF</ClipName>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <PreferredAngleType>AT_Invalid</PreferredAngleType>
+				  <ForcedGaitForNextMotion>LG_Idle</ForcedGaitForNextMotion>
+				  <TriggerConditionFlags></TriggerConditionFlags>
+                </Item>		
+              </ClipSetData>
+            </Item>	
+          </Motions>
+        </Item>
+      </EnterMotions>   
+	  <ExitMotions>
+	    <Item key="INSEATTOONBOARDPOINT">
+          <Motions>
+            <Item key="SEAT_CARRIER_EXTRA_LEFT_2">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@POLICE@REAR@COMMON@EXIT@TO@LAND@BACKSIDE@NORMAL@LEFTSIDE@GET_OUT_START@MALE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+				  <ClipName>in_seat_to_get_out</ClipName>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <PreferredAngleType>AT_Invalid</PreferredAngleType>
+				  <ForcedGaitForNextMotion>LG_Idle</ForcedGaitForNextMotion>
+                </Item>		
+              </ClipSetData>
+            </Item>	
+			<Item key="SEAT_CARRIER_EXTRA_RIGHT_2">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@POLICE@REAR@COMMON@EXIT@TO@LAND@BACKSIDE@NORMAL@RIGHTSIDE@GET_OUT_START@MALE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+				  <ClipName>in_seat_to_get_out</ClipName>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <PreferredAngleType>AT_Invalid</PreferredAngleType>
+				  <ForcedGaitForNextMotion>LG_Idle</ForcedGaitForNextMotion>
+                </Item>		
+              </ClipSetData>
+            </Item>	
+          </Motions>
+        </Item>
+		<Item key="TRANSITIONTOONBOARDPOINT">
+          <Motions>
+            <Item key="ONBOARD_EXIT_CLIPSETS_POLICE_WAGON_EXTRA_2">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@POLICE@REAR@COMMON@EXIT@TO@LAND@BACKSIDE@NORMAL@WALK@MALE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+				  <ClipName>walk_LF</ClipName>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <PreferredAngleType>AT_Invalid</PreferredAngleType>
+				  <ForcedGaitForNextMotion>LG_Idle</ForcedGaitForNextMotion>
+				  <TriggerConditionFlags>TF_LeftFoot</TriggerConditionFlags>
+                </Item>		
+				<Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@POLICE@REAR@COMMON@EXIT@TO@LAND@BACKSIDE@NORMAL@WALK@MALE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+				  <ClipName>walk_RF</ClipName>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <PreferredAngleType>AT_Invalid</PreferredAngleType>
+				  <ForcedGaitForNextMotion>LG_Idle</ForcedGaitForNextMotion>
+				  <TriggerConditionFlags></TriggerConditionFlags>
+                </Item>		
+              </ClipSetData>
+            </Item>	
+          </Motions>
+        </Item>
+	  </ExitMotions>	
+    </Item>
+  </MotionTypes>
+</MotionTypesData>

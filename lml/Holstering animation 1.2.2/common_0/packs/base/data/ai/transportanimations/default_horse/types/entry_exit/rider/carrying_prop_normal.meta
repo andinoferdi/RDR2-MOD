@@ -1,0 +1,187 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<MotionTypesData>
+  <MotionTypes>
+    <Item key="CARRYING_PROP_NORMAL">
+      <FallbackMotionType>NORMAL</FallbackMotionType>
+      <EnterMotions>
+	  	<!-- Note, we didn't have normal aligns that work with the prop get on, so thats why we need to use the agitated aligns -->
+		<Item key="ALIGN">
+          <Motions>
+            <Item key="ENTRY_CLIPSETS_HORSE_STANDARD_FRONT_LEFT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@LEFT@ENTER@LAND@PED@SADDLE@MALE@ALIGN@HORSE_AGITATION_STAND</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Idle</PreferredGait>
+				  <PreferredAngleType>AT_Invalid</PreferredAngleType>
+				  <ForcedGaitForNextMotion>LG_Idle</ForcedGaitForNextMotion>
+<Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+				<Item>
+                  <PedClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@LEFT@ENTER@LAND@PED@SADDLE@MALE@ALIGN@HORSE_AGITATION_RUN_0</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Run</PreferredGait>
+				  <PreferredAngleType>AT_0</PreferredAngleType>
+				  <ForcedGaitForNextMotion>LG_Run</ForcedGaitForNextMotion>
+				  <PreStreamConditionFlags>PSF_DoNotPreStream</PreStreamConditionFlags>
+<Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+				<Item>
+                  <PedClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@LEFT@ENTER@LAND@PED@SADDLE@MALE@ALIGN@HORSE_AGITATION_RUN_45</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Run</PreferredGait>
+				  <PreferredAngleType>AT_45</PreferredAngleType>
+				  <ForcedGaitForNextMotion>LG_Run</ForcedGaitForNextMotion>
+				  <PreStreamConditionFlags>PSF_DoNotPreStream</PreStreamConditionFlags>
+<Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+				<Item>
+                  <PedClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@LEFT@ENTER@LAND@PED@SADDLE@MALE@ALIGN@HORSE_AGITATION_RUN_90</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Run</PreferredGait>
+				  <PreferredAngleType>AT_90</PreferredAngleType>
+				  <ForcedGaitForNextMotion>LG_Run</ForcedGaitForNextMotion>
+				  <PreStreamConditionFlags>PSF_DoNotPreStream</PreStreamConditionFlags>
+<Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+				<Item>
+                  <PedClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@LEFT@ENTER@LAND@PED@SADDLE@MALE@ALIGN@HORSE_AGITATION_RUN_-45</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Run</PreferredGait>
+				  <PreferredAngleType>AT_N45</PreferredAngleType>
+				  <ForcedGaitForNextMotion>LG_Run</ForcedGaitForNextMotion>
+				  <PreStreamConditionFlags>PSF_DoNotPreStream</PreStreamConditionFlags>
+<Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+				<Item>
+                  <PedClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@LEFT@ENTER@LAND@PED@SADDLE@MALE@ALIGN@HORSE_AGITATION_RUN_-90</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Run</PreferredGait>
+				  <PreferredAngleType>AT_N90</PreferredAngleType>
+				  <ForcedGaitForNextMotion>LG_Run</ForcedGaitForNextMotion>
+				  <PreStreamConditionFlags>PSF_DoNotPreStream</PreStreamConditionFlags>
+<Flags>CF_AllowWeaponHolding</Flags>
+                </Item>				
+              </ClipSetData>
+            </Item>
+            <Item key="ENTRY_CLIPSETS_HORSE_STANDARD_FRONT_RIGHT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@RIGHT@ENTER@LAND@PED@SADDLE@MALE@ALIGN@HORSE_AGITATION_STAND</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Idle</PreferredGait>
+				  <PreferredAngleType>AT_Invalid</PreferredAngleType>
+				  <ForcedGaitForNextMotion>LG_Idle</ForcedGaitForNextMotion>
+<Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+				<Item>
+                  <PedClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@RIGHT@ENTER@LAND@PED@SADDLE@MALE@ALIGN@HORSE_AGITATION_RUN_0</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Run</PreferredGait>
+				  <PreferredAngleType>AT_0</PreferredAngleType>
+				  <ForcedGaitForNextMotion>LG_Run</ForcedGaitForNextMotion>
+				  <PreStreamConditionFlags>PSF_DoNotPreStream</PreStreamConditionFlags>
+<Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+				<Item>
+                  <PedClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@RIGHT@ENTER@LAND@PED@SADDLE@MALE@ALIGN@HORSE_AGITATION_RUN_45</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Run</PreferredGait>
+				  <PreferredAngleType>AT_45</PreferredAngleType>
+				  <ForcedGaitForNextMotion>LG_Run</ForcedGaitForNextMotion>
+				  <PreStreamConditionFlags>PSF_DoNotPreStream</PreStreamConditionFlags>
+<Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+				<Item>
+                  <PedClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@RIGHT@ENTER@LAND@PED@SADDLE@MALE@ALIGN@HORSE_AGITATION_RUN_90</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Run</PreferredGait>
+				  <PreferredAngleType>AT_90</PreferredAngleType>
+				  <ForcedGaitForNextMotion>LG_Run</ForcedGaitForNextMotion>
+				  <PreStreamConditionFlags>PSF_DoNotPreStream</PreStreamConditionFlags>
+<Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+				<Item>
+                  <PedClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@RIGHT@ENTER@LAND@PED@SADDLE@MALE@ALIGN@HORSE_AGITATION_RUN_-45</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Run</PreferredGait>
+				  <PreferredAngleType>AT_N45</PreferredAngleType>
+				  <ForcedGaitForNextMotion>LG_Run</ForcedGaitForNextMotion>
+				  <PreStreamConditionFlags>PSF_DoNotPreStream</PreStreamConditionFlags>
+<Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+				<Item>
+                  <PedClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@RIGHT@ENTER@LAND@PED@SADDLE@MALE@ALIGN@HORSE_AGITATION_RUN_-90</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Run</PreferredGait>
+				  <PreferredAngleType>AT_N90</PreferredAngleType>
+				  <ForcedGaitForNextMotion>LG_Run</ForcedGaitForNextMotion>
+				  <PreStreamConditionFlags>PSF_DoNotPreStream</PreStreamConditionFlags>
+<Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+              </ClipSetData>
+            </Item>
+          </Motions>
+        </Item>
+        <Item key="GETIN">
+          <Motions>
+            <Item key="ENTRY_CLIPSETS_HORSE_STANDARD_FRONT_LEFT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@LEFT@ENTER@LAND@PED@SADDLE@MALE@GET_ON@FROM_IDLE@WITH_MONEYBAG</PedClipSet>
+                  <TransportClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@LEFT@ENTER@LAND@PED@SADDLE@MALE@GET_ON@FROM_IDLE@WITH_MONEYBAG@PROP</TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+<Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+              </ClipSetData>
+            </Item>
+            <Item key="ENTRY_CLIPSETS_HORSE_STANDARD_FRONT_RIGHT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@RIGHT@ENTER@LAND@PED@SADDLE@MALE@GET_ON@FROM_IDLE@WITH_MONEYBAG</PedClipSet>
+				  <TransportClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@RIGHT@ENTER@LAND@PED@SADDLE@MALE@GET_ON@FROM_IDLE@WITH_MONEYBAG@PROP</TransportClipSet>	  
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+<Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+              </ClipSetData>
+            </Item>	
+          </Motions>
+        </Item>
+      </EnterMotions>
+      <ExitMotions>
+        <Item key="INSEATTOGETOUT">
+          <Motions>
+            <Item key="EXIT_CLIPSETS_HORSE_STANDARD_FRONT_LEFT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@LEFT@EXIT@LAND@PED@SADDLE@MALE@FROM_IDLE@GET_OFF_START@WITH_MONEYBAG</PedClipSet>
+              	  <TransportClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@LEFT@EXIT@LAND@PED@SADDLE@MALE@FROM_IDLE@GET_OFF_START@WITH_MONEYBAG@PROP</TransportClipSet>		
+                  <PreferredGait>LG_Idle</PreferredGait>
+				  <ClipName>in_seat_to_get_off_facing</ClipName>
+                </Item>
+              </ClipSetData>
+            </Item>
+            <Item key="EXIT_CLIPSETS_HORSE_STANDARD_FRONT_RIGHT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@RIGHT@EXIT@LAND@PED@SADDLE@MALE@FROM_IDLE@GET_OFF_START@WITH_MONEYBAG</PedClipSet>
+				  <TransportClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@RIGHT@EXIT@LAND@PED@SADDLE@MALE@FROM_IDLE@GET_OFF_START@WITH_MONEYBAG@PROP</TransportClipSet>			  
+                  <PreferredGait>LG_Idle</PreferredGait>
+				  <ClipName>in_seat_to_get_off_facing</ClipName>
+                </Item>
+              </ClipSetData>
+            </Item>
+          </Motions>
+        </Item>	
+      </ExitMotions>
+    </Item>
+  </MotionTypes>
+</MotionTypesData>

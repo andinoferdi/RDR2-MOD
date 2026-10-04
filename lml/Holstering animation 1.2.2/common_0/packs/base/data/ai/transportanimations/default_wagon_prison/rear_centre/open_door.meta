@@ -1,0 +1,58 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<MotionTypesData>
+  <MotionTypes>
+    <Item key="OPEN_DOOR">
+      <FallbackMotionType />
+	    <EnterMotions>
+        <Item key="ALIGN">
+          <Motions>
+            <Item key="ENTRY_CLIPSETS_POLICE_WAGON_REAR_CENTRE">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@PRISON@REAR@COMMON@BACKSIDE@ENTER@FROM@LAND@NORMAL@ALIGN@NO_DOOR@MALE@STAND</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <PreferredAngleType>AT_Invalid</PreferredAngleType>
+				  <ForcedGaitForNextMotion>LG_Idle</ForcedGaitForNextMotion>
+                </Item>		
+              </ClipSetData>
+            </Item>	
+          </Motions>
+        </Item>
+      </EnterMotions>
+	  <ExitMotions>
+	    <Item key="EXITSEAT">
+          <Motions>
+            <Item key="EXIT_CLIPSETS_POLICE_WAGON_REAR_CENTRE">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <!--STAND-->                
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@PRISON@REAR@COMMON@EXIT@TO@LAND@BACKSIDE@NORMAL@GET_OUT@MALE_TO_STAND</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+                  <PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+                </Item> 	
+                <!--WALK-->             
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@PRISON@REAR@COMMON@EXIT@TO@LAND@BACKSIDE@NORMAL@GET_OUT@MALE_TO_WALK</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Walk</PreferredGait>
+                  <PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+                </Item>
+                <!--RUN-->              
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@PRISON@REAR@COMMON@EXIT@TO@LAND@BACKSIDE@NORMAL@GET_OUT@MALE_TO_RUN</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Run</PreferredGait>
+                  <PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+                </Item>   				
+              </ClipSetData>
+            </Item>
+          </Motions>
+        </Item>
+	  </ExitMotions>	  
+    </Item>
+  </MotionTypes>
+</MotionTypesData>

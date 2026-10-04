@@ -1,0 +1,15 @@
+<EasyInstall>
+  <Name>Challenges</Name>
+  <Author>Maverick</Author>
+  <Version>1.0</Version>
+  <Link>https://www.nexusmods.com/reddeadredemption2/mods/1067/</Link>
+  <Metadata></Metadata>
+  <Resources>
+    <Resource>
+      <FileReplacement>
+        <GamePath>update:/common/data/stats_and_challenges/goals_sp.meta</GamePath>
+        <FilePath>goals_sp.meta</FilePath>
+      </FileReplacement>
+    </Resource>
+  </Resources>
+</EasyInstall>

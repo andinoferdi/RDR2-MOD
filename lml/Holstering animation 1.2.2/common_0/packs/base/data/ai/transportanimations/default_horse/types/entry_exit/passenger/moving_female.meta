@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<MotionTypesData>
+  <MotionTypes>
+    <Item key="MOVING_FEMALE">
+	<FallbackMotionType>NORMAL_FEMALE</FallbackMotionType>
+      <ExitMotions>
+        <Item key="INSEATTOGETOUT">
+          <Motions>
+            <Item key="EXIT_CLIPSETS_HORSE_STANDARD_REAR_LEFT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_REAR@LEFT@EXIT@LAND@PED@SADDLE@FEMALE@FROM_MOVING@GET_OFF_START</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+ <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+              </ClipSetData>
+            </Item>
+            <Item key="EXIT_CLIPSETS_HORSE_STANDARD_REAR_RIGHT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_REAR@RIGHT@EXIT@LAND@PED@SADDLE@FEMALE@FROM_MOVING@GET_OFF_START</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+ <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+              </ClipSetData>
+            </Item>
+          </Motions>
+        </Item>
+        <Item key="EXITSEAT">
+          <Motions>
+            <Item key="EXIT_CLIPSETS_HORSE_STANDARD_REAR_LEFT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_REAR@LEFT@EXIT@LAND@PED@SADDLE@FEMALE@FROM_MOVING@GET_OFF@FROM_GALLOP</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Sprint</PreferredGait>
+                  <PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+ <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_REAR@LEFT@EXIT@LAND@PED@SADDLE@FEMALE@FROM_MOVING@GET_OFF@FROM_CANTER</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Run</PreferredGait>
+                  <PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+ <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_REAR@LEFT@EXIT@LAND@PED@SADDLE@FEMALE@FROM_MOVING@GET_OFF@FROM_TROT</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Jog</PreferredGait>
+                  <PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+ <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_REAR@LEFT@EXIT@LAND@PED@SADDLE@FEMALE@FROM_MOVING@GET_OFF@FROM_WALK</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+                  <PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+ <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+                </ClipSetData>
+            </Item>
+            <Item key="EXIT_CLIPSETS_HORSE_STANDARD_REAR_RIGHT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_REAR@RIGHT@EXIT@LAND@PED@SADDLE@FEMALE@FROM_MOVING@GET_OFF@FROM_GALLOP</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Sprint</PreferredGait>
+                  <PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+ <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_REAR@RIGHT@EXIT@LAND@PED@SADDLE@FEMALE@FROM_MOVING@GET_OFF@FROM_CANTER</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Run</PreferredGait>
+                  <PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+ <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_REAR@RIGHT@EXIT@LAND@PED@SADDLE@FEMALE@FROM_MOVING@GET_OFF@FROM_TROT</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Jog</PreferredGait>
+                  <PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+ <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_REAR@RIGHT@EXIT@LAND@PED@SADDLE@FEMALE@FROM_MOVING@GET_OFF@FROM_WALK</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+                  <PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+ <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+                </ClipSetData>
+            </Item>
+          </Motions>
+        </Item>
+      </ExitMotions>
+    </Item>
+  </MotionTypes>
+</MotionTypesData>

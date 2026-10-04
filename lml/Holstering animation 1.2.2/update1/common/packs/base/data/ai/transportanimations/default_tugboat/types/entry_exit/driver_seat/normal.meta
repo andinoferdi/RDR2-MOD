@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<MotionTypesData>
+  <MotionTypes>
+    <Item key="NORMAL">
+      <FallbackMotionType />
+      <EnterMotions />
+      <InSeatMotions>	  
+		<Item key="IN_TRANSPORT">
+			<Motions>
+				<Item key="SEAT_DRIVER">
+					<SpecificFallbackMotionType />
+					<ClipSetData />
+					<MotionData>
+						<Item type="CTransportAnimData">
+							<Name>Still</Name>
+							<BlendIn value="0.25" />
+							<BlendOut value="0.25" />
+							<Condition />
+							<MinCurrentGait>LG_Invalid</MinCurrentGait>
+							<MaxCurrentGait>LG_Idle</MaxCurrentGait>
+							<AnimType>LOOP</AnimType>
+							<NetworkDefId>TaskMotionOnTransport_Tugboat</NetworkDefId>
+							<ClipSetId>CLIPSET@VEH_BOAT@TUGBOAT@FRONT@IN_SEAT@MALE@BASE@IDLE</ClipSetId>
+							<ClipSetVarIds>
+								<Item>
+									<ClipSetVarId>Action</ClipSetVarId>
+									<ClipSetId>CLIPSET@VEH_BOAT@TUGBOAT@FRONT@IN_SEAT@MALE@ACTION@IDLE</ClipSetId>
+								</Item>							
+							</ClipSetVarIds>
+							<Clips />
+							<FlagValues>
+								<Item>EnableIkTags</Item>
+							</FlagValues>
+							<FilterId>null_filter</FilterId>
+							<BodyBlendTemplate/>
+							<Priority>PRIORITY_MEDIUM</Priority>
+							<BlackboardIdsPassedToNetwork>
+								<Item type="CAnimInfoBlackboardDataBool">
+									<Name>UseActionMode</Name>
+								</Item>
+							</BlackboardIdsPassedToNetwork>
+						</Item>
+					</MotionData>
+					<NetworkControllers>
+						<Item type="CTransportNetworkController_Base">
+						</Item>
+						<Item type="CTransportNetworkController_VehicleSteering">
+							<BoneName>steering_wheel</BoneName>
+							<RotationMax value="45.0f"/>
+							<RotationMin value="-45.0f"/>
+							<RotationAxis>AXIS_Y</RotationAxis>
+						</Item>
+					</NetworkControllers>
+				</Item>
+			</Motions>
+        </Item>
+      </InSeatMotions>		  	  
+      <ExitMotions />
+    </Item>
+  </MotionTypes>
+</MotionTypesData>

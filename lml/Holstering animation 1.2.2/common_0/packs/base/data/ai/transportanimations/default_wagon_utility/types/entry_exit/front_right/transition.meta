@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<MotionTypesData>
+  <MotionTypes>
+    <Item key="TRANSITION">
+      <FallbackMotionType>JACKING</FallbackMotionType>
+      <EnterMotions>
+        <Item key="GETIN">
+          <Motions>
+            <Item key="ENTRY_CLIPSETS_WAGON_UTILITY_FRONT_RIGHT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@STANDARD@FRONT@FR@ENTER@FROM@TRANSITION@NORMAL@GET_IN@MALE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>           
+              </ClipSetData>
+            </Item>
+          </Motions>
+        </Item>
+      </EnterMotions>
+      <ExitMotions>
+        <Item key="EXITSEAT">
+          <Motions>
+            <Item key="EXIT_CLIPSETS_WAGON_STANDARD_FRONT_RIGHT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@STANDARD@FRONT@FR@EXIT@TO@TRANSITION@NORMAL@GET_OUT_START@MALE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>           
+              </ClipSetData>
+            </Item>
+          </Motions>
+        </Item>
+      </ExitMotions>
+    </Item>
+  </MotionTypes>
+</MotionTypesData>

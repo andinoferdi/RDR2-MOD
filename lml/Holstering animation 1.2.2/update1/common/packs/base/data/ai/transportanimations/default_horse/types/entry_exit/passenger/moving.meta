@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<MotionTypesData>
+  <MotionTypes>
+    <Item key="MOVING">
+      <EnterMotions>
+        <Item key="ALIGN">
+          <Motions>
+            <Item key="ENTRY_CLIPSETS_HORSE_STANDARD_REAR_LEFT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+				<Item>
+                  <PedClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_REAR@LEFT@ENTER@LAND@PED@SADDLE@MALE@ALIGN@MOVING_RUN</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+                </Item>
+              </ClipSetData>
+            </Item>
+            <Item key="ENTRY_CLIPSETS_HORSE_STANDARD_REAR_RIGHT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+				<Item>
+                  <PedClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_REAR@RIGHT@ENTER@LAND@PED@SADDLE@MALE@ALIGN@MOVING_RUN</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+                </Item>
+              </ClipSetData>
+            </Item>
+          </Motions>
+        </Item>
+        <Item key="GETIN">
+          <Motions>
+            <Item key="ENTRY_CLIPSETS_HORSE_STANDARD_REAR_LEFT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+				<Item>
+                  <PedClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_REAR@LEFT@ENTER@LAND@PED@SADDLE@MALE@GET_ON@FROM_RUN@MOVING</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+				  <ClipName>get_on_to_idle</ClipName>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+                </Item>
+              </ClipSetData>
+            </Item>
+            <Item key="ENTRY_CLIPSETS_HORSE_STANDARD_REAR_RIGHT">
+              <SpecificFallbackMotionType />
+             <ClipSetData>
+				<Item>
+                  <PedClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_REAR@RIGHT@ENTER@LAND@PED@SADDLE@MALE@GET_ON@FROM_RUN@MOVING</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+				  <ClipName>get_on_to_idle</ClipName>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+                </Item>
+              </ClipSetData>
+            </Item>
+          </Motions>
+        </Item>
+      </EnterMotions>
+      <ExitMotions>
+        <Item key="INSEATTOGETOUT">
+          <Motions>
+            <Item key="EXIT_CLIPSETS_HORSE_STANDARD_REAR_LEFT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_REAR@LEFT@EXIT@LAND@PED@SADDLE@MALE@FROM_MOVING@GET_OFF_START</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+                </Item>
+              </ClipSetData>
+            </Item>
+            <Item key="EXIT_CLIPSETS_HORSE_STANDARD_REAR_RIGHT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_REAR@RIGHT@EXIT@LAND@PED@SADDLE@MALE@FROM_MOVING@GET_OFF_START</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+                </Item>
+              </ClipSetData>
+            </Item>
+          </Motions>
+        </Item>
+        <Item key="EXITSEAT">
+          <Motions>
+            <Item key="EXIT_CLIPSETS_HORSE_STANDARD_REAR_LEFT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_REAR@LEFT@EXIT@LAND@PED@SADDLE@MALE@FROM_MOVING@GET_OFF@FROM_GALLOP</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Sprint</PreferredGait>
+                  <PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+                </Item>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_REAR@LEFT@EXIT@LAND@PED@SADDLE@MALE@FROM_MOVING@GET_OFF@FROM_CANTER</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Run</PreferredGait>
+                  <PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+                </Item>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_REAR@LEFT@EXIT@LAND@PED@SADDLE@MALE@FROM_MOVING@GET_OFF@FROM_TROT</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Jog</PreferredGait>
+                  <PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+                </Item>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_REAR@LEFT@EXIT@LAND@PED@SADDLE@MALE@FROM_MOVING@GET_OFF@FROM_WALK</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+                  <PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+                </Item>
+                </ClipSetData>
+            </Item>
+            <Item key="EXIT_CLIPSETS_HORSE_STANDARD_REAR_RIGHT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_REAR@RIGHT@EXIT@LAND@PED@SADDLE@MALE@FROM_MOVING@GET_OFF@FROM_GALLOP</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Sprint</PreferredGait>
+                  <PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+                </Item>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_REAR@RIGHT@EXIT@LAND@PED@SADDLE@MALE@FROM_MOVING@GET_OFF@FROM_CANTER</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Run</PreferredGait>
+                  <PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+                </Item>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_REAR@RIGHT@EXIT@LAND@PED@SADDLE@MALE@FROM_MOVING@GET_OFF@FROM_TROT</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Jog</PreferredGait>
+                  <PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+                </Item>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_REAR@RIGHT@EXIT@LAND@PED@SADDLE@MALE@FROM_MOVING@GET_OFF@FROM_WALK</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+                  <PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+                </Item>
+                </ClipSetData>
+            </Item>
+          </Motions>
+        </Item>
+      </ExitMotions>
+    </Item>
+  </MotionTypes>
+</MotionTypesData>

@@ -1,0 +1,342 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<MotionTypesData>
+	<MotionTypes>
+		<Item key="NORMAL">
+			<FallbackMotionType />
+			<EnterMotions>
+				<Item key="ALIGN">
+					<Motions>
+						<Item key="LAND_ENTRY_CLIPSETS_ROWBOAT_REAR_LEFT_SIDE_LEFT">
+							<SpecificFallbackMotionType />
+							<ClipSetData>
+								<Item>
+									<PedClipSet>CLIPSET@VEH_COMMON@ALIGNS@LEFT</PedClipSet>
+									<TransportClipSet/>
+									<PreferredGait>LG_Invalid</PreferredGait>
+									<PreferredAngleType>AT_Invalid</PreferredAngleType>
+									<ForcedGaitForNextMotion>LG_Invalid</ForcedGaitForNextMotion>
+								</Item>
+							</ClipSetData>
+						</Item>
+						<Item key="LAND_ENTRY_CLIPSETS_ROWBOAT_REAR_LEFT_SIDE_RIGHT">
+							<SpecificFallbackMotionType />
+							<ClipSetData>
+								<Item>
+									<PedClipSet>CLIPSET@VEH_COMMON@ALIGNS@RIGHT</PedClipSet>
+									<TransportClipSet/>
+									<PreferredGait>LG_Invalid</PreferredGait>
+									<PreferredAngleType>AT_Invalid</PreferredAngleType>
+									<ForcedGaitForNextMotion>LG_Invalid</ForcedGaitForNextMotion>
+								</Item>
+							</ClipSetData>
+						</Item>						
+						<Item key="ONBOARD_ENTRY_CLIPSETS_BOAT_ROWBOAT_REAR_LEFT">
+							<SpecificFallbackMotionType />
+							<ClipSetData>
+								<Item>
+									<PedClipSet>CLIPSET@VEH_BOAT_PADDLE@ROWBOAT@REAR@RL@ENTER@FROM@ONBOARD@NORMAL@ALIGN@MALE_STAND</PedClipSet>
+									<TransportClipSet/>
+									<PreferredGait>LG_Invalid</PreferredGait>
+									<PreferredAngleType>AT_Invalid</PreferredAngleType>
+									<ForcedGaitForNextMotion>LG_Idle</ForcedGaitForNextMotion>
+								</Item>
+							</ClipSetData>
+						</Item>
+					</Motions>
+				</Item>
+				<Item key="BOARD">
+					<Motions>
+						<Item key="LAND_ENTRY_CLIPSETS_ROWBOAT_REAR_LEFT_SIDE_LEFT">
+							<SpecificFallbackMotionType />
+							<ClipSetData>
+								<Item>
+									<PedClipSet>CLIPSET@VEH_BOAT_PADDLE@ROWBOAT@REAR@COMMON@ENTER@FROM@LAND@LEFT@NORMAL@BOARDING@MALE</PedClipSet>
+									<PreferredGait>LG_Invalid</PreferredGait>
+									<PreferredAngleType>AT_Invalid</PreferredAngleType>
+									<ForcedGaitForNextMotion>LG_Idle</ForcedGaitForNextMotion>
+								</Item>
+							</ClipSetData>
+						</Item>
+						<Item key="LAND_ENTRY_CLIPSETS_ROWBOAT_REAR_LEFT_SIDE_RIGHT">
+							<SpecificFallbackMotionType />
+							<ClipSetData>
+								<Item>
+									<PedClipSet>CLIPSET@VEH_BOAT_PADDLE@ROWBOAT@REAR@COMMON@ENTER@FROM@LAND@RIGHT@NORMAL@BOARDING@MALE</PedClipSet>
+									<PreferredGait>LG_Invalid</PreferredGait>
+									<PreferredAngleType>AT_Invalid</PreferredAngleType>
+									<ForcedGaitForNextMotion>LG_Idle</ForcedGaitForNextMotion>
+								</Item>
+							</ClipSetData>
+						</Item>
+						<Item key="ONBOARD_ENTRY_CLIPSETS_BOAT_ROWBOAT_REAR_LEFT">
+							<SpecificFallbackMotionType />
+							<ClipSetData>
+								<Item>
+									<PedClipSet>CLIPSET@VEH_BOAT_PADDLE@ROWBOAT@REAR@RL@ENTER@FROM@ONBOARD@NORMAL@GET_IN@MALE</PedClipSet>
+									<PreferredGait>LG_Invalid</PreferredGait>
+									<PreferredAngleType>AT_Invalid</PreferredAngleType>
+									<ForcedGaitForNextMotion>LG_Idle</ForcedGaitForNextMotion>
+								</Item>
+							</ClipSetData>
+						</Item>
+					</Motions>
+				</Item>
+				<Item key="GETIN">
+					<Motions>
+						<Item key="LAND_ENTRY_CLIPSETS_ROWBOAT_REAR_LEFT_SIDE_LEFT">
+							<SpecificFallbackMotionType />
+							<ClipSetData>
+								<Item>
+									<PedClipSet>CLIPSET@VEH_BOAT_PADDLE@ROWBOAT@REAR@RL@ENTER@FROM@LEFT@NORMAL@GET_IN@MALE</PedClipSet>
+									<PreferredGait>LG_Invalid</PreferredGait>
+								</Item>
+							</ClipSetData>
+						</Item>
+						<Item key="LAND_ENTRY_CLIPSETS_ROWBOAT_REAR_LEFT_SIDE_RIGHT">
+							<SpecificFallbackMotionType />
+							<ClipSetData>
+								<Item>
+									<PedClipSet>CLIPSET@VEH_BOAT_PADDLE@ROWBOAT@REAR@RL@ENTER@FROM@RIGHT@NORMAL@GET_IN@MALE</PedClipSet>
+									<PreferredGait>LG_Invalid</PreferredGait>
+								</Item>
+							</ClipSetData>
+						</Item>
+						<Item key="ONBOARD_ENTRY_CLIPSETS_BOAT_ROWBOAT_REAR_LEFT">
+							<SpecificFallbackMotionType />
+							<ClipSetData>
+								<Item>
+									<PedClipSet>CLIPSET@VEH_BOAT_PADDLE@ROWBOAT@REAR@RL@ENTER@FROM@ONBOARD@NORMAL@GET_IN@MALE</PedClipSet>
+									<PreferredGait>LG_Invalid</PreferredGait>
+								</Item>
+							</ClipSetData>
+						</Item>
+					</Motions>
+				</Item>
+			</EnterMotions>
+			<InSeatMotions>
+				<Item key="SHUFFLETOSEAT">
+					<Motions>
+						<Item key="SEAT_CENTRE_LAND">
+							<SpecificFallbackMotionType />
+							<ClipSetData>
+								<Item>
+									<PedClipSet>CLIPSET@VEH_BOAT_PADDLE@ROWBOAT@REAR@R@IN_SEAT@MALE@SHUFFLE</PedClipSet>
+									<TransportClipSet>CLIPSET@VEH_BOAT_PADDLE@ROWBOAT@REAR@R@IN_SEAT@MALE@SHUFFLE@BOAT@SHUFFLE</TransportClipSet>
+									<ClipName>shuffle_to_centre</ClipName>
+									<PreferredGait>LG_Invalid</PreferredGait>
+								</Item>
+							</ClipSetData>
+						</Item>
+					</Motions>
+				</Item>	
+				<Item key="IN_TRANSPORT">
+					<Motions>
+						<Item key="SEAT_REAR_LEFT_LAND">
+							<SpecificFallbackMotionType />
+							<ClipSetData />
+							<MotionData>
+								<Item type="CTransportAnimData">
+									<Name>Still</Name>
+									<BlendIn value="0.25" />
+									<BlendOut value="0.25" />
+									<Condition />
+									<MinCurrentGait>LG_Invalid</MinCurrentGait>
+									<MaxCurrentGait>LG_Idle</MaxCurrentGait>
+									<AnimType>LOOP</AnimType>
+									<NetworkDefId>TaskMotionOnTransport_Passenger_Stationary</NetworkDefId>							
+									<ClipSetId>CLIPSET@VEH_BOAT_PADDLE@ROWBOAT@REAR@RL@IN_SEAT@MALE@BASE</ClipSetId>
+									<ClipSetVarIds />
+									<Clips />
+									<FlagValues />
+									<FilterId>null_filter</FilterId>
+									<BodyBlendTemplate/>
+									<Priority>PRIORITY_MEDIUM</Priority>
+								</Item>
+								<Item type="CTransportAnimData">
+									<Name>Shunt</Name>
+									<BlendIn value="0.25" />
+									<BlendOut value="0.25" />
+									<Condition type="CAIConditionBlackboardBool">
+										<Name>RiderDoShunt</Name>
+										<IsTrue value="true"/>
+									</Condition>
+									<MinCurrentGait>LG_Invalid</MinCurrentGait>
+									<MaxCurrentGait>LG_Invalid</MaxCurrentGait>
+									<AnimType>ONESHOT</AnimType>
+									<NetworkDefId>taskmotionontransport_shunt</NetworkDefId>
+									<ClipSetId>clipset@veh_boat_paddle@rowboat@rear@rl@in_seat@male@shunt</ClipSetId>
+									<ClipSetVarIds />
+									<Clips />
+									<FlagValues>
+										<Item>BlockLayer1</Item>
+										<Item>BlockLayer2</Item>
+										<Item>EnableIkTags</Item>
+									</FlagValues>
+									<FilterId>null_filter</FilterId>
+									<BodyBlendTemplate/>
+									<Priority>PRIORITY_HIGH</Priority>
+								</Item>
+								<Item type="CTransportAnimData">
+									<Name>FlinchLarge</Name>
+									<BlendIn value="0.25" />
+									<BlendOut value="0.25" />
+									<Condition type="CAIConditionAnd">
+										<Conditions>
+											<Item type="CAIConditionBlackboardBool">
+												<IsTrue value="true" />
+												<Name>DoBulletFlinch</Name>
+											</Item>
+											<Item type="CAIConditionBlackboardFloat">
+												<Min value="0.0" />
+												<Max value="0.99" />
+												<UseLowerBound value="true" />
+												<UseUpperBound value="true" />
+												<Name>BulletFlinchDistance</Name>
+												<Absolute value="true" />
+											</Item>
+										</Conditions>
+									</Condition>
+									<MinCurrentGait>LG_Invalid</MinCurrentGait>
+									<MaxCurrentGait>LG_Invalid</MaxCurrentGait>
+									<AnimType>ONESHOT</AnimType>
+									<NetworkDefId>TaskMotionOnTransport_Flinch</NetworkDefId>
+									<ClipSetId>CLIPSET@VEH_BOAT_PADDLE@ROWBOAT@REAR@RL@IN_SEAT@MALE@FLINCH@UNARMED@LARGE</ClipSetId>
+									<ClipSetVarIds />
+									<Clips />
+									<FlagValues>
+										<Item>BlockLayer1</Item>
+										<Item>BlockLayer2</Item>
+										<Item>BlockIfPedIsInFirstPersonCamera</Item>
+										<Item>IsFlinch</Item>
+										<Item>UseBulletFlinchDirection</Item>
+									</FlagValues>
+									<BlackboardIdsPassedToNetwork />
+									<FilterId>null_filter</FilterId>
+									<BodyBlendTemplate/>
+									<Priority>PRIORITY_VERY_HIGH</Priority>
+								</Item>
+								<Item type="CTransportAnimData">
+									<Name>FlinchSmall</Name>
+									<BlendIn value="0.25" />
+									<BlendOut value="0.25" />
+									<Condition type="CAIConditionAnd">
+										<Conditions>
+											<Item type="CAIConditionBlackboardBool">
+												<IsTrue value="true" />
+												<Name>DoBulletFlinch</Name>
+											</Item>
+											<Item type="CAIConditionBlackboardFloat">
+												<Min value="1.0" />
+												<Max value="3.0" />
+												<UseLowerBound value="true" />
+												<UseUpperBound value="true" />
+												<Name>BulletFlinchDistance</Name>
+												<Absolute value="true" />
+											</Item>
+										</Conditions>
+									</Condition>
+									<MinCurrentGait>LG_Invalid</MinCurrentGait>
+									<MaxCurrentGait>LG_Invalid</MaxCurrentGait>
+									<AnimType>ONESHOT</AnimType>
+									<NetworkDefId>TaskMotionOnTransport_Flinch</NetworkDefId>
+									<ClipSetId>CLIPSET@VEH_BOAT_PADDLE@ROWBOAT@REAR@RL@IN_SEAT@MALE@FLINCH@UNARMED@SMALL</ClipSetId>
+									<ClipSetVarIds />
+									<Clips />
+									<FlagValues>
+										<Item>BlockLayer1</Item>
+										<Item>BlockLayer2</Item>
+										<Item>BlockIfPedIsInFirstPersonCamera</Item>
+										<Item>IsFlinch</Item>
+										<Item>UseBulletFlinchDirection</Item>
+									</FlagValues>
+									<BlackboardIdsPassedToNetwork />
+									<FilterId>null_filter</FilterId>
+									<BodyBlendTemplate/>
+									<Priority>PRIORITY_VERY_HIGH</Priority>
+								</Item>										
+							</MotionData>	
+							<NetworkControllers>
+								<Item type="CTransportNetworkController_Base">
+								</Item>
+								<Item type="CTransportNetworkController_BodyLean">
+									<BodyLeanXSpringDampingRatio value="1.0"/>
+									<BodyLeanXSpringConstant value="10.0"/>
+									<BodyLeanYSpringDampingRatio value="1.0f"/>
+									<BodyLeanYSpringConstant value="10.0f"/>
+									<BodyLeanDeadZone value="0.07"/>
+									<AngularStrengthModulator value="5.0"/>
+									<LeanAccelStrengthModulator value="3.2"/>
+									<MaxSurfaceIncline value="0.523599" />
+								</Item>
+							</NetworkControllers>							
+						</Item>
+					</Motions>
+				</Item>			
+			</InSeatMotions>	  
+			<ExitMotions>
+				<Item key="INSEATTOGETOUT">
+					<Motions>
+						<Item key="LAND_EXIT_CLIPSETS_ROWBOAT_REAR_LEFT_SIDE_LEFT">
+							<SpecificFallbackMotionType />
+							<ClipSetData>
+								<Item>
+									<PedClipSet>CLIPSET@VEH_BOAT_PADDLE@ROWBOAT@REAR@RL@EXIT@TO@LAND@LEFT@NORMAL@GET_OUT_START@MALE</PedClipSet>
+									<PreferredGait>LG_Invalid</PreferredGait>
+								</Item>
+							</ClipSetData>
+						</Item>
+						<Item key="LAND_EXIT_CLIPSETS_ROWBOAT_REAR_LEFT_SIDE_RIGHT">
+							<SpecificFallbackMotionType />
+							<ClipSetData>
+								<Item>
+									<PedClipSet>CLIPSET@VEH_BOAT_PADDLE@ROWBOAT@REAR@RL@EXIT@TO@LAND@RIGHT@NORMAL@GET_OUT_START@MALE</PedClipSet>
+									<PreferredGait>LG_Invalid</PreferredGait>
+								</Item>
+							</ClipSetData>
+						</Item>
+						<Item key="ONBOARD_EXIT_CLIPSETS_BOAT_ROWBOAT_REAR_LEFT">
+							<SpecificFallbackMotionType />
+							<ClipSetData>
+								<Item>
+									<PedClipSet>CLIPSET@VEH_BOAT_PADDLE@ROWBOAT@REAR@RL@EXIT@TO@ONBOARD@NORMAL@GET_OUT_START@MALE</PedClipSet>
+									<PreferredGait>LG_Invalid</PreferredGait>
+								</Item>
+							</ClipSetData>
+						</Item>
+					</Motions>
+				</Item>
+				<Item key="EXITSEAT">
+					<Motions>
+						<Item key="LAND_EXIT_CLIPSETS_ROWBOAT_REAR_LEFT_SIDE_LEFT">
+							<SpecificFallbackMotionType />
+							<ClipSetData>
+								<Item>
+									<PedClipSet>CLIPSET@VEH_BOAT_PADDLE@ROWBOAT@REAR@RL@EXIT@TO@LAND@LEFT@NORMAL@GET_OUT_START@MALE</PedClipSet>
+									<PreferredGait>LG_Invalid</PreferredGait>
+								</Item>
+							</ClipSetData>
+						</Item>
+						<Item key="LAND_EXIT_CLIPSETS_ROWBOAT_REAR_LEFT_SIDE_RIGHT">
+							<SpecificFallbackMotionType />
+							<ClipSetData>
+								<Item>
+									<PedClipSet>CLIPSET@VEH_BOAT_PADDLE@ROWBOAT@REAR@RL@EXIT@TO@LAND@RIGHT@NORMAL@GET_OUT_START@MALE</PedClipSet>
+									<PreferredGait>LG_Invalid</PreferredGait>
+								</Item>
+							</ClipSetData>
+						</Item>
+						<Item key="ONBOARD_EXIT_CLIPSETS_BOAT_ROWBOAT_REAR_LEFT">
+							<SpecificFallbackMotionType />
+							<ClipSetData>
+								<Item>
+									<PedClipSet>CLIPSET@VEH_BOAT_PADDLE@ROWBOAT@REAR@RL@EXIT@TO@ONBOARD@NORMAL@GET_OUT_START@MALE</PedClipSet>
+									<PreferredGait>LG_Invalid</PreferredGait>
+								</Item>
+							</ClipSetData>
+						</Item>
+					</Motions>
+				</Item>
+			</ExitMotions>
+		</Item>
+	</MotionTypes>
+</MotionTypesData>

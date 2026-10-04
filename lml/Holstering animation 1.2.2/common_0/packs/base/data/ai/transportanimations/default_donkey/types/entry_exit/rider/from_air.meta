@@ -1,0 +1,130 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<MotionTypesData>
+  <MotionTypes>
+    <Item key="FROM_AIR">
+      <FallbackMotionType />
+      <EnterMotions> 
+        <Item key="ALIGN">
+          <Motions>
+            <Item key="ENTRY_CLIPSETS_HORSE_FRONT_AIR_LEFT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+			  	<Item>
+                  <PedClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@LEFT@ENTER@AIR@PED@SADDLE@MALE@ALIGN@UNOCCUPIED@LONG</PedClipSet>
+                  <TransportClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@LEFT@ENTER@AIR@PED@SADDLE@MOUNT@ALIGN@UNOCCUPIED@LONG</TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <TriggerConditionFlags>TF_LongEntry</TriggerConditionFlags>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+				<Item>
+                  <PedClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@LEFT@ENTER@AIR@PED@SADDLE@MALE@ALIGN@UNOCCUPIED@MID</PedClipSet>
+                  <TransportClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@LEFT@ENTER@AIR@PED@SADDLE@MOUNT@ALIGN@UNOCCUPIED@MID</TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <TriggerConditionFlags>TF_MidEntry</TriggerConditionFlags>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@LEFT@ENTER@AIR@PED@SADDLE@MALE@ALIGN@UNOCCUPIED@SHORT</PedClipSet>
+                  <TransportClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@LEFT@ENTER@AIR@PED@SADDLE@MOUNT@ALIGN@UNOCCUPIED@SHORT</TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <TriggerConditionFlags></TriggerConditionFlags>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+              </ClipSetData>
+            </Item>
+            <Item key="ENTRY_CLIPSETS_HORSE_FRONT_AIR_RIGHT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+				<Item>
+                  <PedClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@RIGHT@ENTER@AIR@PED@SADDLE@MALE@ALIGN@UNOCCUPIED@LONG</PedClipSet>
+                  <TransportClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@RIGHT@ENTER@AIR@PED@SADDLE@MOUNT@ALIGN@UNOCCUPIED@LONG</TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <TriggerConditionFlags>TF_LongEntry</TriggerConditionFlags>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+				<Item>
+                  <PedClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@RIGHT@ENTER@AIR@PED@SADDLE@MALE@ALIGN@UNOCCUPIED@MID</PedClipSet>
+                  <TransportClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@RIGHT@ENTER@AIR@PED@SADDLE@MOUNT@ALIGN@UNOCCUPIED@MID</TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <TriggerConditionFlags>TF_MidEntry</TriggerConditionFlags>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@RIGHT@ENTER@AIR@PED@SADDLE@MALE@ALIGN@UNOCCUPIED@SHORT</PedClipSet>
+                  <TransportClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@RIGHT@ENTER@AIR@PED@SADDLE@MOUNT@ALIGN@UNOCCUPIED@SHORT</TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <TriggerConditionFlags></TriggerConditionFlags>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+			  </ClipSetData>
+            </Item>
+          </Motions>
+        </Item>
+        <Item key="GETIN">
+          <Motions>
+			<Item key="ENTRY_CLIPSETS_HORSE_FRONT_AIR_LEFT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+			  	<Item>
+                  <TransportClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@LEFT@ENTER@AIR@PED@SADDLE@MOUNT@GET_ON@FROM_LONG</TransportClipSet>
+                  <PedClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@LEFT@ENTER@AIR@PED@SADDLE@MALE@GET_ON@FROM_LONG</PedClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <TriggerConditionFlags>TF_LongEntry</TriggerConditionFlags>
+				  <PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+				<Item>
+                  <TransportClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@LEFT@ENTER@AIR@PED@SADDLE@MOUNT@GET_ON@FROM_MID</TransportClipSet>
+                  <PedClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@LEFT@ENTER@AIR@PED@SADDLE@MALE@GET_ON@FROM_MID</PedClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <TriggerConditionFlags>TF_MidEntry</TriggerConditionFlags>
+				  <PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@LEFT@ENTER@AIR@PED@SADDLE@MALE@GET_ON@FROM_SHORT</PedClipSet>
+                  <TransportClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@LEFT@ENTER@AIR@PED@SADDLE@MOUNT@GET_ON@FROM_SHORT</TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <TriggerConditionFlags></TriggerConditionFlags>
+				  <PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+              </ClipSetData>
+            </Item>
+            <Item key="ENTRY_CLIPSETS_HORSE_FRONT_AIR_RIGHT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+				<Item>
+                  <TransportClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@RIGHT@ENTER@AIR@PED@SADDLE@MOUNT@GET_ON@FROM_LONG</TransportClipSet>
+                  <PedClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@RIGHT@ENTER@AIR@PED@SADDLE@MALE@GET_ON@FROM_LONG</PedClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <TriggerConditionFlags>TF_LongEntry</TriggerConditionFlags>
+				  <PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+				<Item>
+                  <TransportClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@RIGHT@ENTER@AIR@PED@SADDLE@MOUNT@GET_ON@FROM_MID</TransportClipSet>
+                  <PedClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@RIGHT@ENTER@AIR@PED@SADDLE@MALE@GET_ON@FROM_MID</PedClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <TriggerConditionFlags>TF_MidEntry</TriggerConditionFlags>
+				  <PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@RIGHT@ENTER@AIR@PED@SADDLE@MALE@GET_ON@FROM_SHORT</PedClipSet>
+                  <TransportClipSet>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@RIGHT@ENTER@AIR@PED@SADDLE@MOUNT@GET_ON@FROM_SHORT</TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <TriggerConditionFlags></TriggerConditionFlags>
+				  <PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+              </ClipSetData>
+            </Item>
+          </Motions>
+        </Item>
+      </EnterMotions>
+      <ExitMotions>
+      </ExitMotions>
+    </Item>
+  </MotionTypes>
+</MotionTypesData>

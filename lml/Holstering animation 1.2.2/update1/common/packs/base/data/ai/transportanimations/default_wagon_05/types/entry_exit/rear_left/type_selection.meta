@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<TypeSelectionData>
+	<Item key="REAR_LEFT">
+		<!-- These are evaluated top down, if the flags are a subset of the current flags we choose that motion type -->
+		<MotionTypesByPriority>
+	
+			<Item>
+				<MotionTypeHash>IS_DOG</MotionTypeHash>
+				<TriggerConditionFlags>TF_IsDog</TriggerConditionFlags>
+				<PreStreamConditionFlags></PreStreamConditionFlags>
+			</Item>		
+			<Item>
+				<MotionTypeHash>JACKING</MotionTypeHash>
+				<TriggerConditionFlags>TF_Jacking</TriggerConditionFlags>
+				<PreStreamConditionFlags>PSF_UnfriendlyPedUsingSeat</PreStreamConditionFlags>
+			</Item>
+			<Item>
+				<MotionTypeHash>NORMAL_OLDJONES</MotionTypeHash>
+				<TriggerConditionFlags></TriggerConditionFlags>
+				<PreStreamConditionFlags></PreStreamConditionFlags>
+				<Condition type="CAIConditionModelName">
+					<ModelName>cs_mp_oldman_jones</ModelName>
+				</Condition>				
+			</Item>				
+			<Item>
+				<MotionTypeHash>NORMAL</MotionTypeHash>
+				<TriggerConditionFlags></TriggerConditionFlags>
+				<PreStreamConditionFlags></PreStreamConditionFlags>
+			</Item>
+		</MotionTypesByPriority>
+	</Item>		
+</TypeSelectionData>

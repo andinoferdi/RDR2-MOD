@@ -1,0 +1,95 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<MotionTypesData>
+  <MotionTypes>
+    <Item key="NORMAL">
+      <FallbackMotionType />
+      <EnterMotions>
+        <Item key="ALIGN">
+          <Motions>
+            <Item key="ENTRY_CLIPSETS_GATLING">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_MOUNTEDWEAPON@GATLING@ENTER_EXIT@ENTER@ALIGN</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Idle</PreferredGait>
+				  <PreferredAngleType>AT_Invalid</PreferredAngleType>
+				  <ForcedGaitForNextMotion>LG_Idle</ForcedGaitForNextMotion>
+                </Item>
+              </ClipSetData>
+            </Item>
+            <Item key="ENTRY_CLIPSETS_TURRET">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_MOUNTEDWEAPON@COMMON@ALIGN@STAND</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Idle</PreferredGait>
+				  <PreferredAngleType>AT_Invalid</PreferredAngleType>
+				  <ForcedGaitForNextMotion>LG_Idle</ForcedGaitForNextMotion>
+                </Item>
+              </ClipSetData>
+            </Item>			
+          </Motions>
+        </Item>
+        <Item key="GETIN">
+          <Motions>
+            <Item key="ENTRY_CLIPSETS_GATLING">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_MOUNTEDWEAPON@GATLING@ENTER_EXIT</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+                </Item>
+              </ClipSetData>
+            </Item>
+            <Item key="ENTRY_CLIPSETS_TURRET">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_MOUNTEDWEAPON@MAXIM@ENTER_EXIT</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+                </Item>
+              </ClipSetData>
+            </Item>			
+          </Motions>
+        </Item>
+      </EnterMotions>
+      <ExitMotions>
+        <Item key="EXITSEAT">
+          <Motions>
+            <Item key="EXIT_CLIPSETS_GATLING">
+              <SpecificFallbackMotionType />
+              <ClipSetData>   
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_MOUNTEDWEAPON@GATLING@ENTER_EXIT</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+                </Item>           
+              </ClipSetData>
+            </Item>
+            <Item key="EXIT_CLIPSETS_TURRET">
+              <SpecificFallbackMotionType />
+              <ClipSetData>   
+				<Item>
+                  <PedClipSet>CLIPSET@VEH_MOUNTEDWEAPON@MAXIM@ENTER_EXIT</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <ClipName>death_backwards_fall</ClipName>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+                  <TriggerConditionFlags>TF_DeadFallOut</TriggerConditionFlags>
+                </Item>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_MOUNTEDWEAPON@MAXIM@ENTER_EXIT</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+                </Item>				
+              </ClipSetData>
+            </Item>			
+          </Motions>
+        </Item>
+      </ExitMotions>
+    </Item>
+  </MotionTypes>
+</MotionTypesData>

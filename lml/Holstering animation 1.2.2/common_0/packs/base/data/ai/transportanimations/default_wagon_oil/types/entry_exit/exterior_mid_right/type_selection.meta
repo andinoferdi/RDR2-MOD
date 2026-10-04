@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<TypeSelectionData>
+	<Item key="EXTERIOR_MID_RIGHT">
+		<!-- These are evaluated top down, if the flags are a subset of the current flags we choose that motion type -->
+		<MotionTypesByPriority>
+			<Item>
+				<MotionTypeHash>TRANSITION</MotionTypeHash>
+				<TriggerConditionFlags>TF_TransportTransition</TriggerConditionFlags>
+				<PreStreamConditionFlags></PreStreamConditionFlags>
+			</Item>		
+			<Item>
+				<MotionTypeHash>NORMAL</MotionTypeHash>
+				<TriggerConditionFlags></TriggerConditionFlags>
+				<PreStreamConditionFlags></PreStreamConditionFlags>
+			</Item>
+		</MotionTypesByPriority>
+	</Item>		
+</TypeSelectionData>

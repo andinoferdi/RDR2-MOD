@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<TypeSelectionData>
+	<Item key="REAR_RIGHT">
+		<!-- These are evaluated top down, if the flags are a subset of the current flags we choose that motion type -->
+		<MotionTypesByPriority>
+			<Item>
+				<MotionTypeHash>NORMAL</MotionTypeHash>
+				<TriggerConditionFlags></TriggerConditionFlags>
+				<PreStreamConditionFlags></PreStreamConditionFlags>
+			</Item>
+		</MotionTypesByPriority>
+	</Item>		
+</TypeSelectionData>

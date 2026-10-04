@@ -1,0 +1,306 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<MotionTypesData>
+  <MotionTypes>
+    <Item key="JACKING"> 
+      <FallbackMotionType>NORMAL</FallbackMotionType>
+      <EnterMotions>
+	  	<Item key="JACKINTRO">
+          <Motions>
+		    <Item key="SEAT_PRISON_WAGON_EXTRA_LEFT_2">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@PRISON@REAR@COMMON@LEFTSIDE@ENTER@FROM@LAND@JACK@GET_IN@DEAD@MALE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <TriggerConditionFlags>TF_PedInSeatDead TF_LeftFoot</TriggerConditionFlags>
+				  <ClipName>jack_intro_lf</ClipName>
+                </Item>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@PRISON@REAR@COMMON@LEFTSIDE@ENTER@FROM@LAND@JACK@GET_IN@DEAD@MALE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <TriggerConditionFlags>TF_PedInSeatDead</TriggerConditionFlags>
+				  <ClipName>jack_intro_rf</ClipName>
+                </Item>
+              </ClipSetData>
+            </Item>
+		    <Item key="SEAT_PRISON_WAGON_EXTRA_RIGHT_2">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@PRISON@REAR@COMMON@RIGHTSIDE@ENTER@FROM@LAND@JACK@GET_IN@DEAD@MALE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <TriggerConditionFlags>TF_PedInSeatDead TF_LeftFoot</TriggerConditionFlags>
+				  <ClipName>jack_intro_lf</ClipName>
+                </Item>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@PRISON@REAR@COMMON@RIGHTSIDE@ENTER@FROM@LAND@JACK@GET_IN@DEAD@MALE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <TriggerConditionFlags>TF_PedInSeatDead</TriggerConditionFlags>
+				  <ClipName>jack_intro_rf</ClipName>
+                </Item>
+              </ClipSetData>
+            </Item>
+          </Motions>
+        </Item>	
+		<Item key="JACKABORT">
+          <Motions>
+		    <Item key="SEAT_PRISON_WAGON_EXTRA_LEFT_2">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@PRISON@REAR@COMMON@LEFTSIDE@ENTER@FROM@LAND@JACK@GET_IN@DEAD@MALE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <TriggerConditionFlags>TF_PedInSeatDead</TriggerConditionFlags>
+				  <ClipName>jack_abort</ClipName>
+                </Item>
+              </ClipSetData>
+            </Item>
+		    <Item key="SEAT_PRISON_WAGON_EXTRA_RIGHT_2">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@PRISON@REAR@COMMON@RIGHTSIDE@ENTER@FROM@LAND@JACK@GET_IN@DEAD@MALE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <TriggerConditionFlags>TF_PedInSeatDead</TriggerConditionFlags>
+				  <ClipName>jack_abort</ClipName>
+                </Item>
+              </ClipSetData>
+            </Item>
+          </Motions>
+        </Item>	
+		<Item key="STRUGGLEWITHPEDOUTSIDE">
+          <Motions>
+		  	<Item key="SEAT_PRISON_WAGON_EXTRA_LEFT_2">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@PRISON@REAR@COMMON@LEFTSIDE@ENTER@FROM@LAND@JACK@GET_IN@DEAD@MALE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <TriggerConditionFlags>TF_PedInSeatDead</TriggerConditionFlags>
+				  <ClipName>jack_loop</ClipName>
+                </Item>
+              </ClipSetData>
+            </Item>
+		  	<Item key="SEAT_PRISON_WAGON_EXTRA_RIGHT_2">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@PRISON@REAR@COMMON@RIGHTSIDE@ENTER@FROM@LAND@JACK@GET_IN@DEAD@MALE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <TriggerConditionFlags>TF_PedInSeatDead</TriggerConditionFlags>
+				  <ClipName>jack_loop</ClipName>
+                </Item>
+              </ClipSetData>
+            </Item>
+          </Motions>
+        </Item>	
+		<Item key="JACKPEDFROMOUTSIDE">
+          <Motions>
+			<Item key="SEAT_PRISON_WAGON_EXTRA_LEFT_2">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@PRISON@REAR@COMMON@LEFTSIDE@ENTER@FROM@LAND@JACK@GET_IN@DEAD@MALE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <TriggerConditionFlags>TF_PedInSeatDead</TriggerConditionFlags>
+				  <ClipName>jack_success_short</ClipName>
+                </Item>
+              </ClipSetData>
+            </Item>
+			<Item key="SEAT_PRISON_WAGON_EXTRA_RIGHT_2">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@PRISON@REAR@COMMON@RIGHTSIDE@ENTER@FROM@LAND@JACK@GET_IN@DEAD@MALE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <TriggerConditionFlags>TF_PedInSeatDead</TriggerConditionFlags>
+				  <ClipName>jack_success_short</ClipName>
+                </Item>
+              </ClipSetData>
+            </Item>
+          </Motions>
+        </Item>	
+		<Item key="JACKPEDFROMOUTSIDENOGETIN">
+          <Motions>
+			<Item key="SEAT_PRISON_WAGON_EXTRA_LEFT_2">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@PRISON@REAR@COMMON@LEFTSIDE@ENTER@FROM@LAND@JACK@GET_IN@DEAD@MALE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <TriggerConditionFlags>TF_PedInSeatDead</TriggerConditionFlags>
+				  <ClipName>jack_no_get_in_short</ClipName>
+                </Item>
+              </ClipSetData>
+            </Item>
+			<Item key="SEAT_PRISON_WAGON_EXTRA_RIGHT_2">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@PRISON@REAR@COMMON@RIGHTSIDE@ENTER@FROM@LAND@JACK@GET_IN@DEAD@MALE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <TriggerConditionFlags>TF_PedInSeatDead</TriggerConditionFlags>
+				  <ClipName>jack_no_get_in_short</ClipName>
+                </Item>
+              </ClipSetData>
+            </Item>
+          </Motions>
+        </Item>	
+      </EnterMotions>
+      <ExitMotions>
+	  	<Item key="BEJACKEDINTRO">
+          <Motions>
+		  	<Item key="SEAT_PRISON_WAGON_EXTRA_LEFT_2">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@PRISON@REAR@COMMON@LEFTSIDE@EXIT@TO@LAND@JACK@FROM@LAND@GET_OUT@DEAD@MALE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <TriggerConditionFlags>TF_PedInSeatDead</TriggerConditionFlags>
+				  <ClipName>bejacked_intro</ClipName>
+                </Item>
+              </ClipSetData>
+            </Item>
+		  	<Item key="SEAT_PRISON_WAGON_EXTRA_RIGHT_2">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@PRISON@REAR@COMMON@RIGHTSIDE@EXIT@TO@LAND@JACK@FROM@LAND@GET_OUT@DEAD@MALE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <TriggerConditionFlags>TF_PedInSeatDead</TriggerConditionFlags>
+				  <ClipName>bejacked_intro</ClipName>
+                </Item>
+              </ClipSetData>
+            </Item>
+          </Motions>
+        </Item>	
+		<Item key="STRUGGLEWITHPEDOUTSIDE">
+          <Motions>
+		  	<Item key="SEAT_PRISON_WAGON_EXTRA_LEFT_2">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@PRISON@REAR@COMMON@LEFTSIDE@EXIT@TO@LAND@JACK@FROM@LAND@GET_OUT@DEAD@MALE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <TriggerConditionFlags>TF_PedInSeatDead</TriggerConditionFlags>
+				  <ClipName>bejacked_loop</ClipName>
+                </Item>
+              </ClipSetData>
+            </Item>
+		  	<Item key="SEAT_PRISON_WAGON_EXTRA_RIGHT_2">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@PRISON@REAR@COMMON@RIGHTSIDE@EXIT@TO@LAND@JACK@FROM@LAND@GET_OUT@DEAD@MALE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <TriggerConditionFlags>TF_PedInSeatDead</TriggerConditionFlags>
+				  <ClipName>bejacked_loop</ClipName>
+                </Item>
+              </ClipSetData>
+            </Item>
+          </Motions>
+        </Item>		
+		<Item key="BEJACKEDFROMINSIDE">
+          <Motions>
+		  	<Item key="SEAT_PRISON_WAGON_EXTRA_LEFT_2">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@PRISON@REAR@COMMON@LEFTSIDE@EXIT@TO@LAND@JACK@FROM@LAND@GET_OUT@DEAD@MALE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <TriggerConditionFlags>TF_PedInSeatDead</TriggerConditionFlags>
+				  <ClipName>bejacked_success_short</ClipName>
+                </Item>
+              </ClipSetData>
+            </Item>
+		  	<Item key="SEAT_PRISON_WAGON_EXTRA_RIGHT_2">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@PRISON@REAR@COMMON@RIGHTSIDE@EXIT@TO@LAND@JACK@FROM@LAND@GET_OUT@DEAD@MALE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <TriggerConditionFlags>TF_PedInSeatDead</TriggerConditionFlags>
+				  <ClipName>bejacked_success_short</ClipName>
+                </Item>
+              </ClipSetData>
+            </Item>
+          </Motions>
+        </Item>	
+		<Item key="BEJACKEDFROMOUTSIDE">
+          <Motions>
+		  	<Item key="SEAT_PRISON_WAGON_EXTRA_LEFT_2">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@PRISON@REAR@COMMON@LEFTSIDE@EXIT@TO@LAND@JACK@FROM@LAND@GET_OUT@DEAD@MALE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <TriggerConditionFlags>TF_PedInSeatDead</TriggerConditionFlags>
+				  <ClipName>bejacked_success_short</ClipName>
+                </Item>
+              </ClipSetData>
+            </Item>
+		  	<Item key="SEAT_PRISON_WAGON_EXTRA_RIGHT_2">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@PRISON@REAR@COMMON@RIGHTSIDE@EXIT@TO@LAND@JACK@FROM@LAND@GET_OUT@DEAD@MALE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <TriggerConditionFlags>TF_PedInSeatDead</TriggerConditionFlags>
+				  <ClipName>bejacked_success_short</ClipName>
+                </Item>
+              </ClipSetData>
+            </Item>
+          </Motions>
+        </Item>
+		<Item key="JACKABORT">
+          <Motions>
+		  	<Item key="SEAT_PRISON_WAGON_EXTRA_LEFT_2">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@PRISON@REAR@COMMON@LEFTSIDE@EXIT@TO@LAND@JACK@FROM@LAND@GET_OUT@DEAD@MALE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <TriggerConditionFlags>TF_PedInSeatDead</TriggerConditionFlags>
+				  <ClipName>bejacked_abort</ClipName>
+                </Item>
+              </ClipSetData>
+            </Item>
+		  	<Item key="SEAT_PRISON_WAGON_EXTRA_RIGHT_2">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@PRISON@REAR@COMMON@RIGHTSIDE@EXIT@TO@LAND@JACK@FROM@LAND@GET_OUT@DEAD@MALE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <TriggerConditionFlags>TF_PedInSeatDead</TriggerConditionFlags>
+				  <ClipName>bejacked_abort</ClipName>
+                </Item>
+              </ClipSetData>
+            </Item>
+          </Motions>
+        </Item>			
+      </ExitMotions>
+    </Item>
+  </MotionTypes>
+</MotionTypesData>

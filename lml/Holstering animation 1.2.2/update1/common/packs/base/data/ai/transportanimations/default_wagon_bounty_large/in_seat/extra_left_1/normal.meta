@@ -1,0 +1,113 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<MotionTypesData>
+	<MotionTypes>
+		<Item key="NORMAL">
+			<FallbackMotionType />
+			<InSeatMotions>
+				<Item key="IN_TRANSPORT">
+					<Motions>
+						<Item key="EXTRA_LEFT_1">
+							<SpecificFallbackMotionType />
+							<ClipSetData />
+							<MotionData>
+								<Item type="CTransportAnimData">
+									<Name>Still</Name>
+									<BlendIn value="0.25" />
+									<BlendOut value="0.25" />
+									<Condition />
+									<MinCurrentGait>LG_Invalid</MinCurrentGait>
+									<MaxCurrentGait>LG_Idle</MaxCurrentGait>
+									<AnimType>LOOP</AnimType>
+									<NetworkDefId>TaskMotionOnTransport_Passenger_Stationary</NetworkDefId>
+									<ClipSetId>CLIPSET@VEH_WAGON@ARMOURED@REAR@ML@IN_SEAT@BASE@SITTING@IDLE</ClipSetId>
+									<ClipSetVarIds />
+									<Clips />
+									<FlagValues />
+									<FilterId>null_filter</FilterId>
+									<BodyBlendTemplate/>
+									<Priority>PRIORITY_MEDIUM</Priority>
+								</Item>
+								<Item type="CTransportAnimData">
+									<Name>Shunt</Name>
+									<BlendIn value="0.25" />
+									<BlendOut value="0.25" />
+									<Condition type="CAIConditionBlackboardBool">
+										<Name>RiderDoShunt</Name>
+										<IsTrue value="true"/>
+									</Condition>
+									<MinCurrentGait>LG_Invalid</MinCurrentGait>
+									<MaxCurrentGait>LG_Invalid</MaxCurrentGait>
+									<AnimType>ONESHOT</AnimType>
+									<NetworkDefId>taskmotionontransport_shunt</NetworkDefId>
+									<ClipSetId>CLIPSET@VEH_WAGON@ARMOURED@REAR@ML@IN_SEAT@SHUNT</ClipSetId>
+									<ClipSetVarIds />
+									<Clips />
+									<FlagValues>
+										<Item>BlockLayer1</Item>
+										<Item>BlockLayer2</Item>
+									</FlagValues>
+									<FilterId>null_filter</FilterId>
+									<BodyBlendTemplate/>
+									<Priority>PRIORITY_VERY_HIGH</Priority>
+								</Item>
+								<Item type="CTransportAnimData">
+									<Name>Brake</Name>
+									<BlendIn value="0.25" />
+									<BlendOut value="0.25" />
+									<Condition type="CAIConditionVehicleBraking">
+										<Entity>SecondaryEntity</Entity>
+										<MinVelo value="3.0" />
+									</Condition>
+									<MinCurrentGait>LG_Walk</MinCurrentGait>
+									<MaxCurrentGait>LG_Sprint</MaxCurrentGait>
+									<AnimType>LOOP_OUTRO</AnimType>
+									<NetworkDefId>TaskMotionOnTransport_IntroLoopOutro</NetworkDefId>
+									<ClipSetId>CLIPSET@VEH_WAGON@ARMOURED@REAR@ML@IN_SEAT@BASE@SITTING@IDLE</ClipSetId>
+									<ClipSetVarIds />
+									<Clips>
+										<Item>
+											<ClipID>brake_enter</ClipID>
+											<VariableClipID>ClipEnter</VariableClipID>
+										</Item>
+										<Item>
+											<ClipID>brake_loop</ClipID>
+											<VariableClipID>ClipLoop</VariableClipID>
+										</Item>
+										<Item>
+											<ClipID>brake_exit</ClipID>
+											<VariableClipID>ClipExit</VariableClipID>
+										</Item>
+									</Clips>
+									<FlagValues>
+										<Item>BlockLayer1</Item>
+										<Item>BlockLayer2</Item>
+										<Item>Braking</Item>
+									</FlagValues>
+									<FilterId>null_filter</FilterId>
+									<BodyBlendTemplate/>
+									<Priority>PRIORITY_HIGH</Priority>
+								</Item>
+							</MotionData>
+							<NetworkControllers>
+								<Item type="CTransportNetworkController_DraftBase">
+								</Item>
+								<Item type="CTransportNetworkController_DraftSpeed">
+								</Item>
+								<Item type="CTransportNetworkController_BodyLean">
+									<BodyLeanXSpringDampingRatio value="1.0"/>
+									<BodyLeanXSpringConstant value="10.0"/>
+									<BodyLeanYSpringDampingRatio value="1.0f"/>
+									<BodyLeanYSpringConstant value="10.0f"/>
+									<BodyLeanDeadZone value="0.07"/>
+									<AngularStrengthModulator value="5.0"/>
+									<LeanAccelStrengthModulator value="3.2"/>
+									<MaxSurfaceIncline value="0.523599" />
+								</Item>
+							</NetworkControllers>
+						</Item>
+					</Motions>
+				</Item>		
+			</InSeatMotions>	  
+		</Item>
+	</MotionTypes>
+</MotionTypesData>

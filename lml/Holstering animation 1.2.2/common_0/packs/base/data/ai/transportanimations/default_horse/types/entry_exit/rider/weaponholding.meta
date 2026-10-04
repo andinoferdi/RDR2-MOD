@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<WeaponHoldingGroups>
+	<Item key="RIDER">
+		<WeaponHoldingDataByMotionType>
+			<Item key="NORMAL">
+				<WeaponHoldingDataByEntryPointKey>
+					<Item key="ENTRY_CLIPSETS_HORSE_STANDARD_FRONT_LEFT">
+						<WeaponHoldingDataGroup>
+							<Item>
+								<WeaponType>WHT_OneHandedPistol</WeaponType>
+								<ClipSetId>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@LEFT@ENTER@LAND@PED@SADDLE@COMMON@WEAPONHOLDING</ClipSetId>
+								<ClipId>pistol</ClipId>
+								<FilterId>RightArmOnly_Filter</FilterId>
+								<Flags></Flags>
+								<BlendInDuration value="0.25" />
+							</Item>
+							<Item>
+								<WeaponType>WHT_OneHandedRifle</WeaponType>
+								<ClipSetId>"CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@LEFT@ENTER@LAND@PED@SADDLE@COMMON@WEAPONHOLDING</ClipSetId>
+								<ClipId>rifle</ClipId>
+								<FilterId>RightArmOnly_Filter</FilterId>
+								<Flags></Flags>
+								<BlendInDuration value="0.25" />
+							</Item>
+							<Item>
+								<WeaponType>WHT_OneHandedLantern</WeaponType>
+								<ClipSetId>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@LEFT@ENTER@LAND@PED@SADDLE@COMMON@WEAPONHOLDING</ClipSetId>
+								<ClipId>lantern</ClipId>
+								<FilterId>RightArmOnly_Filter</FilterId>
+								<Flags></Flags>
+								<BlendInDuration value="0.25" />
+							</Item>
+							<Item>
+								<WeaponType>WHT_OffhandLantern</WeaponType>
+								<ClipSetId>"CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@LEFT@ENTER@LAND@PED@SADDLE@COMMON@WEAPONHOLDING</ClipSetId>
+								<ClipId>rifle</ClipId>
+								<FilterId>RightArmOnly_Filter</FilterId>
+								<Flags></Flags>
+								<BlendInDuration value="0.25" />
+							</Item>
+						</WeaponHoldingDataGroup>
+					</Item>		
+					<Item key="EXIT_CLIPSETS_HORSE_STANDARD_FRONT_LEFT">
+						<WeaponHoldingDataGroup>
+							<Item>
+								<WeaponType>WHT_OneHandedPistol</WeaponType>
+								<ClipSetId>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@LEFT@EXIT@LAND@PED@SADDLE@COMMON@WEAPONHOLDING</ClipSetId>
+								<ClipId>pistol</ClipId>
+								<FilterId>RightArmOnly_Filter</FilterId>
+								<Flags></Flags>
+								<BlendInDuration value="0.25" />
+							</Item>
+							<Item>
+								<WeaponType>WHT_OneHandedRifle</WeaponType>
+								<ClipSetId>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@RIGHT@EXIT@LAND@PED@SADDLE@COMMON@WEAPONHOLDING</ClipSetId>
+								<ClipId>rifle</ClipId>
+								<FilterId>BothArms_Filter</FilterId>
+								<Flags></Flags>
+								<BlendInDuration value="0.25" />
+							</Item>
+							<Item>
+								<WeaponType>WHT_OneHandedLantern</WeaponType>
+								<ClipSetId>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@LEFT@EXIT@LAND@PED@SADDLE@COMMON@WEAPONHOLDING</ClipSetId>
+								<ClipId>lantern</ClipId>
+								<FilterId>RightArmOnly_Filter</FilterId>
+								<Flags></Flags>
+								<BlendInDuration value="0.25" />
+							</Item>							
+							<Item>
+								<WeaponType>WHT_OffHandRifle</WeaponType>
+								<ClipSetId>CLIPSET@MECH_WEAPONS_LONGARMS@LOCO@ARTHUR@NORMAL@RIFLE_OFFHAND_FOREND_LEFT@IDLE</ClipSetId>
+								<ClipId>idle</ClipId>
+								<FilterId>Grip_L_Only_filter</FilterId>
+								<Flags></Flags>
+								<BlendInDuration value="0.25" />
+							</Item>
+							<Item>
+								<WeaponType>WHT_OffHandLantern</WeaponType>
+								<ClipSetId>CLIPSET@MECH_WEAPONS_LONGARMS@LOCO@ARTHUR@NORMAL@RIFLE_OFFHAND_FOREND_LEFT@IDLE</ClipSetId>
+								<ClipId>idle</ClipId>
+								<FilterId>Grip_L_Only_filter</FilterId>
+								<Flags></Flags>
+								<BlendInDuration value="0.25" />
+							</Item>
+							<Item>
+								<WeaponType>WHT_OffHandBow</WeaponType>
+								<ClipSetId>CLIPSET@MECH_WEAPONS_SPECIAL@LOCO@ARTHUR@NORMAL@BOW@IDLE</ClipSetId>
+								<ClipId>idle</ClipId>
+								<FilterId>Grip_L_Only_filter</FilterId>
+								<Flags></Flags>
+								<BlendInDuration value="0.25" />
+							</Item>				
+						</WeaponHoldingDataGroup>
+					</Item>		
+					<Item key="ENTRY_CLIPSETS_HORSE_STANDARD_FRONT_RIGHT">
+						<WeaponHoldingDataGroup>
+							<Item>
+								<WeaponType>WHT_OneHandedPistol</WeaponType>
+								<ClipSetId>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@RIGHT@ENTER@LAND@PED@SADDLE@COMMON@WEAPONHOLDING</ClipSetId>
+								<ClipId>pistol</ClipId>
+								<FilterId>RightArmOnly_Filter</FilterId>
+								<Flags></Flags>
+								<BlendInDuration value="0.25" />
+							</Item>
+							<Item>
+								<WeaponType>WHT_OneHandedRifle</WeaponType>
+								<ClipSetId>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@RIGHT@ENTER@LAND@PED@SADDLE@COMMON@WEAPONHOLDING</ClipSetId>
+								<ClipId>rifle</ClipId>
+								<FilterId>RightArmOnly_Filter</FilterId>
+								<Flags></Flags>
+								<BlendInDuration value="0.25" />
+							</Item>
+							<Item>
+								<WeaponType>WHT_OneHandedLantern</WeaponType>
+								<ClipSetId>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@RIGHT@ENTER@LAND@PED@SADDLE@COMMON@WEAPONHOLDING</ClipSetId>
+								<ClipId>lantern</ClipId>
+								<FilterId>RightArmOnly_Filter</FilterId>
+								<Flags></Flags>
+								<BlendInDuration value="0.25" />
+							</Item>
+							<Item>
+								<WeaponType>WHT_OffhandLantern</WeaponType>
+								<ClipSetId>"CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@RIGHT@ENTER@LAND@PED@SADDLE@COMMON@WEAPONHOLDING</ClipSetId>
+								<ClipId>rifle</ClipId>
+								<FilterId>RightArmOnly_Filter</FilterId>
+								<Flags></Flags>
+								<BlendInDuration value="0.25" />
+							</Item>							
+						</WeaponHoldingDataGroup>
+					</Item>
+					<Item key="EXIT_CLIPSETS_HORSE_STANDARD_FRONT_RIGHT">
+						<WeaponHoldingDataGroup>
+							<Item>
+								<WeaponType>WHT_OneHandedPistol</WeaponType>
+								<ClipSetId>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@RIGHT@EXIT@LAND@PED@SADDLE@COMMON@WEAPONHOLDING</ClipSetId>
+								<ClipId>pistol</ClipId>
+								<FilterId>RightArmOnly_Filter</FilterId>
+								<Flags></Flags>
+							</Item>
+							<Item>
+								<WeaponType>WHT_OneHandedRifle</WeaponType>
+								<ClipSetId>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@RIGHT@EXIT@LAND@PED@SADDLE@COMMON@WEAPONHOLDING</ClipSetId>
+								<ClipId>rifle</ClipId>
+								<FilterId>BothArms_Filter</FilterId>
+								<Flags></Flags>
+							</Item>
+							<Item>
+								<WeaponType>WHT_OneHandedLantern</WeaponType>
+								<ClipSetId>CLIPSET@VEH_HORSEBACK@HORSE@STANDARD@SEAT_RIDER@RIGHT@EXIT@LAND@PED@SADDLE@COMMON@WEAPONHOLDING</ClipSetId>
+								<ClipId>lantern</ClipId>
+								<FilterId>RightArmOnly_Filter</FilterId>
+								<Flags></Flags>
+								<BlendInDuration value="0.25" />
+							</Item>								
+							<Item>
+								<WeaponType>WHT_OffHandRifle</WeaponType>
+								<ClipSetId>CLIPSET@MECH_WEAPONS_LONGARMS@LOCO@ARTHUR@NORMAL@RIFLE_OFFHAND_FOREND_LEFT@IDLE</ClipSetId>
+								<ClipId>idle</ClipId>
+								<FilterId>Grip_L_Only_filter</FilterId>
+								<Flags></Flags>
+								<BlendInDuration value="0.25" />
+							</Item>							
+							<Item>
+								<WeaponType>WHT_OffHandBow</WeaponType>
+								<ClipSetId>CLIPSET@MECH_WEAPONS_SPECIAL@LOCO@ARTHUR@NORMAL@BOW@IDLE</ClipSetId>
+								<ClipId>idle</ClipId>
+								<FilterId>Grip_L_Only_filter</FilterId>
+								<Flags></Flags>
+								<BlendInDuration value="0.25" />
+							</Item>		
+						</WeaponHoldingDataGroup>
+					</Item>		
+				</WeaponHoldingDataByEntryPointKey>
+			</Item>		
+			<!--<Item key="HITCHING">
+				<WeaponHoldingDataByEntryPointKey>
+					<Item key="ENTRY_CLIPSETS_HORSE_STANDARD_FRONT_LEFT">
+						<WeaponHoldingDataGroup>
+							<Item>
+								<WeaponType>WHT_OneHandedPistol</WeaponType>
+								<ClipSetId></ClipSetId>
+								<ClipId></ClipId>
+								<FilterId>RightArmOnly_Filter</FilterId>
+								<Flags></Flags>
+							</Item>
+							<Item>
+								<WeaponType>WHT_OneHandedRifle</WeaponType>
+								<ClipSetId></ClipSetId>
+								<ClipId></ClipId>
+								<FilterId>RightArmOnly_Filter</FilterId>
+								<Flags></Flags>
+							</Item>
+						</WeaponHoldingDataGroup>
+					</Item>		
+					<Item key="ENTRY_CLIPSETS_HORSE_STANDARD_FRONT_RIGHT">
+						<WeaponHoldingDataGroup>
+							<Item>
+								<WeaponType>WHT_OneHandedPistol</WeaponType>
+								<ClipSetId></ClipSetId>
+								<ClipId></ClipId>
+								<FilterId>RightArmOnly_Filter</FilterId>
+								<Flags></Flags>
+							</Item>
+							<Item>
+								<WeaponType>WHT_OneHandedRifle</WeaponType>
+								<ClipSetId></ClipSetId>
+								<ClipId></ClipId>
+								<FilterId>RightArmOnly_Filter</FilterId>
+								<Flags></Flags>
+							</Item>
+						</WeaponHoldingDataGroup>
+					</Item>	
+				</WeaponHoldingDataByEntryPointKey>
+			</Item>		-->
+		</WeaponHoldingDataByMotionType>
+	</Item>		
+</WeaponHoldingGroups>

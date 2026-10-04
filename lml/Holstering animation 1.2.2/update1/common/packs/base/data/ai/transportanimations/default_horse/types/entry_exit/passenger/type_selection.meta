@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<TypeSelectionData>
+	<Item key="PASSENGER">
+		<!-- These are evaluated top down, if the flags are a subset of the current flags we choose that motion type -->
+		<MotionTypesByPriority>
+			<Item>
+				<MotionTypeHash>DEAD</MotionTypeHash>
+				<TriggerConditionFlags>TF_DeadExit</TriggerConditionFlags>
+				<PreStreamConditionFlags>PSF_CanUseDeadExit</PreStreamConditionFlags>
+				<PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+			</Item>
+			<Item>
+				<MotionTypeHash>TRANSITION_ABORT</MotionTypeHash>
+				<TriggerConditionFlags>TF_TransportTransition TF_TransportTransitionAbort</TriggerConditionFlags>
+				<PreStreamConditionFlags></PreStreamConditionFlags>
+				<PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+			</Item>
+			<Item>
+				<MotionTypeHash>TRANSITION</MotionTypeHash>
+				<TriggerConditionFlags>TF_TransportTransition</TriggerConditionFlags>
+				<PreStreamConditionFlags></PreStreamConditionFlags>
+			</Item>
+			<Item>
+				<MotionTypeHash>FROM_ABOVE</MotionTypeHash>
+				<TriggerConditionFlags>TF_FromAbove</TriggerConditionFlags>
+				<PreStreamConditionFlags></PreStreamConditionFlags>
+			</Item>
+			<Item>
+				<MotionTypeHash>FROM_BELOW</MotionTypeHash>
+				<TriggerConditionFlags>TF_FromBelow</TriggerConditionFlags>
+				<PreStreamConditionFlags></PreStreamConditionFlags>
+			</Item>
+			<Item>
+				<MotionTypeHash>JACKING</MotionTypeHash>
+				<TriggerConditionFlags>TF_Jacking</TriggerConditionFlags>
+				<PreStreamConditionFlags>PSF_UnfriendlyPedUsingSeat</PreStreamConditionFlags>
+			</Item>
+			<Item>
+				<MotionTypeHash>FROM_WATER_FEMALE</MotionTypeHash>
+				<TriggerConditionFlags>TF_FromWater TF_IsPedFemale</TriggerConditionFlags>
+				<ExcludedTriggerConditionFlags></ExcludedTriggerConditionFlags>
+				<PreStreamConditionFlags>PSF_CanUseWaterEntryExit PSF_IsPedFemale</PreStreamConditionFlags>
+				<PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+			</Item>
+			<Item>
+				<MotionTypeHash>FROM_WATER</MotionTypeHash>
+				<TriggerConditionFlags>TF_FromWater</TriggerConditionFlags>
+				<ExcludedTriggerConditionFlags></ExcludedTriggerConditionFlags>
+				<PreStreamConditionFlags>PSF_CanUseWaterEntryExit</PreStreamConditionFlags>
+				<PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+			</Item>
+			<Item>
+				<MotionTypeHash>MOVING_FEMALE</MotionTypeHash>
+				<TriggerConditionFlags>TF_MovingEntryExit TF_IsPedFemale</TriggerConditionFlags>
+				<ExcludedTriggerConditionFlags>TF_FromWater</ExcludedTriggerConditionFlags>
+				<PreStreamConditionFlags>PSF_CanUseMovingEntryExit</PreStreamConditionFlags>
+				<PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+			</Item>
+			<Item>
+				<MotionTypeHash>MOVING</MotionTypeHash>
+				<TriggerConditionFlags>TF_MovingEntryExit</TriggerConditionFlags>
+				<ExcludedTriggerConditionFlags>TF_FromWater</ExcludedTriggerConditionFlags>
+				<PreStreamConditionFlags>PSF_CanUseMovingEntryExit</PreStreamConditionFlags>
+				<PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+			</Item>
+			<Item>
+				<MotionTypeHash>NORMAL_FEMALE</MotionTypeHash>
+				<TriggerConditionFlags>TF_IsPedFemale</TriggerConditionFlags>
+				<PreStreamConditionFlags>PSF_IsPedFemale</PreStreamConditionFlags>
+			</Item>
+			<Item>
+				<MotionTypeHash>NORMAL</MotionTypeHash>
+				<TriggerConditionFlags></TriggerConditionFlags>
+				<PreStreamConditionFlags></PreStreamConditionFlags>
+			</Item>
+		</MotionTypesByPriority>
+	</Item>		
+</TypeSelectionData>

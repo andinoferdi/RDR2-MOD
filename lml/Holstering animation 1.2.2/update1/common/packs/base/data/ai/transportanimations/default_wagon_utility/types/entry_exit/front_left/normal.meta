@@ -1,0 +1,609 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<MotionTypesData>
+  <MotionTypes>
+    <Item key="NORMAL">
+      <FallbackMotionType />
+      <EnterMotions>
+        <Item key="ALIGN">
+          <Motions>
+            <Item key="ENTRY_CLIPSETS_WAGON_UTILITY_FRONT_LEFT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>           
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@UTILITY@FRONT@FL@ENTER@FROM@LAND@NORMAL@ALIGN@STAND@MALE_STAND</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Idle</PreferredGait>
+                  <PreferredAngleType>AT_Invalid</PreferredAngleType>
+                  <ForcedGaitForNextMotion>LG_Idle</ForcedGaitForNextMotion>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+                <Item>              
+                  <PedClipSet>CLIPSET@VEH_WAGON@UTILITY@FRONT@FL@ENTER@FROM@LAND@NORMAL@ALIGN@WALK@MALE_WALK_-90</PedClipSet>
+                  <PreferredGait>LG_Walk</PreferredGait>
+                  <PreferredAngleType>AT_N90</PreferredAngleType>
+                  <ForcedGaitForNextMotion>LG_Walk</ForcedGaitForNextMotion>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@UTILITY@FRONT@FL@ENTER@FROM@LAND@NORMAL@ALIGN@WALK@MALE_WALK_-45</PedClipSet>
+                  <PreferredGait>LG_Walk</PreferredGait>
+                  <PreferredAngleType>AT_N45</PreferredAngleType>
+                  <ForcedGaitForNextMotion>LG_Walk</ForcedGaitForNextMotion>
+                  <PreStreamConditionFlags>PSF_DoNotPreStream</PreStreamConditionFlags>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@UTILITY@FRONT@FL@ENTER@FROM@LAND@NORMAL@ALIGN@WALK@MALE_WALK_0</PedClipSet>
+                  <PreferredGait>LG_Walk</PreferredGait>
+                  <PreferredAngleType>AT_0</PreferredAngleType>
+                  <ForcedGaitForNextMotion>LG_Walk</ForcedGaitForNextMotion>
+                  <PreStreamConditionFlags>PSF_DoNotPreStream</PreStreamConditionFlags>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@UTILITY@FRONT@FL@ENTER@FROM@LAND@NORMAL@ALIGN@WALK@MALE_WALK_45</PedClipSet>
+                  <PreferredGait>LG_Walk</PreferredGait>
+                  <PreferredAngleType>AT_45</PreferredAngleType>
+                  <ForcedGaitForNextMotion>LG_Walk</ForcedGaitForNextMotion>
+                  <PreStreamConditionFlags>PSF_DoNotPreStream</PreStreamConditionFlags>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@UTILITY@FRONT@FL@ENTER@FROM@LAND@NORMAL@ALIGN@WALK@MALE_WALK_90</PedClipSet>
+                  <PreferredGait>LG_Walk</PreferredGait>
+                  <PreferredAngleType>AT_90</PreferredAngleType>
+                  <ForcedGaitForNextMotion>LG_Walk</ForcedGaitForNextMotion>
+                  <PreStreamConditionFlags>PSF_DoNotPreStream</PreStreamConditionFlags>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>         
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@UTILITY@FRONT@FL@ENTER@FROM@LAND@NORMAL@ALIGN@RUN@MALE_RUN_-90</PedClipSet>
+                  <PreferredGait>LG_Run</PreferredGait>
+                  <PreferredAngleType>AT_N90</PreferredAngleType>
+                  <ForcedGaitForNextMotion>LG_Run</ForcedGaitForNextMotion>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@UTILITY@FRONT@FL@ENTER@FROM@LAND@NORMAL@ALIGN@RUN@MALE_RUN_-45</PedClipSet>
+                  <PreferredGait>LG_Run</PreferredGait>
+                  <PreferredAngleType>AT_N45</PreferredAngleType>
+                  <ForcedGaitForNextMotion>LG_Run</ForcedGaitForNextMotion>
+                  <PreStreamConditionFlags>PSF_DoNotPreStream</PreStreamConditionFlags>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@UTILITY@FRONT@FL@ENTER@FROM@LAND@NORMAL@ALIGN@RUN@MALE_RUN_0</PedClipSet>
+                  <PreferredGait>LG_Run</PreferredGait>
+                  <PreferredAngleType>AT_0</PreferredAngleType>
+                  <ForcedGaitForNextMotion>LG_Run</ForcedGaitForNextMotion>
+                  <PreStreamConditionFlags>PSF_DoNotPreStream</PreStreamConditionFlags>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@UTILITY@FRONT@FL@ENTER@FROM@LAND@NORMAL@ALIGN@RUN@MALE_RUN_45</PedClipSet>
+                  <PreferredGait>LG_Run</PreferredGait>
+                  <PreferredAngleType>AT_45</PreferredAngleType>
+                  <ForcedGaitForNextMotion>LG_Run</ForcedGaitForNextMotion>
+                  <PreStreamConditionFlags>PSF_DoNotPreStream</PreStreamConditionFlags>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@UTILITY@FRONT@FL@ENTER@FROM@LAND@NORMAL@ALIGN@RUN@MALE_RUN_90</PedClipSet>
+                  <PreferredGait>LG_Run</PreferredGait>
+                  <PreferredAngleType>AT_90</PreferredAngleType>
+                  <ForcedGaitForNextMotion>LG_Run</ForcedGaitForNextMotion>
+                  <PreStreamConditionFlags>PSF_DoNotPreStream</PreStreamConditionFlags>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>     
+              </ClipSetData>
+            </Item>     
+          </Motions>
+        </Item>
+        <Item key="ABORTINGENTRY">
+          <Motions>
+            <Item key="ENTRY_CLIPSETS_WAGON_UTILITY_FRONT_LEFT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@UTILITY@FRONT@FL@ENTER@FROM@LAND@NORMAL@ABORT@MALE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+              </ClipSetData>
+            </Item>
+          </Motions>
+        </Item>     
+        <Item key="GETIN">
+          <Motions>
+            <Item key="ENTRY_CLIPSETS_WAGON_UTILITY_FRONT_LEFT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@UTILITY@FRONT@FL@ENTER@FROM@LAND@NORMAL@GET_IN@MALE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>       
+<Flags>CF_AllowWeaponHolding</Flags>				  
+                </Item>                    
+              </ClipSetData>
+            </Item>         
+          </Motions>
+        </Item>
+        <!-- Move to motiontype for prestreaming? -->
+        <Item key="GETINASSISTED">
+          <Motions>
+            <Item key="ENTRY_CLIPSETS_WAGON_STANDARD_FRONT_LEFT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@STANDARD@FRONT@FL@ENTER@FROM@LAND@ASSIST@GET_IN@MALE</PedClipSet>
+                  <ClipName>GET_IN_TO_SEAT</ClipName>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+                  <PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+              </ClipSetData>
+            </Item>
+          </Motions>
+        </Item>		
+      </EnterMotions>    
+      <InSeatMotions>
+        <Item key="SHUFFLETOSEAT">
+          <Motions>
+            <Item key="FRONT_RIGHT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@STANDARD@FRONT@FL@IN_SEAT@MALE@SHUFFLE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <ClipName>shuffle_seat</ClipName>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+              </ClipSetData>
+            </Item>         
+          </Motions>
+        </Item>     
+        <Item key="REVERSE">
+          <Motions>
+            <Item key="FRONT_LEFT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@STANDARD@FRONT@FL@IN_SEAT@MALE@REVERSE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+              </ClipSetData>
+            </Item>
+          </Motions>
+        </Item>
+        <Item key="PASSREINS">
+          <Motions>
+            <Item key="FRONT_LEFT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@STANDARD@FRONT@FL@IN_SEAT@MALE@SWAPREINS</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+                  <ClipName>pass_rein_L_TO_R</ClipName>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+              </ClipSetData>
+            </Item>
+          </Motions>
+        </Item>
+        <Item key="TAKEREINS">
+          <Motions>
+            <Item key="FRONT_LEFT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@STANDARD@FRONT@FL@IN_SEAT@MALE@SWAPREINS</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+                  <ClipName>receive_rein_R_TO_L</ClipName>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+              </ClipSetData>
+            </Item>
+          </Motions>
+        </Item>
+        <Item key="TOGGLELANTERN">
+          <Motions>
+            <Item key="FRONT_LEFT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@STANDARD@FRONT@FL@IN_SEAT@MALE@LANTERN_TOGGLE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+              </ClipSetData>
+            </Item>
+          </Motions>
+        </Item>
+        <Item key="ASSISTTOGETIN">
+          <Motions>
+            <Item key="FRONT_LEFT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@STANDARD@FRONT@FL@ENTER@FROM@LAND@ASSIST@GET_IN@MALE</PedClipSet>
+                  <ClipName>GET_IN_TO_SEAT_ASSIST</ClipName>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+              </ClipSetData>
+            </Item>
+          </Motions>
+        </Item>
+		<Item key="IN_TRANSPORT">
+			<Motions>
+				<Item key="FRONT_LEFT">
+					<SpecificFallbackMotionType />
+					<ClipSetData />
+					<MotionData>
+						<Item type="CTransportAnimData">
+							<Name>Moving_Reverse</Name>
+							<BlendIn value="0.40" />
+							<BlendOut value="0.25" />
+							<MinCurrentGait>LG_ReverseWalk</MinCurrentGait>
+							<MaxCurrentGait>LG_ReverseWalk</MaxCurrentGait>
+							<AnimType>LOOP_OUTRO</AnimType>
+							<NetworkDefId>taskmotionontransport_reverse_introloopoutro</NetworkDefId>
+							<ClipSetId>CLIPSET@VEH_WAGON@STANDARD@FRONT@FL@IN_SEAT@MALE@BASE@SITTING@IDLE</ClipSetId>
+							<ClipSetVarIds />
+							<Clips>
+								<Item>
+									<ClipID>reverse_enter</ClipID>
+									<VariableClipID>ClipEnter</VariableClipID>
+								</Item>
+								<Item>
+									<ClipID>reverse</ClipID>
+									<VariableClipID>ClipLoop</VariableClipID>
+								</Item>
+								<Item>
+									<ClipID>reverse_exit</ClipID>
+									<VariableClipID>ClipExit</VariableClipID>
+								</Item>
+							</Clips>
+							<FlagValues>
+								<Item>BlockLayer2</Item>
+								<Item>BlockIfPedIsInFirstPersonCamera</Item>
+							</FlagValues>
+							<FilterId>null_filter</FilterId>
+							<BodyBlendTemplate/>
+							<Priority>PRIORITY_LOW</Priority>
+						</Item>
+						<Item type="CTransportAnimData">
+							<Name>Still</Name>
+							<BlendIn value="0.50" />
+							<BlendOut value="0.50" />
+							<Condition />
+							<MinCurrentGait>LG_Idle</MinCurrentGait>
+							<MaxCurrentGait>LG_Idle</MaxCurrentGait>
+							<AnimType>LOOP</AnimType>
+							<NetworkDefId>TaskMotionOnTransport_Stationary</NetworkDefId>
+							<ClipSetId>CLIPSET@VEH_WAGON@STANDARD@FRONT@FL@IN_SEAT@MALE@BASE@SITTING@IDLE</ClipSetId>
+							<ClipSetVarIds />
+							<Clips />
+							<FlagValues />
+							<FilterId>null_filter</FilterId>
+							<BodyBlendTemplate/>
+							<Priority>PRIORITY_MEDIUM</Priority>
+						</Item>
+						<Item type="CTransportAnimData">
+							<Name>Shunt</Name>
+							<BlendIn value="0.25" />
+							<BlendOut value="0.25" />
+							<Condition type="CAIConditionBlackboardBool">
+								<Name>RiderDoShunt</Name>
+								<IsTrue value="true"/>
+							</Condition>
+							<MinCurrentGait>LG_Invalid</MinCurrentGait>
+							<MaxCurrentGait>LG_Invalid</MaxCurrentGait>
+							<AnimType>ONESHOT</AnimType>
+							<NetworkDefId>taskmotionontransport_shunt</NetworkDefId>
+							<ClipSetId>CLIPSET@VEH_WAGON@STANDARD@FRONT@FL@IN_SEAT@MALE@SHUNT</ClipSetId>
+							<ClipSetVarIds />
+							<Clips />
+							<FlagValues>
+								<Item>BlockLayer1</Item>
+								<Item>BlockLayer2</Item>
+							</FlagValues>
+							<FilterId>null_filter</FilterId>
+							<BodyBlendTemplate/>
+							<Priority>PRIORITY_VERY_HIGH</Priority>
+						</Item>
+						<Item type="CTransportAnimData">
+							<Name>FlinchLarge</Name>
+							<BlendIn value="0.25" />
+							<BlendOut value="0.25" />
+							<Condition type="CAIConditionAnd">
+								<Conditions>
+									<Item type="CAIConditionBlackboardBool">
+										<IsTrue value="true" />
+										<Name>DoBulletFlinch</Name>
+									</Item>
+									<Item type="CAIConditionBlackboardFloat">
+										<Min value="0.0" />
+										<Max value="0.99" />
+										<UseLowerBound value="true" />
+										<UseUpperBound value="true" />
+										<Name>BulletFlinchDistance</Name>
+										<Absolute value="true" />
+									</Item>
+								</Conditions>
+							</Condition>
+							<MinCurrentGait>LG_Invalid</MinCurrentGait>
+							<MaxCurrentGait>LG_Invalid</MaxCurrentGait>
+							<AnimType>ONESHOT</AnimType>
+							<NetworkDefId>TaskMotionOnTransport_Flinch</NetworkDefId>
+							<ClipSetId>CLIPSET@VEH_WAGON@STANDARD@FRONT@FL@IN_SEAT@MALE@FLINCH@UNARMED@LARGE</ClipSetId>
+							<ClipSetVarIds />
+							<Clips />
+							<FlagValues>
+								<Item>BlockLayer1</Item>
+								<Item>BlockLayer2</Item>
+								<Item>BlockIfPedIsInFirstPersonCamera</Item>
+								<Item>IsFlinch</Item>
+							</FlagValues>
+							<BlackboardIdsPassedToNetwork>
+								<Item type="CAnimInfoBlackboardDataFloat">
+									<Name>BulletFlinchSourceDirection</Name>
+									<ConvertRadianToSignal value="true" />
+								</Item>
+							</BlackboardIdsPassedToNetwork>
+							<FilterId>null_filter</FilterId>
+							<BodyBlendTemplate/>
+							<Priority>PRIORITY_VERY_HIGH</Priority>
+						</Item>
+						<Item type="CTransportAnimData">
+							<Name>FlinchSmall</Name>
+							<BlendIn value="0.25" />
+							<BlendOut value="0.25" />
+							<Condition type="CAIConditionAnd">
+								<Conditions>
+									<Item type="CAIConditionBlackboardBool">
+										<IsTrue value="true" />
+										<Name>DoBulletFlinch</Name>
+									</Item>
+									<Item type="CAIConditionBlackboardFloat">
+										<Min value="1.0" />
+										<Max value="3.0" />
+										<UseLowerBound value="true" />
+										<UseUpperBound value="true" />
+										<Name>BulletFlinchDistance</Name>
+										<Absolute value="true" />
+									</Item>
+								</Conditions>
+							</Condition>
+							<MinCurrentGait>LG_Invalid</MinCurrentGait>
+							<MaxCurrentGait>LG_Invalid</MaxCurrentGait>
+							<AnimType>ONESHOT</AnimType>
+							<NetworkDefId>TaskMotionOnTransport_Flinch</NetworkDefId>
+							<ClipSetId>CLIPSET@VEH_WAGON@STANDARD@FRONT@FL@IN_SEAT@MALE@FLINCH@UNARMED@SMALL</ClipSetId>
+							<ClipSetVarIds />
+							<Clips />
+							<FlagValues>
+								<Item>BlockLayer1</Item>
+								<Item>BlockLayer2</Item>
+								<Item>BlockIfPedIsInFirstPersonCamera</Item>
+								<Item>IsFlinch</Item>
+							</FlagValues>
+							<BlackboardIdsPassedToNetwork>
+								<Item type="CAnimInfoBlackboardDataFloat">
+									<Name>BulletFlinchSourceDirection</Name>
+									<ConvertRadianToSignal value="true" />
+								</Item>
+							</BlackboardIdsPassedToNetwork>
+							<FilterId>null_filter</FilterId>
+							<BodyBlendTemplate/>
+							<Priority>PRIORITY_VERY_HIGH</Priority>
+						</Item>
+						<Item type="CTransportAnimData">
+							<Name>Moving_Sitting</Name>
+							<BlendIn value="0.50" />
+							<BlendOut value="0.75" />
+							<Condition />
+							<MinCurrentGait>LG_Walk</MinCurrentGait>
+							<MaxCurrentGait>LG_Sprint</MaxCurrentGait>
+							<AnimType>LOOP</AnimType>
+							<NetworkDefId>TaskMotionOnTransport_Steer</NetworkDefId>
+							<ClipSetId>CLIPSET@VEH_WAGON@STANDARD@FRONT@FL@IN_SEAT@MALE@BASE@SITTING@SLOW</ClipSetId>
+							<ClipSetVarIds>
+								<Item>
+									<ClipSetVarId>Fast</ClipSetVarId>
+									<ClipSetId>CLIPSET@VEH_WAGON@STANDARD@FRONT@FL@IN_SEAT@MALE@BASE@SITTING@FAST</ClipSetId>
+								</Item>							
+							</ClipSetVarIds>
+							<Clips />
+							<FlagValues />
+							<FilterId>null_filter</FilterId>
+							<BodyBlendTemplate/>
+							<Priority>PRIORITY_MEDIUM</Priority>
+						</Item>
+						<Item type="CTransportAnimData">
+							<Name>BrakeSlow</Name>
+							<BlendIn value="0.40" />
+							<BlendOut value="0.25" />
+							<Condition type="CAIConditionVehicleBraking">
+								<MinVelo value="3.0" />
+							</Condition>
+							<MinCurrentGait>LG_Walk</MinCurrentGait>
+							<MaxCurrentGait>LG_Jog</MaxCurrentGait>
+							<AnimType>LOOP_OUTRO</AnimType>
+							<NetworkDefId>TaskMotionOnTransport_IntroLoopOutro</NetworkDefId>
+							<ClipSetId>CLIPSET@VEH_WAGON@STANDARD@FRONT@FL@IN_SEAT@MALE@BASE@SITTING@SLOW</ClipSetId>
+							<ClipSetVarIds />
+							<Clips>
+								<Item>
+									<ClipID>brake_enter</ClipID>
+									<VariableClipID>ClipEnter</VariableClipID>
+								</Item>
+								<Item>
+									<ClipID>brake_loop</ClipID>
+									<VariableClipID>ClipLoop</VariableClipID>
+								</Item>
+								<Item>
+									<ClipID>brake_exit</ClipID>
+									<VariableClipID>ClipExit</VariableClipID>
+								</Item>
+							</Clips>
+							<FlagValues>
+								<Item>BlockLayer1</Item>
+								<Item>BlockLayer2</Item>
+								<Item>TriggerBrakingAudio</Item>
+								<Item>Braking</Item>
+							</FlagValues>
+							<FilterId>null_filter</FilterId>
+							<BodyBlendTemplate/>
+							<Priority>PRIORITY_HIGH</Priority>
+						</Item>
+						<Item type="CTransportAnimData">
+							<Name>BrakeFast</Name>
+							<BlendIn value="0.40" />
+							<BlendOut value="0.25" />
+							<Condition type="CAIConditionVehicleBraking">
+								<MinVelo value="3.0" />
+							</Condition>
+							<MinCurrentGait>LG_Run</MinCurrentGait>
+							<MaxCurrentGait>LG_Sprint</MaxCurrentGait>
+							<AnimType>LOOP_OUTRO</AnimType>
+							<NetworkDefId>TaskMotionOnTransport_IntroLoopOutro</NetworkDefId>
+							<ClipSetId>CLIPSET@VEH_WAGON@STANDARD@FRONT@FL@IN_SEAT@MALE@BASE@SITTING@FAST</ClipSetId>
+							<ClipSetVarIds />
+							<Clips>
+								<Item>
+									<ClipID>brake_enter</ClipID>
+									<VariableClipID>ClipEnter</VariableClipID>
+								</Item>
+								<Item>
+									<ClipID>brake_loop</ClipID>
+									<VariableClipID>ClipLoop</VariableClipID>
+								</Item>
+								<Item>
+									<ClipID>brake_exit</ClipID>
+									<VariableClipID>ClipExit</VariableClipID>
+								</Item>
+							</Clips>
+							<FlagValues>
+								<Item>BlockLayer1</Item>
+								<Item>BlockLayer2</Item>
+								<Item>TriggerBrakingAudio</Item>
+								<Item>Braking</Item>
+							</FlagValues>
+							<FilterId>null_filter</FilterId>
+							<BodyBlendTemplate/>
+							<Priority>PRIORITY_HIGH</Priority>
+						</Item>
+					</MotionData>
+					<NetworkControllers>
+						<Item type="CTransportNetworkController_DraftBase">
+						</Item>
+						<Item type="CTransportNetworkController_DraftSteering">
+							<MinSteerRate  value="1.4" />
+							<SteerRate  value="1.6"/>
+							<SteerLimit  value="0.8" />
+						</Item>
+						<Item type="CTransportNetworkController_DraftSpeed">
+						</Item>
+						<Item type="CTransportNetworkController_BodyLean">
+							<BodyLeanXSpringDampingRatio value="1.0"/>
+							<BodyLeanXSpringConstant value="10.0"/>
+							<BodyLeanYSpringDampingRatio value="1.0f"/>
+							<BodyLeanYSpringConstant value="10.0f"/>
+							<BodyLeanDeadZone value="0.07"/>
+							<AngularStrengthModulator value="5.0"/>
+							<LeanAccelStrengthModulator value="3.2"/>
+							<MaxSurfaceIncline value="0.523599" />
+						</Item>						
+						<Item type="CTransportNetworkController_DraftWhipping">
+							<MinWhipTime value="3.0f"/>
+							<MaxWhipTime value="8.0f"/>
+							<MinPanicWhipTime value="1.0f"/>
+							<MaxPanicWhipTime value="3.0f"/>
+						</Item>
+					</NetworkControllers>
+				</Item>
+			</Motions>
+        </Item>		
+      </InSeatMotions>        
+      <ExitMotions>
+        <Item key="INSEATTOGETOUT">
+          <Motions>
+            <Item key="EXIT_CLIPSETS_WAGON_STANDARD_FRONT_LEFT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@STANDARD@FRONT@FL@EXIT@TO@LAND@NORMAL@GET_OUT_START@MALE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+              </ClipSetData>
+            </Item>
+          </Motions>
+        </Item>
+        <Item key="EXITSEAT">
+          <Motions>
+            <Item key="EXIT_CLIPSETS_WAGON_STANDARD_FRONT_LEFT">
+              <SpecificFallbackMotionType />
+              <ClipSetData>
+			    <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@STANDARD@FRONT@FL@EXIT@TO@LAND@NORMAL@GET_OUT_START@MALE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+                  <ClipName>jump_out</ClipName>
+                  <TriggerConditionFlags>TF_JumpOut</TriggerConditionFlags>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@STANDARD@FRONT@FL@EXIT@TO@LAND@NORMAL@GET_OUT_START@MALE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <ClipName>dead_fall_out</ClipName>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+                  <TriggerConditionFlags>TF_DeadFallOut</TriggerConditionFlags>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@STANDARD@FRONT@FL@EXIT@TO@LAND@NORMAL@GET_OUT@MALE_TO_STAND</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Idle</PreferredGait>
+                  <PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@STANDARD@FRONT@FL@EXIT@TO@LAND@NORMAL@GET_OUT@MALE_TO_WALK</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Walk</PreferredGait>
+                  <PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@STANDARD@FRONT@FL@EXIT@TO@LAND@NORMAL@GET_OUT@MALE_TO_RUN</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Run</PreferredGait>
+                  <PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+                <Item>
+                  <PedClipSet>CLIPSET@VEH_WAGON@STANDARD@FRONT@FL@EXIT@TO@LAND@NORMAL@GET_OUT@MALE</PedClipSet>
+                  <TransportClipSet></TransportClipSet>
+                  <PreferredGait>LG_Invalid</PreferredGait>
+				  <Flags>CF_AllowWeaponHolding</Flags>
+                </Item>
+              </ClipSetData>
+            </Item>
+          </Motions>
+        </Item>
+      </ExitMotions>        
+    </Item>
+  </MotionTypes>
+</MotionTypesData>

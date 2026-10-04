@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<TypeSelectionData>
+	<Item key="INTERIOR_LEFT">
+		<!-- These are evaluated top down, if the flags are a subset of the current flags we choose that motion type -->
+		<MotionTypesByPriority>		
+			<Item>
+				<MotionTypeHash>JACKING</MotionTypeHash>
+				<TriggerConditionFlags>TF_Jacking</TriggerConditionFlags>
+				<PreStreamConditionFlags>PSF_UnfriendlyPedUsingSeat</PreStreamConditionFlags>
+			</Item>
+			<Item>
+				<MotionTypeHash>CLOSED_DOOR</MotionTypeHash>
+				<TriggerConditionFlags>TF_NeedToOpenDoor</TriggerConditionFlags>
+				<PreStreamConditionFlags></PreStreamConditionFlags>
+			</Item>
+			<Item>
+				<MotionTypeHash>EXIT_TO_AIM_2H</MotionTypeHash>
+				<TriggerConditionFlags>TF_ExitToAimTwoHand</TriggerConditionFlags>
+				<PreStreamConditionFlags></PreStreamConditionFlags>
+				<PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+			</Item>
+				<Item>
+				<MotionTypeHash>EXIT_TO_AIM_1H</MotionTypeHash>
+				<TriggerConditionFlags>TF_ExitToAimOneHand</TriggerConditionFlags>
+				<PreStreamConditionFlags></PreStreamConditionFlags>
+				<PreStreamPriority>SP_VeryHigh</PreStreamPriority>
+			</Item>
+			<Item>
+				<MotionTypeHash>OPEN_DOOR</MotionTypeHash>
+				<TriggerConditionFlags></TriggerConditionFlags>
+				<PreStreamConditionFlags></PreStreamConditionFlags>
+			</Item>
+		</MotionTypesByPriority>
+	</Item>		
+</TypeSelectionData>
