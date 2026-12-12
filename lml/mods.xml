@@ -37,6 +37,12 @@
       <Overwrite>false</Overwrite>
       <DisabledGroups />
     </Mod>
+    <Mod folder="rdr2 bahasa indonesia">
+      <Name>RDR2_Bahasa_Indonesia_lokagame.id</Name>
+      <Enabled>true</Enabled>
+      <Overwrite>false</Overwrite>
+      <DisabledGroups />
+    </Mod>
   </Mods>
   <LoadOrder>
     <Mod>Animation Fixes/Maize_Sack_Fix</Mod>
@@ -45,5 +51,6 @@
     <Mod>Gold Medals</Mod>
     <Mod>Holstering animation 1.2.2</Mod>
     <Mod>Kaptain's GameConfig</Mod>
+    <Mod>rdr2 bahasa indonesia</Mod>
   </LoadOrder>
 </ModsManager>
